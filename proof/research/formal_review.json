@@ -1,0 +1,283 @@
+{
+  "reviewed_at": "2026-12-01",
+  "review_scope": "独立审阅 Core.lean、Models.lean、Stability.lean 的定义与定理规格；不修改代码，不将尚未完成编译视为数学反驳。",
+  "snapshot_sha256": {
+    "Reasoning/Core.lean": "46a5b59ca102834280905ac8f35e3198006467f1548d9762b857703929fd8e30",
+    "Reasoning/Models.lean": "52d74ba56b09608ccf198f52b735f00f85674afa735e07eb7a0e207c90e996d0",
+    "Reasoning/Stability.lean": "8f6ddda611e158e894e16f25d3a6fd05a1ee10103124c97cca7dac0403443384"
+  },
+  "overall": "未发现当前定理规格中的直接数学矛盾，也未发现将概率合法性隐蔽建立在零除法上的漏洞。主要风险是把已证条件定理扩写成更强的建模或经验结论。重大项均为必须避免的报告解释，并非已发现的Lean不健全性。",
+  "major": [
+    {
+      "id": "R01",
+      "kind": "重大表述边界",
+      "file": "Reasoning/Core.lean",
+      "declarations": [
+        "FutureSufficient",
+        "minimizeEncoding",
+        "minimizeEncoding_surjective",
+        "minimizeEncoding_unique"
+      ],
+      "finding": "未来充分性不蕴含原编码具有封闭的单步递推。当前代码正确地只把充分编码的已实现值映到行为商，并未在EncodedState上构造转移。",
+      "reason": "FutureSufficient要求encode相等推出FutureEq；封闭递推还需encode(s)=encode(t)推出encode(step(s,a))=encode(step(t,a))。后者不能由前者导出。",
+      "counterexample": "三状态0、1、2，只有一个动作与查询；读出恒为false；step(0)=0、step(1)=2、step(2)=2；encode(0)=encode(1)=false，encode(2)=true。所有状态未来行为相同，因此任意编码均FutureSufficient，但从编码false无法唯一确定下一编码。",
+      "required_report_wording": "行为商本身具有闭合更新；任意未来充分编码具有到该商的规范满射。不要写成任何未来充分编码都能独立迭代运行。",
+      "optional_strengthening": "另定义编码核对转移闭合，并证明它与存在编码空间更新之间的关系；这属于新增定理而非修复现有错误。",
+      "historical_review": true,
+      "current_status": "addressed_by_scope_statements_in_final_report"
+    },
+    {
+      "id": "R02",
+      "kind": "重大表述边界",
+      "file": "Reasoning/Stability.lean",
+      "declarations": [
+        "contraction_error_floor",
+        "error_tube",
+        "relax_fixed",
+        "relax_distance"
+      ],
+      "finding": "当前已证的是误差管不变性和单步距离缩放，不是任意初始误差收敛到误差底，也不是一般收缩映射的不动点存在定理。",
+      "reason": "contraction_error_floor显式要求e(0)≤ε/(1−L)，所以没有覆盖初始误差大于误差底的情况。relax_distance只要求rate≥0；rate=2也满足该等式，但不是收缩。",
+      "required_report_wording": "若0≤L<1且初始误差已在ε/(1−L)以内，则后续误差保持在该界内。仿射松弛的距离恰按非负rate缩放；仅在rate<1时才属于收缩子类。",
+      "optional_strengthening": "可新增任意初态的L^n e0加几何误差和界，以及其极限推论；不应在新增证明前宣称它们已通过Lean。",
+      "historical_review": true,
+      "current_status": "addressed_by_geometric_error_bound_and_explicit_no_limit_theorem_statement"
+    },
+    {
+      "id": "R03",
+      "kind": "重大建模解释边界",
+      "file": "Reasoning/Core.lean",
+      "declarations": [
+        "Abstraction",
+        "Abstraction.map_run",
+        "Abstraction.behavior_preserved",
+        "quotient_behaviorally_separated"
+      ],
+      "finding": "抽象定义把单步更新和读出交换作为前提；定理推出有限序列保持是有效的，但不能据此宣布某神经或生物系统已被证明实现该抽象。",
+      "reason": "当前形式化没有构造特定现实系统与候选模型之间的map及其step_commute/read_commute证据。类型对载体不作限制，仅说明形式可跨载体使用。",
+      "required_report_wording": "在存在满足交换条件的实现映射时，所有允许有限操作序列的读出保持。Lean验证该条件推论，未验证任何特定载体满足前提。",
+      "historical_review": true,
+      "current_status": "addressed_by_scope_statements_in_final_report"
+    }
+  ],
+  "general": [
+    {
+      "id": "R04",
+      "file": "Reasoning/Core.lean",
+      "declarations": [
+        "FutureEq",
+        "BehavioralState",
+        "minimizeEncoding_surjective",
+        "quotient_behaviorally_separated"
+      ],
+      "finding": "行为最小性只相对于固定动作A、查询Q、读出O、精确相等及所有给定状态S。它不是最小欧氏维度、最小存储字节、最小计算量，也未证明从某初态可达部分的有限自动机最小化算法。",
+      "edge_cases": "Q为空或O只有单值时，所有状态均行为等价；S为空时满射陈述可为空真；A为空时只剩当前查询。这些都是定义的合理退化情形，但‘非平凡推理结构存在’不能从一般定理直接得出。已有HiddenState的具体非退化反例提供了实际实例。",
+      "required_report_condition": "明确所选查询与允许操作，并将最小性解释为不再区分这些后续响应完全相同的状态。",
+      "historical_review": true,
+      "current_status": "addressed_by_scope_statements_in_final_report"
+    },
+    {
+      "id": "R05",
+      "file": "Reasoning/Models.lean",
+      "declarations": [
+        "normalize",
+        "normalized_mass",
+        "bayes_twice",
+        "bayes_commutes",
+        "bayes_order_invariant_probabilities"
+      ],
+      "finding": "纯代数normalize、bayes_twice、bayes_commutes可能在最终质量为零时成立，因为Lean域除法是全定义；但代码注释已经说明，并另有带正质量的概率版，因此未发现隐瞒零分母的问题。",
+      "required_report_condition": "引用概率顺序不变性时应使用bayes_order_invariant_probabilities：非负权重、非负固定似然、两个单项证据质量和联合乘积质量严格为正。空Ω无法满足正质量，所以不会伪造概率实例。",
+      "semantic_limit": "w无需预先归一化，因其可以是先验的正比例权重；若称w为概率先验，应额外给出IsProbability w。数学证明使用有理数有限假设空间，没有形式化一般实值密度或连续贝叶斯模型。",
+      "historical_review": true,
+      "current_status": "addressed_by_scope_statements_in_final_report"
+    },
+    {
+      "id": "R06",
+      "file": "Reasoning/Models.lean",
+      "declarations": [
+        "bayes_commutes",
+        "bayes_order_invariant_probabilities",
+        "bayes_zero_persists",
+        "repeated_evidence_nonidempotent"
+      ],
+      "finding": "顺序不变只对同一固定假设空间上相同的两个似然因子成立，不能扩写为一切贝叶斯推理都无序效应。重复因子改变后验也不表示合理贝叶斯更新应重复计入同一观测。",
+      "required_report_condition": "两种顺序必须使用相同证据语义、相同初始权重和相同似然因子；若将因子解释为真实联合证据，需要其乘积与联合似然成正比（条件独立是充分条件之一）。历史改变似然、假设空间、策略或发生截断时不在此定理范围。零支持不能恢复只适用于纯乘法更新，不含假设生成或平滑注入。",
+      "historical_review": true,
+      "current_status": "addressed_by_scope_statements_in_final_report"
+    },
+    {
+      "id": "R07",
+      "file": "Reasoning/Models.lean",
+      "declarations": [
+        "Symbolic.revise",
+        "revision_preserves_position",
+        "continuation_differs_from_restart",
+        "revision_execution_noncommute"
+      ],
+      "finding": "revise把任意输入状态的rules全部替换为固定newRules；它不是对任意s.rules仅修改一条边的通用操作。对当前从oldRules构造的实例，确实只有A,a的规则变化。",
+      "required_report_condition": "将C与E的分叉表述为这一具体规则模型的构造性反例；不要声称已证明任意图中局部修订的框架性质。revision_preserves_position是操作定义中的建模约定，而不是关于现实推理器的发现。",
+      "historical_review": true,
+      "current_status": "addressed_by_scope_statements_in_final_report"
+    },
+    {
+      "id": "R08",
+      "file": "Reasoning/Models.lean",
+      "declarations": [
+        "Composition.independent_updates_commute",
+        "Composition.same_coordinate_noncommute"
+      ],
+      "finding": "独立更新交换性由两个函数分别只读取和修改自己的坐标获得。统计独立、向量正交或分处不同模块都不是这里的独立性条件。",
+      "required_report_condition": "只有在操作确实不读取/修改对方分量，且执行期间共享上下文不变时，才预测顺序交换。非交换反例也不能反推必须存在神经交互或具体空间几何。",
+      "historical_review": true,
+      "current_status": "addressed_by_scope_statements_in_final_report"
+    },
+    {
+      "id": "R09",
+      "file": "Reasoning/Stability.lean",
+      "declarations": [
+        "abstraction_error_step",
+        "error_tube",
+        "contraction_error_floor",
+        "nonexpansive_error_bound"
+      ],
+      "finding": "这些定理提供上界，不说明上界一定达到。度量状态误差受控也不自动推出答案正确率受控。",
+      "required_report_condition": "实际与抽象过程接收相同事件；一步缺陷和Lipschitz界在整个相关可达域均成立；若域受限须保证轨迹留在域内。经验误差非负，ε应作为非负缺陷界。若要推导答案保持，还需读出连续性、Lipschitz性质或决策间隔。由读出反馈选动作的闭环系统可能选出不同事件，不由现有同事件定理直接覆盖。",
+      "historical_review": true,
+      "current_status": "addressed_by_scope_statements_in_final_report"
+    },
+    {
+      "id": "R10",
+      "file": "Reasoning/Stability.lean",
+      "declarations": [
+        "oscillation"
+      ],
+      "finding": "当前仅证明双重取负恢复原值，包括固定点x=0；尚未形式化x≠0时的二周期、迭代序列或不收敛。",
+      "required_report_wording": "Lean已验证取负操作连续两次恢复原值。若报告‘非平凡振荡已形式化’，应增加例如1与−1不同以及交替迭代的证明。",
+      "historical_review": true,
+      "current_status": "resolved_by_nontrivial_two_cycle_and_flip_not_contractive"
+    },
+    {
+      "id": "R11",
+      "file": "Reasoning/Stability.lean",
+      "declarations": [
+        "no_position_only_update",
+        "two_positions_determine_next"
+      ],
+      "finding": "两个位置足以重建下一步只针对恒定速度memoryStep；一般带记忆系统可能需要更长历史，甚至没有有限延迟嵌入。",
+      "required_report_condition": "同一可见状态但不同未来是遗漏状态的构造性可能，不单独区分真实记忆、隐藏外因、随机性或未记录输入。",
+      "historical_review": true,
+      "current_status": "addressed_by_scope_statements_in_final_report"
+    },
+    {
+      "id": "R12",
+      "file": "Reasoning/Core.lean",
+      "declarations": [
+        "Machine",
+        "Machine.run",
+        "FutureEq"
+      ],
+      "finding": "核心接口是确定性、全定义、固定动作/查询类型的离散事件系统。非法操作、终止、随机转移、连续时间及动态假设类型尚未单独形式化。",
+      "required_report_condition": "可把终止/非法操作编码成吸收状态，也可把完整历史纳入状态，但这些是可选扩展，不应宣称当前代码已验证相应广义模型。操作时间也不是token时间或物理时间。",
+      "historical_review": true,
+      "current_status": "addressed_by_scope_statements_in_final_report"
+    }
+  ],
+  "recommended_empirical_prediction_template": {
+    "format": "在明确状态、允许输入与查询、读出和额外结构假设下，数学定理推出后续响应的条件性约束；与其不符只排除这组联合假设，而非单独排除一个整个模型家族。",
+    "examples": [
+      "固定假设集、固定且合法的似然乘积更新预测证据顺序不变；若观察到顺序效应，应先区分似然语义改变、目标改变、记忆限制或近似计算。",
+      "0≤L<1且缺陷界有效时，小扰动可受控；现有Lean定理只直接证明已经位于误差管内的轨迹继续受控。",
+      "规则更新保持位置是显式操作语义；继续和重启的分叉是该语义下的必要结果。",
+      "未来等价预测所有已声明有限操作与查询均无法区分；有限实验一致只提供有限覆盖证据，不能证明全称未来等价。"
+    ]
+  },
+  "status": "两轮独立规格与报告审查完成；旧意见保留为历史并标注处置，最终状态见final_review。",
+  "final_review": {
+    "date": "2026-12-01",
+    "scope": "复审RESEARCH.md、更新后的Stability.lean及新增Revision.lean；保留前次审查为历史记录，核验新增规格与报告覆盖；不是独立重跑Lean编译。",
+    "snapshot_sha256": {
+      "research/RESEARCH.md": "1430301276545a6b6c1218a5ae854c6fcc10a9f551107a171749217981e3f42b",
+      "Reasoning/Core.lean": "46a5b59ca102834280905ac8f35e3198006467f1548d9762b857703929fd8e30",
+      "Reasoning/Models.lean": "d5475131eee658b7bc18afba3591cfe7150f0d3a19ad3ad6a756a3f4788ba83f",
+      "Reasoning/Stability.lean": "faead09295af5802fde1177001d2ab1e0a0d095f2bc8a7b57ac87ce38c319861",
+      "Reasoning/Revision.lean": "d481efb6bfdbfd60a4389e346f1d120d2816d4dd123a5e05a9177b1a801c0e82"
+    },
+    "new_theorem_checks": [
+      {
+        "theorem": "geometric_error_bound",
+        "result": "有限步几何误差界对任意初始e0成立，要求L≥0、L≠1及递推上界；报告公式与规格一致。L>1时分母与分子同号，不影响代数界；没有把该定理冒充n趋于无穷的极限定理。"
+      },
+      {
+        "theorems": [
+          "nontrivial_two_cycle",
+          "flip_not_contractive"
+        ],
+        "result": "1与−1的非平凡二周期及不存在L<1的全局距离缩放上界均已显式陈述；解决旧R10。报告未声称已证明所有连续动力不收敛。"
+      },
+      {
+        "theorems": [
+          "lexRev_filter_positive",
+          "lexRev_filter_negative",
+          "lexRev_idempotent",
+          "mem_lexRev"
+        ],
+        "result": "通用稳定列表重排的块内顺序、幂等和元素保留均由定义支持；允许空表和重复项不使具体非空反例空洞。"
+      },
+      {
+        "theorems": [
+          "delayed_order_effect",
+          "lexRev_not_commutative",
+          "no_best_only_revision_rule"
+        ],
+        "result": "三个世界的明确非空实例揭示当前最优相同而后续修订不同；不存在仅以当前最优世界为状态的通用更新函数，由该实例直接反证。报告未宣称已形式化全部AGM或DP公设。"
+      }
+    ],
+    "report_findings": [
+      {
+        "id": "F01",
+        "severity": "重大表述问题，已修正",
+        "finding": "初稿把规范满射的条件唯一性写成任意满射唯一；现稿已加入与原状态投影相容的条件。",
+        "status": "resolved",
+        "checked_phrase": "在满足该相容条件的映射中它唯一"
+      },
+      {
+        "id": "F02",
+        "severity": "一般表述问题",
+        "finding": "继续与重启的结果不同依赖具体规则和初态；仅保存规则与位置不足以推出两种结果不同。应限定为所展示的C与E例子。",
+        "status": "resolved"
+      }
+    ],
+    "source_alignment": "未发现报告将工业案例推广为普遍认知定律，或把文献提出的KL、Koopman、混合自动机理论冒充当前Lean已验证的扩展。43条来源记录数量与四个JSON实际10+14+16+3一致；此数字是记录数，不必然是去重后的独立论文数。",
+    "link_check": {
+      "local_sources_and_review": "四个来源JSON和formal_review.json均存在。",
+      "verification_json": "已生成并读取；status=passed，65条定理；文件中所有源码SHA与当前文件一致。",
+      "confirmed_broken_links": [],
+      "opened_in_this_review": [
+        "https://proceedings.neurips.cc/paper_files/paper/2001/file/1e4d36177d71bbb3558e43af9577d70e-Paper.pdf",
+        "https://arxiv.org/abs/cond-mat/9907176",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5082587/",
+        "https://web.mit.edu/course/6/6.291/www/handouts/csiszar_Idiv.pdf",
+        "https://www2.eecs.berkeley.edu/Pubs/TechRpts/1996/Archive/ERL-96-28.pdf",
+        "https://arxiv.org/abs/1808.04258",
+        "https://georgejpappas.org/papers/J29.pdf",
+        "https://doi.org/10.1017/CBO9780511526664.007"
+      ],
+      "availability_limitations": "Rutten、Meseguer、AGM、Darwiche–Pearl的DOI在本次工具中部分无法跳转，但DOI与出版社题名记录及来源矩阵对应；Knuth–Bendix PDF及PLOS文章本次打开超时，已有原始来源阅读记录。超时/工具限制不判为坏链。ToT、GoT、Huginn、Fixed-Horizon、JMLR因果抽象链接已于本任务前段打开核验。",
+      "scope_limit": "不宣称逐条再次打开全部43条来源，也不把摘要核验写成全文审查。"
+    },
+    "verdict": "未发现新增Lean规格中的重大数学错误。复审发现的两处报告措辞均已修正；当前报告与代码及已核查来源范围一致。verification.json已生成，其65条定理列表与计数一致，全部所列源码SHA与当前文件一致；编译通过结论依据该验证记录，独立审查未重跑编译。",
+    "verification_record_review": {
+      "status": "passed",
+      "theorem_count_field": 65,
+      "actual_list_length": 65,
+      "source_hash_mismatches": [],
+      "allowed_axioms_recorded": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "scope": "核对现有验证记录及源码身份；未独立重跑Lean。"
+    }
+  }
+}

@@ -9,3 +9,6 @@ rev = "v4.36.0"
 
 [[lean_lib]]
 name = "Proof"
+
+[[lean_lib]]
+name = "Reasoning"

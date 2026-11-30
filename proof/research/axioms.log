@@ -1,0 +1,170 @@
+'Resymbol.Composition.left_invariant_step' does not depend on any axioms
+'Resymbol.Composition.right_invariant_step' does not depend on any axioms
+'Resymbol.Composition.product_invariant_run' does not depend on any axioms
+'Resymbol.Composition.independent_events_commute' does not depend on any axioms
+'Resymbol.Composition.independent_swap_in_context' does not depend on any axioms
+'Resymbol.Composition.product_run_factors' does not depend on any axioms
+'Resymbol.Composition.policies_commute_of_stable_choices' does not depend on any axioms
+'Resymbol.Composition.product_map_leftPolicyStep' does not depend on any axioms
+'Resymbol.Composition.product_map_rightPolicyStep' does not depend on any axioms
+'Resymbol.Composition.left_then_right_copy' does not depend on any axioms
+'Resymbol.Composition.right_then_left_copy' does not depend on any axioms
+'Resymbol.Composition.coupled_policy_order_effect' does not depend on any axioms
+'Resymbol.Motion.Machine.run_nil' does not depend on any axioms
+'Resymbol.Motion.Machine.run_cons' does not depend on any axioms
+'Resymbol.Motion.Machine.run_append' does not depend on any axioms
+'Resymbol.Motion.FutureEq.refl' does not depend on any axioms
+'Resymbol.Motion.FutureEq.symm' does not depend on any axioms
+'Resymbol.Motion.FutureEq.trans' does not depend on any axioms
+'Resymbol.Motion.FutureEq.read' does not depend on any axioms
+'Resymbol.Motion.FutureEq.step' does not depend on any axioms
+'Resymbol.Motion.relation_implies_futureEq' does not depend on any axioms
+'Resymbol.Motion.quotientMachine_step_project' depends on axioms: [Quot.sound]
+'Resymbol.Motion.quotientMachine_read_project' depends on axioms: [Quot.sound]
+'Resymbol.Motion.Abstraction.map_run' does not depend on any axioms
+'Resymbol.Motion.Abstraction.behavior_preserved' does not depend on any axioms
+'Resymbol.Motion.Abstraction.kernel_refines_futureEq' does not depend on any axioms
+'Resymbol.Motion.Abstraction.futureEq_iff' does not depend on any axioms
+'Resymbol.Motion.project_eq_iff_futureEq' depends on axioms: [propext, Quot.sound]
+'Resymbol.Motion.Abstraction.futureSufficient' does not depend on any axioms
+'Resymbol.Motion.minimizeEncoding_surjective' depends on axioms: [Quot.sound]
+'Resymbol.Motion.minimizeEncoding_unique' depends on axioms: [Quot.sound]
+'Resymbol.Motion.quotient_behaviorally_separated' depends on axioms: [propext, Quot.sound]
+'Resymbol.Motion.current_read_does_not_determine_future' does not depend on any axioms
+'Resymbol.Distinguish.wordLaw_of_surjective_abstraction' does not depend on any axioms
+'Resymbol.Distinguish.wordLaw_of_injective_abstraction' does not depend on any axioms
+'Resymbol.Distinguish.Conjugacy.wordLaw_iff' does not depend on any axioms
+'Resymbol.Distinguish.Conjugacy.idempotence_iff' does not depend on any axioms
+'Resymbol.Distinguish.Conjugacy.commutation_iff' does not depend on any axioms
+'Resymbol.Distinguish.idempotent_of_injective_intertwining' depends on axioms: [propext]
+'Resymbol.Distinguish.read_repetition_equal_of_idempotent_target' depends on axioms: [propext]
+'Resymbol.Distinguish.SoftVsLex.soft_repetition_changes_readout' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Resymbol.Distinguish.SoftVsLex.soft_witness_probability_valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Resymbol.Distinguish.SoftVsLex.soft_witness_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Distinguish.SoftVsLex.no_injective_soft_to_lex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Distinguish.SoftVsLex.no_soft_lex_state_conjugacy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Distinguish.SoftVsLex.no_matching_two_step_readouts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Resymbol.Distinguish.SoftVsLex.silent_behaviors_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.FiniteTesting.run_word' depends on axioms: [propext, Quot.sound]
+'Resymbol.FiniteTesting.run_replicate' depends on axioms: [propext, Quot.sound]
+'Resymbol.FiniteTesting.read_before_zero' depends on axioms: [propext, Quot.sound]
+'Resymbol.FiniteTesting.bounded_depth_agreement' depends on axioms: [propext, Quot.sound]
+'Resymbol.FiniteTesting.bounded_word_agreement' depends on axioms: [propext, Quot.sound]
+'Resymbol.FiniteTesting.separating_next_step' depends on axioms: [propext, Quot.sound]
+'Resymbol.FiniteTesting.not_future_equivalent' depends on axioms: [propext, Quot.sound]
+'Resymbol.FiniteTesting.finite_agreement_does_not_imply_future_equivalence' depends on axioms: [propext, Quot.sound]
+'Resymbol.Instances.ranked_step_idempotent' depends on axioms: [propext, Quot.sound]
+'Resymbol.Instances.affine_update_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Instances.affine_order_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Instances.affine_repetition_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Instances.contractive_events_noncommute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Instances.velocity_delay_inverse' depends on axioms: [propext]
+'Resymbol.Instances.delay_velocity_inverse' depends on axioms: [propext]
+'Resymbol.Instances.memory_encoding_bijective' depends on axioms: [propext]
+'Resymbol.Instances.memory_responses_agree' depends on axioms: [propext]
+'Resymbol.Interaction.futureEq_preserves_interaction' does not depend on any axioms
+'Resymbol.Interaction.abstraction_preserves_interaction' does not depend on any axioms
+'Resymbol.Models.Evidence.weight_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Models.Evidence.zero_weight_persists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Models.Evidence.normalized_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Models.Evidence.bayes_is_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Models.Evidence.normalize_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Models.Evidence.bayes_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Models.Evidence.bayes_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Models.Evidence.bayes_order_invariant_probabilities' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Resymbol.Models.Evidence.bayes_zero_persists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Models.Evidence.unit_likelihood_preserves_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Resymbol.Models.Evidence.repeated_evidence_nonidempotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Models.Symbolic.revision_preserves_position' depends on axioms: [propext]
+'Resymbol.Models.Symbolic.revised_continue_result' depends on axioms: [propext]
+'Resymbol.Models.Symbolic.revised_restart_result' depends on axioms: [propext]
+'Resymbol.Models.Symbolic.continuation_differs_from_restart' depends on axioms: [propext]
+'Resymbol.Models.Symbolic.position_observation_is_insufficient' depends on axioms: [propext]
+'Resymbol.Models.Symbolic.revision_execution_noncommute' depends on axioms: [propext]
+'Resymbol.Models.Composition.independent_updates_commute' does not depend on any axioms
+'Resymbol.Models.Composition.same_coordinate_noncommute' does not depend on any axioms
+'Resymbol.Observation.readout_error_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Observation.readout_trajectory_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Observation.positive_score_of_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Observation.negative_score_of_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Observation.above_threshold_of_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Observation.below_threshold_of_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Observation.threshold_answer_preserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Observation.threshold_answer_of_state_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Observation.arbitrarily_close_opposite_answers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Observation.no_uniform_threshold_tolerance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Observation.equality_at_margin_can_change_answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Observation.image_update_exists_iff' depends on axioms: [Classical.choice]
+'Resymbol.Probability.evidenceMass_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Probability.update_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Probability.update_none_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Probability.successful_update_is_bayes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Probability.failure_absorbing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Probability.failure_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Probability.valid_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Probability.failure_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Probability.successful_support_preservation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Probability.successful_run_preserves_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Probability.futureEq_iff_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Probability.combine_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Probability.posterior_evidenceMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Probability.posterior_evidenceMass_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Probability.two_steps_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Probability.two_steps_commute_successfully' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Probability.impossible_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Probability.bool_update_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Probability.bool_impossible_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.RandomWitness.law_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.RandomWitness.law_is_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.RandomWitness.first_is_fair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.RandomWitness.secondP_is_fair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.RandomWitness.secondQ_is_fair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.RandomWitness.fixed_action_marginals_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.RandomWitness.joint_event_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.RandomWitness.joint_trajectory_laws_differ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.RandomWitness.visible_policy_separates' does not depend on any axioms
+'Resymbol.RandomWitness.controlled_terminal_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.RandomWitness.controlled_terminal_laws_differ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Revision.lexRev_filter_positive' depends on axioms: [propext, Quot.sound]
+'Resymbol.Revision.lexRev_filter_negative' depends on axioms: [propext, Quot.sound]
+'Resymbol.Revision.lexRev_idempotent' depends on axioms: [propext, Quot.sound]
+'Resymbol.Revision.mem_lexRev' depends on axioms: [propext]
+'Resymbol.Revision.lexRev_perm' depends on axioms: [propext]
+'Resymbol.Revision.lexRev_length' depends on axioms: [propext]
+'Resymbol.Revision.lexRev_nodup_iff' depends on axioms: [propext, Quot.sound]
+'Resymbol.Revision.lexRev_ne_nil' depends on axioms: [propext]
+'Resymbol.Revision.lexRev_preserves_ranking' depends on axioms: [propext, Quot.sound]
+'Resymbol.Revision.initial_is_ranking' depends on axioms: [propext]
+'Resymbol.Revision.afterAB_is_ranking' depends on axioms: [propext, Quot.sound]
+'Resymbol.Revision.afterBA_is_ranking' depends on axioms: [propext, Quot.sound]
+'Resymbol.Revision.afterAB_ranking' does not depend on any axioms
+'Resymbol.Revision.afterBA_ranking' does not depend on any axioms
+'Resymbol.Revision.same_current_best' does not depend on any axioms
+'Resymbol.Revision.current_best_is_b' does not depend on any axioms
+'Resymbol.Revision.afterABC_ranking' does not depend on any axioms
+'Resymbol.Revision.afterBAC_ranking' does not depend on any axioms
+'Resymbol.Revision.delayed_order_effect' does not depend on any axioms
+'Resymbol.Revision.lexRev_not_commutative' does not depend on any axioms
+'Resymbol.Revision.no_best_only_revision_rule' does not depend on any axioms
+'Resymbol.Stability.abstraction_error_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Stability.error_tube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Stability.contraction_error_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Stability.geometric_error_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Stability.nonexpansive_error_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Stability.relax_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Stability.relax_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Stability.nontrivial_two_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Stability.flip_not_contractive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resymbol.Stability.no_position_only_update' depends on axioms: [propext, Quot.sound]
+'Resymbol.Stability.two_positions_determine_next' depends on axioms: [propext]
+'Resymbol.Stability.tolerance_not_transitive' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,6 +1,7 @@
 module
 
 import Mathlib.Tactic.Ring
+public import Reasoning
 
 namespace Resymbol
 

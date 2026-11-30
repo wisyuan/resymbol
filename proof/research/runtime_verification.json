@@ -1,0 +1,23 @@
+{
+  "lean_version": "4.36.0",
+  "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "lake_version": "5.0.0-src+611c117",
+  "installed_bin": "/workspace/.tools/lean-4.36.0-linux/bin",
+  "official_release": "https://github.com/leanprover/lean4/releases/tag/v4.36.0",
+  "archive_sha256": "2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb",
+  "digest_verification": "Downloaded archive sha256sum matched GitHub release API asset digest.",
+  "mathlib_revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "mathlib_cache_source": "https://cache.mathlib.org/mathlib4-master",
+  "additional_cache_modules": 1285,
+  "cache_command": "PATH=/workspace/.tools/lean-4.36.0-linux/bin:$PATH MATHLIB_CACHE_DIR=/workspace/.tools/mathlib-cache lake exe cache get Mathlib.Topology.MetricSpace.Basic Mathlib.Data.Real.Basic Mathlib.Tactic.FieldSimp Mathlib.Tactic.Linarith Mathlib.Tactic.NormNum Mathlib.Tactic.Push Mathlib.Algebra.BigOperators.Field Mathlib.Algebra.Order.Field.Rat",
+  "smoke_test": {
+    "command": "PATH=/workspace/.tools/lean-4.36.0-linux/bin:$PATH lake env lean /tmp/resymbol-runtime-smoke.lean",
+    "exit_code": 0,
+    "claim": "Integer binomial identity checked with Mathlib.Tactic.Ring; environment-only test, not a research model theorem."
+  },
+  "notes": [
+    "No toolchain or dependency versions changed.",
+    "Full research-project validation is recorded separately after model authors finish their edits.",
+    "Local binary install is outside the Git repository; standard elan with the pinned lean-toolchain is an alternative."
+  ]
+}

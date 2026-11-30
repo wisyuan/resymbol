@@ -1,0 +1,221 @@
+{
+  "checked_at": "2026-12-01",
+  "scope": "原始论文与工业研究中的搜索式推理、潜在状态推理、因果抽象、跨表达与形式证明；本记录不将这些实现视为普遍认知定律。",
+  "search_method": "分别检索主题和论文标题，并打开原始 arXiv、会议、JMLR、Anthropic 或 Goodfire 页面；摘要核验与正文核验逐项标注。非系统性综述，不声称文献穷尽。",
+  "sources": [
+    {
+      "id": "I01",
+      "title": "Tree of Thoughts: Deliberate Problem Solving with Large Language Models",
+      "authors": "Shunyu Yao, Dian Yu, Jeffrey Zhao, Izhak Shafran, Thomas L. Griffiths, Yuan Cao, Karthik Narasimhan",
+      "year": 2023,
+      "publication": "NeurIPS 2023",
+      "url": "https://arxiv.org/abs/2305.10601v2",
+      "source_claim": "以文本片段为搜索节点，结合候选生成、自评、前瞻和回溯，在三类任务上展示外部搜索控制的效果。",
+      "our_inference": "候选状态可取搜索前沿、已探索图和控制策略；回溯要求保留分支状态。该设计提供一种可实现的离散转移机制，不能据此认定未改造模型内部采用树搜索。",
+      "verification": "已打开原始 arXiv 摘要与版本记录：v2，2023-12-03。"
+    },
+    {
+      "id": "I02",
+      "title": "Graph of Thoughts: Solving Elaborate Problems with Large Language Models",
+      "authors": "Maciej Besta et al.",
+      "year": 2024,
+      "publication": "AAAI 2024；预印本始于2023",
+      "url": "https://arxiv.org/abs/2308.09687v4",
+      "source_claim": "用有向依赖图组织生成信息，并允许聚合、改进与反馈操作；这是可扩展的提示与执行框架。",
+      "our_inference": "单路径状态转移可推广到图或超图重写，合并多个前提的算子自然具有多输入类型。图结构是外部控制设计，不能直接作为神经活动结构的证据。",
+      "verification": "已打开原始 arXiv 摘要、作者和 AAAI 期刊信息；v4，2024-02-06。"
+    },
+    {
+      "id": "I03",
+      "title": "Training Large Language Models to Reason in a Continuous Latent Space",
+      "authors": "Shibo Hao, Sainbayar Sukhbaatar, DiJia Su, Xian Li, Zhiting Hu, Jason Weston, Yuandong Tian",
+      "year": 2025,
+      "publication": "COLM 2025；预印本2024，核验版本v4更新于2026-08-23",
+      "url": "https://arxiv.org/html/2412.06769v4",
+      "source_claim": "Coconut把末端隐藏状态直接作为下一输入嵌入，训练连续潜在推理；论文通过构造的逻辑任务分析将部分行为解释为潜在树搜索。",
+      "our_inference": "可写成潜在状态反馈系统，但完整状态必须包括后续计算会读取的上下文或缓存。实值向量实现不蕴含概率混合语义、流形结构、全局连续性或多分支被实际使用。",
+      "verification": "已读原始摘要和正文 §3 的递推构造、§4及附录任务定义；并与I14的不同训练方式结果交叉比较。"
+    },
+    {
+      "id": "I04",
+      "title": "Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach",
+      "authors": "Jonas Geiping, Sean McLeish, Neel Jain, John Kirchenbauer, Siddharth Singh, Brian R. Bartoldson, Bhavya Kailkhura, Abhinav Bhatele, Tom Goldstein",
+      "year": 2025,
+      "publication": "原始研究论文，arXiv v2",
+      "url": "https://arxiv.org/html/2502.05171v2",
+      "source_claim": "Huginn采用重复核心块增加测试时计算；正文 §7 在选定token轨迹上观察固定点、轨道、定向漂移，以及不同初始化的类似轨迹。",
+      "our_inference": "受控离散动力系统是自然候选。其‘路径独立’观察不等于全局收缩定理；轨道或漂移要求保留非收缩子类。循环深度、token序号和交互轮次应分开。",
+      "verification": "已读原始摘要、正文架构说明及 §7 Path Independence、附录B轨迹说明；v2，2025-02-17。"
+    },
+    {
+      "id": "I05",
+      "title": "Causal Abstractions of Neural Networks",
+      "authors": "Atticus Geiger, Hanson Lu, Thomas Icard, Christopher Potts",
+      "year": 2021,
+      "publication": "NeurIPS 2021",
+      "url": "https://arxiv.org/abs/2106.02997v2",
+      "source_claim": "将神经表征与可解释因果模型变量对齐，以交换干预验证其因果性质；在MQNLI任务上发现BERT实现部分自然逻辑结构。",
+      "our_inference": "跨实现对应应同时保持操作和可允许的干预，而非只保持答案或相关性。可形式化交换图，但其成立对具体系统仍是额外假设。",
+      "verification": "已打开原始 arXiv 摘要和版本信息；v2，2021-10-27。"
+    },
+    {
+      "id": "I06",
+      "title": "Causal Abstraction: A Theoretical Foundation for Mechanistic Interpretability",
+      "authors": "Atticus Geiger, Duligur Ibeling, Amir Zur, Maheep Chaudhary, Sonakshi Chauhan, Jing Huang, Aryaman Arora, Zhengxuan Wu, Noah Goodman, Christopher Potts, Thomas Icard",
+      "year": 2025,
+      "publication": "Journal of Machine Learning Research 26(83):1–64",
+      "url": "https://www.jmlr.org/papers/v26/23-0058.html",
+      "source_claim": "将因果抽象从机制替换推广至机制变换，为模块特征、多义神经元、分级忠实度等给出统一形式基础。",
+      "our_inference": "抽象映射可以成为多候选数学模型之间的共同接口；必须明确允许的变换集合，不能由一般结构保留推导任意干预保留。",
+      "verification": "已打开JMLR正式论文摘要、作者、卷期页码；本项未逐条重证其完整理论。"
+    },
+    {
+      "id": "I07",
+      "title": "Let's Verify Step by Step",
+      "authors": "Hunter Lightman, Vineet Kosaraju, Yura Burda, Harri Edwards, Bowen Baker, Teddy Lee, Jan Leike, John Schulman, Ilya Sutskever, Karl Cobbe",
+      "year": 2023,
+      "publication": "OpenAI研究论文",
+      "url": "https://arxiv.org/abs/2305.20050",
+      "source_claim": "比较结果监督和逐步过程监督，在MATH问题上报告过程监督的优势，并发布PRM800K逐步反馈标签。",
+      "our_inference": "生成器、评估器和停止控制可分开建模。学习所得过程分数属于经验评估，不能替代Lean内核对命题的证明检查，也不能证明文本步骤忠实反映内部机制。",
+      "verification": "已打开原始 arXiv 摘要及作者信息；2023-05-31。"
+    },
+    {
+      "id": "I08",
+      "title": "On the Biology of a Large Language Model",
+      "authors": "Jack Lindsey et al., Anthropic",
+      "year": 2025,
+      "publication": "工业研究报告，2025-03-27",
+      "url": "https://transformer-circuits.pub/2025/attribution-graphs/biology.html",
+      "source_claim": "在Claude 3.5 Haiku的特定例子中研究多跳、诗歌规划和多语言电路；报告可分别干预的部分操作、对象与语言因素，并明确结果是局部案例。",
+      "our_inference": "语义更新与语言读出分层具有候选意义；共享局部电路既不证明全局统一坐标，也不证明所有推理都能分离M、x、c。",
+      "verification": "已读正文Introduction、多语言电路及Limitations；作者明确长链误差、单token分析和替代模型不完备。"
+    },
+    {
+      "id": "I09",
+      "title": "Circuit Tracing: Revealing Computational Graphs in Language Models",
+      "authors": "Emmanuel Ameisen et al., Anthropic",
+      "year": 2025,
+      "publication": "工业研究报告，2025-03-27",
+      "url": "https://transformer-circuits.pub/2025/attribution-graphs/methods.html",
+      "source_claim": "以跨层transcoder建立局部替代模型并输出归因图；正文说明低重建误差并不保证机制忠实，较远下游干预预测更困难。",
+      "our_inference": "候选闭合性必须显式列为条件。一步近似正确不能自动推出长期精确，可推导带Lipschitz常数的误差传播界。",
+      "verification": "已读方法摘要、Evaluating Mechanistic Faithfulness与Limitations中的Mechanistic Faithfulness。"
+    },
+    {
+      "id": "I10",
+      "title": "The Platonic Representation Hypothesis",
+      "authors": "Minyoung Huh, Brian Cheung, Tongzhou Wang, Phillip Isola",
+      "year": 2024,
+      "publication": "研究论文，arXiv v5",
+      "url": "https://arxiv.org/abs/2405.07987v5",
+      "source_claim": "报告模型规模与跨模态表示距离的趋同，并提出共享统计现实模型的假说，同时讨论限制和反例。",
+      "our_inference": "表示相似可提示寻找共同商空间，但仅靠几何相似不能推出更新算子共轭、因果等价或载体无关的普遍推理规律。",
+      "verification": "已打开原始 arXiv 摘要和版本记录；v5，2024-07-25。"
+    },
+    {
+      "id": "I11",
+      "title": "Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting",
+      "authors": "Miles Turpin, Julian Michael, Ethan Perez, Samuel R. Bowman",
+      "year": 2023,
+      "publication": "NeurIPS 2023",
+      "url": "https://arxiv.org/abs/2305.04388v2",
+      "source_claim": "在受测模型与任务中，输入中的偏置信息可改变答案而未被生成解释承认；文本解释可能合理但不忠实。",
+      "our_inference": "读出R一般不可逆；相同文本链不能保证相同内部状态。后续状态应以响应与允许操作界定，而不能仅以自述定义。",
+      "verification": "已打开原始 arXiv 摘要和版本记录；v2，2023-12-09。"
+    },
+    {
+      "id": "I12",
+      "title": "Rethinking Fixed-Horizon Latent Reasoning",
+      "authors": "Tianxiang Chen, Jingyuan Zhou, Weiming Yang, Kaidi Yang",
+      "year": 2026,
+      "publication": "预印本，2026-11-18，v1",
+      "url": "https://arxiv.org/html/2611.24001v1",
+      "source_claim": "在所测潜在CoT模型上，后期步骤会重组候选支持，可能推翻已居首位的正确候选；提出根据剩余进展自适应停止的方法。",
+      "our_inference": "不应将推理步数或状态位移定义为单调正确性。若使用势函数，必须说明它度量内部目标而非真值；停止策略作为控制状态进入模型。",
+      "verification": "已读原始摘要、正文 §3 的阶段与干预分析、§4 的进展定义；预印本结果尚不作为跨模型普遍结论。"
+    },
+    {
+      "id": "I13",
+      "title": "Interpreting Inkling 2 Mini",
+      "authors": "Andrew Lee, Kamesh Krishnamurthy, Jack Merullo, Dan Balsam, Ekdeep Singh Lubana",
+      "year": 2026,
+      "publication": "Goodfire工业研究报告，2026-11-20",
+      "url": "https://www.goodfire.com/research/interpreting-inkling-2-mini/",
+      "source_claim": "分析循环模型中跨块、跨层和跨循环的信息读取；架构保留上一循环块输出并通过跨循环注意力读取。",
+      "our_inference": "只取一个局部隐藏向量可能不构成闭合状态；将必要缓存纳入后才能主张一阶Markov表示。文中‘未来层’指层编号在既有循环中的输出，并非逆时间因果。",
+      "verification": "已读官方正文的架构与信息流说明；作者称其为初步发现。"
+    },
+    {
+      "id": "I14",
+      "title": "The Illusion of Superposition? A Principled Analysis of Latent Thinking in Language Models",
+      "authors": "Michael Rizvi-Martel, Guillaume Rabusseau, Marius Mosbach",
+      "year": 2026,
+      "publication": "COLM 2026 pre-proceedings",
+      "url": "https://proceedings.colm.cc/paper_files/paper/2026/hash/e91fb65c6324a984ea9ef39a5b84af04-Abstract-Conference.html",
+      "source_claim": "比较免训练、微调和从头训练三种潜在推理设置；其探针分析仅在从头训练设置发现利用多候选叠加的迹象，另两种设置存在塌缩或捷径。",
+      "our_inference": "候选集合/概率分布是明确的建模假设，不是连续向量的必然解释。相同表现和潜在容量可以对应不同算法，需给出无法区分条件。",
+      "verification": "已打开官方会议摘要与作者信息；正文尚未逐段审阅，摘要使用‘迹象’的证据强度保留。"
+    },
+    {
+      "id": "I15",
+      "title": "LeanDojo: Theorem Proving with Retrieval-Augmented Language Models",
+      "authors": "Kaiyu Yang et al.",
+      "year": 2023,
+      "publication": "NeurIPS 2023 Datasets and Benchmarks",
+      "url": "https://arxiv.org/abs/2306.15626v2",
+      "source_claim": "提供与Lean证明环境交互的开放工具链、前提检索和ReProver，支持可复现的形式定理证明研究。",
+      "our_inference": "推理候选可按证明状态及合法tactic转移建模；Lean通过说明所提交命题成立，不说明所选状态模型真实描述神经推理。",
+      "verification": "已打开原始 arXiv 摘要、作者和版本记录；v2，2023-10-27。"
+    },
+    {
+      "id": "I16",
+      "title": "DeepSeek-Prover-V2: Advancing Formal Mathematical Reasoning via Reinforcement Learning for Subgoal Decomposition",
+      "authors": "Z.Z. Ren et al., DeepSeek",
+      "year": 2025,
+      "publication": "工业研究论文，arXiv v2",
+      "url": "https://arxiv.org/abs/2504.21801v2",
+      "source_claim": "以递归子目标分解和已解决子目标的形式证明构造训练过程，开发面向Lean 4的模型。",
+      "our_inference": "候选生成与正确性验收可以解耦；递归分解对应有依赖的证明图。此类成功是求证算法的成果，不能用来替代对拟建理论定义和定理覆盖面的审查。",
+      "verification": "已打开原始 arXiv 摘要、作者和版本记录；v2，2025-07-18。"
+    }
+  ],
+  "synthesis": {
+    "candidate_forms": [
+      {
+        "name": "带控制和证据缓存的图重写",
+        "state": "s=(M,x,c,H)，x包含候选图/搜索前沿，H包含必要的证据与分支缓存",
+        "motion": "s --u--> s'，合并推理使用多输入规则，撤销/回溯使用显式栈或持久版本",
+        "conditional_prediction": "若候选保留和回溯确实是机制，同一答案但不同未决分支状态会在后续证据下出现不同续推；删除无后续作用的缓存才不改变响应。",
+        "lean_targets": "规则的类型/不变量保持；在已声明可交换操作下证明交换；对有依赖操作给出不交换反例。"
+      },
+      {
+        "name": "非收缩受控潜在动力系统",
+        "state": "s属于含必要记忆的实向量/乘积状态空间",
+        "motion": "s_(t+1)=F_u(s_t)，y=R(s_t,q)，控制包含停止或继续",
+        "conditional_prediction": "只有额外收缩条件才预测初始化差异衰减；一般F允许轨道、漂移和正确候选反转。",
+        "lean_targets": "若一步误差≤ε且抽象更新L-Lipschitz，则n步误差≤L^n e0 + εΣ_(k<n)L^k；给出有界状态仍不收敛的反例。"
+      },
+      {
+        "name": "允许干预集合上的行为/因果抽象",
+        "state": "底层状态h经π映为抽象状态s，输入或干预由e映射",
+        "motion": "π(F(h,e(u)))=Φ(π(h),u)，并要求读出保持",
+        "conditional_prediction": "如果精确交换图成立，任何允许操作序列的后果均保持；只拟合某些查询则不能推断未包括的干预。",
+        "lean_targets": "一步交换推出有限序列交换；抽象映射复合保持交换；同答案不推出同未来行为的有限反例。"
+      }
+    ],
+    "nonimplications": [
+      "连续数值实现不推出多分支叠加语义。",
+      "几何对齐不推出更新算子或干预保持。",
+      "一步重建准确不推出长期闭合。",
+      "更多内部步骤不推出更高正确率。",
+      "可读文本解释不推出机制忠实。",
+      "Lean验证条件定理不推出建模前提的经验真实性。"
+    ],
+    "remaining_gaps": [
+      "本轮是宽范围一手来源核验，还不是系统综述或复现实验。",
+      "近期期刊/会议/预印本与工业博客的证据性质应分别保留。",
+      "尚未为所有候选模型建立跨模型不可约性、最小状态维度或完备分类定理。"
+    ]
+  }
+}

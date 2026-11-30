@@ -1,0 +1,42 @@
+{
+  "checked_on": "2026-12-01",
+  "search_queries": [
+    "bisimulation metrics approximate bisimulation dynamical systems Girard Pappas 2007",
+    "Pappas bisimulation nonlinear systems exact abstraction quotient state controllability observability"
+  ],
+  "sources": [
+    {
+      "title": "Approximation Metrics for Discrete and Continuous Systems",
+      "authors": "Antoine Girard; George J. Pappas",
+      "year": 2007,
+      "url": "https://georgejpappas.org/papers/J29.pdf",
+      "publication": "IEEE Transactions on Automatic Control 52(5), 782–798",
+      "verification": "已打开作者网站全文，核对摘要及第II节状态、标签、观测和转移的定义。",
+      "source_claim": "以度量转移系统统一处理离散与连续系统，区分近似语言包含、模拟和双模拟，研究组合与Lyapunov型函数。",
+      "our_inference": "候选推理模型应显式给出输入与读出，并区分精确行为商与带误差的近似抽象。本文是系统理论背景，不是认知机制证据。",
+      "limits": "本项目目前只形式化确定性有限操作串与单向近似误差递推，未形式化本文完整双模拟理论。"
+    },
+    {
+      "title": "Approximate bisimulation relations for constrained linear systems",
+      "authors": "Antoine Girard; George J. Pappas",
+      "year": 2007,
+      "url": "https://georgejpappas.org/papers/J30.pdf",
+      "publication": "Automatica 43, 1307–1317",
+      "verification": "已打开全文，核对第2节定义1至3及输入、Lipschitz、紧致性条件。",
+      "source_claim": "以观测精度和双向轨迹匹配定义近似双模拟；对受限线性系统构造可计算的双模拟函数。",
+      "our_inference": "仅有当前状态接近不能保证以后接近，必须证明更新传播误差有界。",
+      "limits": "其连续时间与受限线性系统结论不能直接套用于任意LLM；本项目离散Lipschitz递推是独立推导。"
+    },
+    {
+      "title": "A composition theorem for bisimulation functions",
+      "authors": "Antoine Girard",
+      "year": 2013,
+      "url": "https://arxiv.org/abs/1304.5153",
+      "version": "v2, 2013-06-28",
+      "verification": "已打开arXiv原始摘要与版本信息。",
+      "source_claim": "研究从互联子系统的双模拟函数构造整体双模拟函数。",
+      "our_inference": "分模块建立表示以后，需要额外证明组合性质；不能把各模块单独成立推成任意耦合也成立。",
+      "limits": "尚未核查全文组合条件，暂仅作为后续精读线索，不用于本轮具体定理。"
+    }
+  ]
+}

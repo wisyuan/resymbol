@@ -1,0 +1,276 @@
+{
+  "schema_version": 1,
+  "recorded_date": "2026-12-01",
+  "scope": "离散推理、知识修订、关系重写与组合语义的原始文献及独立数学候选；不依赖实验线。",
+  "source_policy": "source_claim 是经原始论文、作者存档或机构论文摘要核对的主张；our_inference 是本研究推导，不归因给文献；所有经验现象均为条件性预测。",
+  "sources": [
+    {
+      "id": "AGM1985",
+      "title": "On the logic of theory change: Partial meet contraction and revision functions",
+      "authors": [
+        "Carlos E. Alchourrón",
+        "Peter Gärdenfors",
+        "David Makinson"
+      ],
+      "year": 1985,
+      "type": "peer_reviewed_journal",
+      "url": "https://doi.org/10.2307/2274239",
+      "read_url": "https://www.cambridge.org/core/journals/journal-of-symbolic-logic/article/abs/on-the-logic-of-theory-change-partial-meet-contraction-and-revision-functions/7ED837BAD5FB6D9A7C77906D73527F9C",
+      "verified_passage": "出版社摘要及期卷信息，摘要第1至5段；JSL 50(2), 510–530。页面2014为网络上线时间，非发表年。",
+      "source_claim": "研究通过若干不再蕴涵待删命题的极大子理论之交构造 partial meet contraction，并给出与相应理性公设的表示定理。",
+      "our_inference": "可把情境模型修订建成结构化的理论收缩/加入过程；但所选‘尽量少改’的选择函数属于建模假设。",
+      "boundary": "公设化规范理论，不证明生物或语言模型实际遵循这些公设；逻辑闭包还隐含无计算资源限制。"
+    },
+    {
+      "id": "DP1997",
+      "title": "On the logic of iterated belief revision",
+      "authors": [
+        "Adnan Darwiche",
+        "Judea Pearl"
+      ],
+      "year": 1997,
+      "type": "peer_reviewed_journal",
+      "url": "https://doi.org/10.1016/S0004-3702(96)00038-0",
+      "read_url": "https://cris.technion.ac.il/en/publications/on-the-logic-of-iterated-belief-revision/",
+      "author_pdf": "https://ftp.cs.ucla.edu/pub/stat_ser/R202.pdf",
+      "verified_passage": "机构所存原论文摘要完整3段。作者PDF文本层乱码，使用机构摘要核对，未声称通读证明。",
+      "source_claim": "AGM公设不能充分限制多次修订时条件信念的保持；论文提出额外公设，允许修订依赖超出当前信念集合的认知状态，并给出模型表示定理。",
+      "our_inference": "当前答案一致、当前信念集一致，不保证对后来证据具有相同响应；潜在排序应列为显式状态候选。",
+      "boundary": "认知状态及其排序是数学构造；不能从该定理直接推出任何特定神经实现。"
+    },
+    {
+      "id": "KM1992",
+      "title": "On the difference between updating a knowledge base and revising it",
+      "authors": [
+        "Hirofumi Katsuno",
+        "Alberto O. Mendelzon"
+      ],
+      "year": 1992,
+      "earlier_version": "KR 1991, pp.387–394",
+      "type": "research_book_chapter",
+      "url": "https://doi.org/10.1017/CBO9780511526664.007",
+      "read_url": "https://www.inf.unibz.it/franconispace/lib/exe/fetch.php?media=organisation:sakt:2013:6.pdf",
+      "verified_passage": "原章第1节、2.1节；正文前4页，出版社确认印刷年1992。",
+      "source_claim": "修订处理静态世界的新信息；更新处理所描述世界本身的变化。文章为更新给出不同公设，并用可能世界上的次序刻画相应算子。",
+      "our_inference": "输入应带类型：报告新证据、改变被模拟世界、修订规则、改变控制目标；没有输入语义区分的一般 U 不足以指定理性约束。",
+      "boundary": "信息状态变化不等于现实物理变化；世界动作层仍需与推理操作层分开。"
+    },
+    {
+      "id": "BMS1999",
+      "title": "The Logic of Public Announcements, Common Knowledge, and Private Suspicions",
+      "authors": [
+        "Alexandru Baltag",
+        "Lawrence S. Moss",
+        "Sławomir Solecki"
+      ],
+      "year": 1999,
+      "earlier_version": "TARK 1998",
+      "type": "institutional_research_report",
+      "url": "https://ir.cwi.nl/pub/4497/04497D.pdf",
+      "verified_passage": "CWI SEN-R9922；摘要、第1.3节和命题4.3。所读为1999扩展报告，不把报告年份写成1998。",
+      "source_claim": "将状态与认知行动均表示为Kripke结构，用满足前置条件的受限乘积更新；命题4.3给出连续行动与组合行动的更新同构及组合结合性。",
+      "our_inference": "多轮输入不仅携带内容，还可改变‘谁知道谁知道什么’的关系结构；推理轨迹可视为带前置条件的模型变换。",
+      "boundary": "报告主体处理不改变世界事实的纯认知行动，事实变化需扩展；逻辑真值语义并不刻画实际计算成本。"
+    },
+    {
+      "id": "MES1992",
+      "title": "Conditional rewriting logic as a unified model of concurrency",
+      "authors": [
+        "José Meseguer"
+      ],
+      "year": 1992,
+      "type": "peer_reviewed_journal",
+      "url": "https://doi.org/10.1016/0304-3975(92)90182-F",
+      "read_url": "https://experts.illinois.edu/en/publications/conditional-rewriting-logic-as-a-unified-model-of-concurrency/",
+      "verified_passage": "作者机构论文记录原始摘要完整3段，TCS 96(1),73–155。",
+      "source_claim": "模结构等式的条件重写统一描述多种并发模型；重写演化对应逻辑演绎，论文建立模型理论并定义Maude语言。",
+      "our_inference": "把概念配置写作类型化关系项/图，推理操作为局部有向重写，M保存当前规则，x保存配置与推导前沿，c选择可执行规则。",
+      "boundary": "一个很一般的表示框架本身缺乏特异预测，必须指定规则、调度及不变量；程序模型成功不等于自然推理机制已识别。"
+    },
+    {
+      "id": "KB1970",
+      "title": "Simple Word Problems in Universal Algebras",
+      "authors": [
+        "Donald E. Knuth",
+        "Peter B. Bendix"
+      ],
+      "year": 1970,
+      "type": "research_book_chapter",
+      "url": "https://www.cs.tufts.edu/~nr/cs257/archive/don-knuth/knuth-bendix.pdf",
+      "verified_passage": "原论文摘要与引言，pp.263–297；PDF页0–1。",
+      "source_claim": "通过良序定向等式、检查规则完备性并补入后果，处理若干代数字问题；完整规约系统让等式判定归结为共同规约结果，但算法并非对所有问题都成功。",
+      "our_inference": "可将‘推理到稳定状态’条件化为终止性与合流性问题；不能无条件假定所有推理路径有同一正常形。",
+      "boundary": "规约复杂度下降不等于答案正确率单调增加；求证任务和模型修订可破坏原有终止度量。"
+    },
+    {
+      "id": "GENTNER1983",
+      "title": "Structure-Mapping: A Theoretical Framework for Analogy",
+      "authors": [
+        "Dedre Gentner"
+      ],
+      "year": 1983,
+      "type": "peer_reviewed_journal",
+      "url": "https://groups.psych.northwestern.edu/gentner/papers/Gentner83.2b.pdf",
+      "verified_passage": "原论文摘要、引言与初始假设，Cognitive Science 7,155–170。",
+      "source_claim": "类比映射强调对象间关系与高阶关系组成的系统结构，区别于表面属性重合。",
+      "our_inference": "跨表达与跨载体等价应检验关系和操作的保持，可用图同构、同态或函子表述，不必要求坐标一致。",
+      "boundary": "结构保持类比并不保证任意源域结论在目标域为真；映射的适用前提必须另列。"
+    },
+    {
+      "id": "CSC2010",
+      "title": "Mathematical Foundations for a Compositional Distributional Model of Meaning",
+      "authors": [
+        "Bob Coecke",
+        "Mehrnoosh Sadrzadeh",
+        "Stephen Clark"
+      ],
+      "year": 2010,
+      "type": "research_paper",
+      "url": "https://arxiv.org/abs/1003.4394",
+      "read_url": "https://arxiv.org/html/1003.4394v1",
+      "verified_passage": "原文摘要、第1节及第2.2节；原文明确实际实现留作未来工作。",
+      "source_claim": "用pregroup语法类型和范畴态射把词向量组合为统一句子意义空间，语法规约导出语义组合；布尔标量变体对应关系语义。",
+      "our_inference": "组合层可为离散、概率与连续候选提供共同接口，要求同一操作表达在语义映射下保持组合。",
+      "boundary": "句子意义组合不是多轮推理动力学；函子律不能代替状态、更新方程或经验拟合。"
+    },
+    {
+      "id": "KM1989",
+      "title": "A Unified View of Propositional Knowledge Base Updates",
+      "authors": [
+        "Hirofumi Katsuno",
+        "Alberto O. Mendelzon"
+      ],
+      "year": 1989,
+      "type": "peer_reviewed_conference",
+      "url": "https://ijcai.org/proceedings/1989/226",
+      "verified_passage": "原会议摘要及原文第1节、3.1节，IJCAI 1989,1413–1418。",
+      "source_claim": "用解释之间的次序刻画命题修订，区分消去与收缩，并说明一般情况下无法撤销上次更新以恢复先前状态。",
+      "our_inference": "若状态更新是多对一，回溯能力要求额外保存历史、证据或旧状态；不能把撤销默认当作更新的逆算子。",
+      "boundary": "1989文章的update用法较宽，勿与1991/1992专指世界变化的update混用；不可逆性结论需按具体算子的假设理解。"
+    },
+    {
+      "id": "RUTTEN2000",
+      "title": "Universal coalgebra: a theory of systems",
+      "authors": [
+        "J. J. M. M. Rutten"
+      ],
+      "year": 2000,
+      "type": "peer_reviewed_journal",
+      "url": "https://doi.org/10.1016/S0304-3975(00)00056-6",
+      "read_url": "https://pages.jh.edu/rrynasi1/NewFoundations4Math/Literature/Coalgebras/Rutten2000UniversalCoalgebra-ATheoryOfSystems.pdf",
+      "verified_passage": "原论文第3节Moore机器（p.22）；命题8.2（pp.40–41）；定理9.3及例9.5（pp.42–43）。",
+      "source_claim": "用余代数统一描述状态、输入与输出；最大双模拟的商给出简单系统，终余代数中的行为像刻画双模拟等价；确定性自动机的语言行为是一个具体实例。",
+      "our_inference": "固定查询族Q时，可把输出字母取为Y^Q；确定性状态s的行为是所有有限操作词后的查询响应。以行为相等作商得到相应最小语义状态，这属于标准Moore/余代数语义的实例。",
+      "boundary": "只覆盖所选操作与查询。有限测试不能证明全称未来等价；确定性结论不能未经改写直接搬到随机或非确定性系统。终行为空间与一个特定系统实际可达的最小商不同。"
+    }
+  ],
+  "models": [
+    {
+      "id": "D1",
+      "name": "受控关系重写系统",
+      "status": "candidate_not_empirically_established",
+      "state": "s=(M,x,c), M=(Σ,E,R)为类型签名、结构等式与重写规则；x为概念配置/证明前沿；c为目标和调度。",
+      "transition": "s —u→ s' 是带标签关系，允许分支、部分定义、回溯；规则修订作为改变M的显式元操作，普通规约保持M。",
+      "source_claim": "重写逻辑与完备规约系统提供相关数学工具，见MES1992、KB1970。",
+      "our_inference": "离散语义状态可通过有向的关系操作组织，表达字符串仅是读出；不要求一次规约对应一个token。",
+      "formalization_targets": [
+        {
+          "claim": "在固定M下，每步严格降低自然数秩V，则任意有限轨迹长度≤初始V，因此不存在无限步轨迹。",
+          "assumptions": "V:S→Nat；每个合法step使V严格下降。",
+          "proof_plan": "对路径归纳，累加下降不等式；不是把终止性本身设为公理。"
+        },
+        {
+          "claim": "若重写系统合流，则从同一状态可达的两个正常形相等；终止性保证正常形存在。",
+          "assumptions": "合流性、不可继续规约的正常形定义；存在性另需终止。",
+          "proof_plan": "由合流获得公共后继；正常形迫使公共后继等于各端点。"
+        },
+        {
+          "claim": "两个局部操作在指定状态域交换，且保持彼此适用性，则交换相邻独立步骤不改变终态；由相邻交换生成的轨迹等价保持终态。",
+          "assumptions": "须给出实际独立性条件；不能只把操作名不同认作独立。",
+          "proof_plan": "一步交换引理和轨迹上下文归纳。"
+        }
+      ],
+      "counterexamples": [
+        "0→1,0→2且1、2均终止：有终止性而无唯一正常形。",
+        "0→0：合流但不终止；合流性不能推出会停止。",
+        "共享位置变量上的assignLeft和assignRight次序不同得到不同终态；不满足独立性就没有并行交换律。"
+      ],
+      "conditional_phenomena": "若拟议系统实际满足固定规则下的合流与终止，则改变合法调度可以改变中间路径而保持终态；若出现稳定终态分叉，应区分规则冲突、控制差异及合流假设失败。"
+    },
+    {
+      "id": "D2",
+      "name": "带潜在排序的认知状态与事件更新",
+      "status": "candidate_not_empirically_established",
+      "state": "有限可能世界Ω，加可信度全预序≼、认知关系R_i及当前关注目标c；当前信念只读出最小世界集。",
+      "transition": "纯证据修订可选词典序提升：满足证据A的世界全部排在不满足A者之前，并在两组内保持旧排序。世界动作另用W→P(W)转移；不把二者混为一个无类型操作。",
+      "source_claim": "AGM1985、DP1997、KM1992与BMS1999分别处理收缩/修订、迭代修订、世界变化和认知事件。",
+      "our_inference": "多轮推理需要保存影响未来证据处理的条件倾向；当前断言集合可能只是有损读出。",
+      "formalization_targets": [
+        {
+          "claim": "以当前最佳世界集合为投影，一般不存在闭合的多轮修订算子。",
+          "assumptions": "Ω={a,b,c}；两个严格排序a<b<c和a<c<b；更新选择证据内最佳世界。",
+          "proof_plan": "两初态同投影{a}；证据{b,c}后分别得{b}和{c}；使用函数同值替换导出矛盾。"
+        },
+        {
+          "claim": "对固定世界域、真值不随更新改变的命题证据，过滤支持集满足 (W∩A)∩B=(W∩B)∩A；这不推广到含知识算子的动态公式。",
+          "assumptions": "A、B是固定世界子集，不是更新后重算真值的模态公式。",
+          "proof_plan": "集合外延性与命题结合/交换律。"
+        },
+        {
+          "claim": "词典序修订一般不交换；甚至两顺序的当前最佳世界相同，后续查询仍可不同。",
+          "assumptions": "初排序a<b<c；A={a,b},B={b,c},C={a,c}。",
+          "proof_plan": "先A后B得到b<c<a，先B后A得到b<a<c，均读出b；再修订C分别读出c和a。可用有限枚举内核判定。"
+        },
+        {
+          "claim": "若更新F:S→S有左逆G且G∘F=id，则F单射；因此任何实际发生的信息合并都排除无附加记忆的精确撤销。",
+          "assumptions": "要求恢复完整原状态，而非仅恢复某次答案。",
+          "proof_plan": "对F(s)=F(t)两边施G。"
+        }
+      ],
+      "counterexamples": [
+        "只保存当前信念集无法区分两个以a为最优但对b/c排序相反的状态。",
+        "‘公开宣布一个知识公式之后仍可再次真实宣布该公式’并非一般事实；不要把命题证据过滤的幂等性直接推广到全部动态认知逻辑。"
+      ],
+      "conditional_phenomena": "同样的当前答案和表面信念可能对同一后续反证产生不同修订；次序效应可能延迟到第三轮才显露。若只有事实过滤且证据语义固定，则交换次序应保持最终支持集。"
+    },
+    {
+      "id": "D3",
+      "name": "类型化操作代数与跨实现组合语义",
+      "status": "organizational_layer_not_standalone_dynamics",
+      "state": "对象代表可用概念结构/上下文，态射代表合法变换；顺序组合∘，可选并行组合⊗；载体实现由语义函子F解释。",
+      "transition": "生成操作及其组合映入函数、关系或随机核；跨表达映射α要求α∘F(u)=G(u)∘α。",
+      "source_claim": "GENTNER1983支持关系结构映射动机；CSC2010提供组合语义实例；MES1992提供重写的范畴式模型背景。",
+      "our_inference": "这是一层可组合性与跨实现一致性约束，不与具体离散、概率、连续动力学竞争；应与D1/D2或其他动力模型结合。",
+      "formalization_targets": [
+        {
+          "claim": "若每个生成操作的跨实现交换图成立，则任意有限操作序列的交换图成立。",
+          "assumptions": "同一α在所有步骤中固定；每个生成操作满足一步相容。",
+          "proof_plan": "对操作列表归纳。"
+        },
+        {
+          "claim": "语义等价只有对后续组合为同余时才允许安全商化；仅当前读出相同不足以建立操作商代数。",
+          "assumptions": "等价关系必须被每个后续操作保持。",
+          "proof_plan": "商上的算子良定义与纤维保持条件双向证明。"
+        }
+      ],
+      "counterexamples": [
+        "两个当前读出相同而后继不同的状态无法在仅按当前读出合并的商空间上定义同一个更新。",
+        "任意关系同态不保留否定、唯一性、全称性质；把正关系保持误当作所有推理保持会过度推广。"
+      ],
+      "conditional_phenomena": "若固定的跨表达映射保持生成操作，则未见的操作组合也应保持对应；若只能逐个最终答案拟合，尚不能推出组合机制相同。"
+    }
+  ],
+  "synthesis": {
+    "source_claim": "上述文献给出不同形式系统，未共同证明一个跨载体普遍推理理论。",
+    "our_inference": "建议共同底层为带类型输入的状态转移关系；认知排序、证明前沿、控制和历史按闭合性需要加入。关系/范畴语义用于定义哪些结构必须保持，不能先用坐标相似替代。",
+    "critical_separations": [
+      "世界动作与关于世界的推理动作",
+      "信息修订与被描述世界变化",
+      "当前信念集合与完整认知状态",
+      "终止、合流、正确性三者",
+      "组合语义框架与具有特异预测的动力模型"
+    ],
+    "lean_status": "本记录仅提出证明目标与有限反例，未将其声称为已经Lean验证；由主任务形式化实现后更新状态。",
+    "standard_background": "主任务的确定性未来行为商应归入Moore机器、Myhill–Nerode式最小化与余代数的既有理论。RUTTEN2000已核查原文；Nerode1958原PDF访问受限，未据未读全文登记具体定理。"
+  }
+}

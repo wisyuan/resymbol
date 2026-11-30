@@ -1,0 +1,187 @@
+{
+  "title": "第二轮一手来源深读：确定自适应交互、随机轨迹与分支语义的边界",
+  "checked_at_utc": "2026-11-30T17:18:34Z",
+  "status": "一手原文核查与独立数学推导；本文件没有新增或声称完成 Lean 证明。有限反例已以有理数枚举核对。",
+  "scope": "针对确定性有限操作词加查询的行为等价，审查其能否提升为有限自适应交互等价；区分随机系统的边际、联合轨迹、策略交互、概率双模拟和复制测试。只给有明确接口与假设的结论。",
+  "sources": [
+    {
+      "id": "rutten2000",
+      "title": "Universal coalgebra: a theory of systems",
+      "authors": ["J. J. M. M. Rutten"],
+      "year": 2000,
+      "venue": "Theoretical Computer Science 249, 3–80",
+      "url": "https://doi.org/10.1016/S0304-3975(00)00056-6",
+      "fulltext_url": "https://pages.jh.edu/rrynasi1/NewFoundations4Math/Literature/Coalgebras/Rutten2000UniversalCoalgebra-ATheoryOfSystems.pdf",
+      "verification": {
+        "level": "正文",
+        "locations": ["§3.8，印刷页 21–22：Moore/Mealy 机器", "§9，Theorem 9.3，印刷页 42：终对象与行为", "§15，Theorem 15.1、Example 15.2(3)，印刷页 56–57：自然变换与反馈"],
+        "version_note": "核查完整 78 页期刊 PDF；文中一般函子的结论具有各自假设，本研究不把它们推广为任意函子的无条件结论。"
+      },
+      "source_claim": "原文把 Moore、Mealy 机器写为余代数；Theorem 15.1 说明自然变换所诱导的系统变换保持同态与双模拟。Example 15.2(3) 将 Moore 机器的输出作为下一输入，给出一种反馈构造。",
+      "our_inference": "本文的确定有限自适应协议结论可直接对协议深度归纳证明；这与余代数的接口保持思想一致，但不是把原文某个定理改名后声称其已经涵盖我们的所有查询、停机与策略细节。",
+      "boundary": "需固定动作、观测和控制器可见信息；反馈保持不等于任意隐藏状态读取、时间侧信道或任意新增干预下都不可区分。"
+    },
+    {
+      "id": "larsen_skou1989_preliminary",
+      "title": "Bisimulation Through Probabilistic Testing (Preliminary Report)",
+      "authors": ["Kim G. Larsen", "Arne Skou"],
+      "year": 1989,
+      "venue": "POPL 1989, 344–352",
+      "url": "https://doi.org/10.1145/75277.75307",
+      "fulltext_url": "https://homes.cs.aau.dk/~srba/courses/FS-07/probabilistic_bisimulation.pdf",
+      "journal_followup": {
+        "title": "Bisimulation through probabilistic testing",
+        "year": 1991,
+        "venue": "Information and Computation 94(1), 1–28",
+        "url": "https://doi.org/10.1016/0890-5401(91)90030-6",
+        "verification": "这里只核对期刊版书目信息；本轮实际全文深读的是 1989 preliminary report，不能写成已深读 1991 全文。"
+      },
+      "verification": {
+        "level": "正文",
+        "locations": ["§1，印刷页 344–345：复制与内部非确定选择", "§2，Definitions 2.1、2.2、2.4，印刷页 345–346：转移系统、测试和观察概率", "§6，Definition 6.3、Theorems 6.4–6.5，印刷页 351：概率双模拟及刻画"],
+        "version_note": "初步报告的 Theorem 6.5 是声明而未附完整证明；其测试刻画需保留原文的最小正转移概率等条件，不能声称已经核对其完整证明。"
+      },
+      "source_claim": "测试语言允许复制当前状态，再对各副本独立测试；概率双模拟要求对应等价类获得相同转移概率。原文在最小正概率等条件下给出逻辑与测试刻画。",
+      "our_inference": "这类分支测试具有普通单条运行轨迹没有的能力。使用该文为模型选型提供依据时，必须先说明复制、重置与随机源的语义，不能把其测试等价直接称为普通聊天策略等价。",
+      "boundary": "复制现态后独立续跑不等于从初始态重新运行。原文每个已启用动作对应一个概率分布；不能不加说明地混入仍需调度器解析的内部非确定选择。"
+    },
+    {
+      "id": "littman_sutton_singh2001",
+      "title": "Predictive Representations of State",
+      "authors": ["Michael L. Littman", "Richard S. Sutton", "Satinder Singh"],
+      "year": 2001,
+      "venue": "Advances in Neural Information Processing Systems 14",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2001/file/1e4d36177d71bbb3558e43af9577d70e-Paper.pdf",
+      "fulltext_url": "https://proceedings.neurips.cc/paper_files/paper/2001/file/1e4d36177d71bbb3558e43af9577d70e-Paper.pdf",
+      "verification": {
+        "level": "正文与证明",
+        "locations": ["§1，Eqs. (1)–(3)：测试预测、充分性和更新", "Theorem 1：有限 POMDP 的线性 PSR", "§2：从 POMDP 构造 PSR 并保持历史分布"],
+        "version_note": "会议 PDF 提取为 14 页，文字集中在偶数编号 PDF 页；引用章节与公式号以避免把 PDF 页码误当印刷页码。"
+      },
+      "source_claim": "测试是动作与观察的序列，PSR 用一组测试预测决定所有测试预测；更新由扩展测试预测与一步观察预测的比值给出。Theorem 1 及 §2 证明：有限 POMDP 存在测试数不超过最小 POMDP 状态数的线性 PSR，并保持历史分布。",
+      "our_inference": "随机行为接口应至少保留动作条件下的整段观察联合律；只匹配每个时刻的边际不足以支持此种状态充分性。比值更新在实际到达的正概率观察上才有条件概率解释。",
+      "boundary": "有限 POMDP 前提不能省略；不据此声称任意推理系统都有有限维精确 PSR，也不把有限 latent state 等同于有限阶历史窗口。"
+    },
+    {
+      "id": "barnett_crutchfield2015",
+      "title": "Computational Mechanics of Input–Output Processes: Structured Transformations and the ε-Transducer",
+      "authors": ["Nix Barnett", "James P. Crutchfield"],
+      "year": 2015,
+      "venue": "Journal of Statistical Physics 161(2), 404–451",
+      "url": "https://doi.org/10.1007/s10955-015-1327-5",
+      "fulltext_url": "https://escholarship.org/content/qt5p4164x0/qt5p4164x0.pdf",
+      "verification": {
+        "level": "正文与证明",
+        "locations": ["§3，Definition 1，印刷页 412：通道", "§6，Eq. (9)，印刷页 421–422：因果状态与转移", "附录 Proposition 7，印刷页 447–448：单符号 unifilar 等价与因果等价"],
+        "version_note": "核查含机构封面的 49 页期刊 PDF；广义通道定义与因果、非预知未来的特例必须区分。"
+      },
+      "source_claim": "因果状态按给定未来输入时的整个未来输出分布划分过去。Proposition 7 的单符号等价还要求可达联合符号扩展后的等价闭合；其证明用条件概率连乘与因果性。",
+      "our_inference": "闭合的一步预测更新可作为全未来分布的表示，但仅有当前一步输出分布相等远远不够。有限历史版本可用正概率扩展上的比例恒等式自行证明，不必直接调用双无限过程理论。",
+      "boundary": "不能将反馈日志中的普通条件概率 P(输出|输入) 自动解释成外部固定输入下的通道律；也不把原文的特定预测最小性推广为维数、计算量或物理机制的绝对最小性。"
+    }
+  ],
+  "deterministic_result": {
+    "attribution": "本研究独立推导；与 Rutten 的余代数背景相容。是否进入 Lean 以实际模块和验证清单为准。",
+    "minimal_definition": {
+      "machine": "状态 S；动作 A；查询 Q；答案 O；总转移 δ:S×A→S；只读查询 r:S×Q→O。δ*(s,w) 为有限动作词 w 的迭代。",
+      "equivalence": "s ≈ t 当且仅当对所有 w∈A*、q∈Q，r(δ*(s,w),q)=r(δ*(t,w),q)。包含空词。",
+      "protocol": "给定自然数上界 N，协议由 Stop(z)、Act(a,P)、Ask(q,k) 组成；每个 Act 或 Ask 消耗一单位深度，k:O→Protocol(N−1)。控制器可利用已见完整 transcript 和相同初始私有记忆。",
+      "observation": "transcript 记录动作、查询和答案；终止标记及返回值也可记录。查询无副作用；若读取会改变状态，必须把它编入动作与转移接口。"
+    },
+    "theorem": "若 s≈t，则运行同一个有界有限自适应协议得到相同完整 transcript 与返回值。反之，若所有这种协议的可见结果相同，则 s≈t。",
+    "proof": [
+      "闭合性：s≈t 蕴含 δ(s,a)≈δ(t,a)，因为任意后缀 w 对应原系统中的前缀动作 a 后接 w。",
+      "对协议深度归纳。Stop 相同；Act 使用闭合性；Ask 用空词得到相同答案，因而控制器选择同一续协议，再用归纳假设。",
+      "反向取先执行固定动作词 w、再查询 q 的协议即可。"
+    ],
+    "consequence": "在这个确定完整接口下，自适应有限控制不会增强精确行为等价的区分能力；它仍可能改变找出区分词所需的查询成本。",
+    "limits": [
+      "不允许策略读取系统标识、隐藏状态、未声明时间侧信道或与环境共享的秘密随机源。",
+      "初始控制器不同、观测接口改变或新增干预，不属于同一协议比较。",
+      "这里只陈述有界有限协议；未用它证明任意无限运行的停机性、资源界或学习复杂度。",
+      "Q 为空时行为等价和不可区分结论可能没有实质观察内容；模型实例应明确实际查询，不能从空接口推导现实中的不可区分。"
+    ]
+  },
+  "stochastic_result": {
+    "attribution": "以下为有限因果核上的独立数学推导，不声称已经 Lean 验证。",
+    "minimal_definition": {
+      "alphabets": "非空有限动作集 A、输出集 Y；h_t=(a_0,y_0,…,a_{t−1},y_{t−1}) 是可见历史。",
+      "causal_kernel": "K_t(y|h_t,a)≥0，Σ_y K_t(y|h_t,a)=1。下一输出只依赖已有历史和当前动作，不依赖未来动作。可含通过历史滤波得到的隐藏状态记忆；不要求有限阶 Markov 性或平稳性。",
+      "fixed_input_joint_law": "L_K^n(a_0…a_{n−1},y_0…y_{n−1})=∏_{t<n}K_t(y_t|h_t,a_t)。这里动作词由外部固定；L 是整条输出序列的联合概率，绝非逐时刻边际。",
+      "policy": "同一可见历史策略 π_t(a|h_t)，为 A 上的概率分布；环境与控制器随机源独立。独立随机种子的有限协议也可视为确定协议的混合。",
+      "closed_loop_law": "P_K^π(a_0…a_{n−1},y_0…y_{n−1})=L_K^n(a,y)·∏_{t<n}π_t(a_t|h_t)。"
+    },
+    "theorem": "两个这样的因果系统若对每个 n、每个固定动作词 a 和完整输出词 y 都有 L_K^n(a,y)=L_H^n(a,y)，则在任意同一可见历史有限策略 π 下的完整闭环 transcript 分布相同。反向成立，因为固定动作词是特殊策略。",
+    "proof": "直接在每条路径上乘相同策略因子，得到路径概率相同，再对事件求和。这个证明不对零概率历史做条件除法；不可达历史上的核任意补全不改变从指定初始接口生成的路径律。有限停止可加吸收 Stop 符号后补齐到相同长度。",
+    "important_correction": "因此，不能笼统声称随机系统中所有固定输入比较都不足以决定自适应交互。不足的是边际比较，或缺少因果性与观测接口条件的比较；对有限因果系统，完整受控轨迹联合律已经足够决定普通有限自适应交互。",
+    "limits": [
+      "若存在未解析的内部非确定选择，必须另行给出调度器及其可见信息；一个概率核无法自动覆盖所有调度语义。",
+      "若控制器与环境共享不可见随机变量或控制器读到隐藏状态，上述独立可见历史策略的乘积公式未必成立。",
+      "新增复制、回滚到指定隐状态、选择随机种子等能力会改变接口，不能从原接口的轨迹等价直接外推。",
+      "在无限、连续空间推广时还需可测性与适当概率核条件；本轮不声称完成该推广。"
+    ]
+  },
+  "counterexamples": [
+    {
+      "id": "marginals_do_not_determine_adaptive_interaction",
+      "origin": "本研究自构的有限二轮反例，不冒充来源中的原例。",
+      "interface": "第一轮输出 Y1；观察后控制器选第二轮动作 a∈{0,1}；第二轮输出 Y2，随后停机。第一轮可编码成唯一 dummy 动作。",
+      "models": {
+        "P": "先采样公平比特 B；Y1=B；Y2=B xor a。",
+        "Q": "先采样公平比特 B；Y1=B；Y2=(1−B) xor a。"
+      },
+      "fixed_input_joint_tables": [
+        {"action": 0, "P": {"00": "1/2", "11": "1/2", "01": "0", "10": "0"}, "Q": {"00": "0", "11": "0", "01": "1/2", "10": "1/2"}},
+        {"action": 1, "P": {"00": "0", "11": "0", "01": "1/2", "10": "1/2"}, "Q": {"00": "1/2", "11": "1/2", "01": "0", "10": "0"}}
+      ],
+      "equal_quantities": "每个预先固定 a 下，两个系统的 Y1 边际和 Y2 边际分别都是公平比特；终端输出边际也相同。",
+      "distinguishing_policy": "取 a=Y1，则 P 中 Y2=0 几乎必然，Q 中 Y2=1 几乎必然。",
+      "what_it_proves": "逐时刻或终端边际等价不足以决定联合轨迹与反馈后的输出。",
+      "what_it_does_not_prove": "该例的固定输入完整联合律已经不同，故不是对“完整开环轨迹律决定有限闭环交互”命题的反例。",
+      "verification": "使用 Python fractions.Fraction 穷举 B∈{0,1}、a∈{0,1}，检查两个边际及反馈结果；未据此声称完成 Lean 证明。"
+    },
+    {
+      "id": "trace_equivalent_not_probabilistically_bisimilar",
+      "origin": "本研究自构的标记 Markov 链；采用与 Larsen–Skou 的复制测试相近的额外接口，但不是复刻其图例。",
+      "states": ["p", "q", "u", "v", "r", "z0", "z1"],
+      "labels": {"p": "start", "q": "start", "u": "mid", "v": "mid", "r": "mid", "z0": "0", "z1": "1"},
+      "transitions": {
+        "p": {"u": "1/2", "v": "1/2"},
+        "q": {"r": "1"},
+        "u": {"z0": "1"},
+        "v": {"z1": "1"},
+        "r": {"z0": "1/2", "z1": "1/2"},
+        "z0": {"z0": "1"},
+        "z1": {"z1": "1"}
+      },
+      "trace_equality": "动作集为单元素。由 p 或 q 出发，完整输出轨迹均以概率 1/2 为 start,mid,0,0,…，以概率 1/2 为 start,mid,1,1,…；故所有有限单轨迹联合律相同。",
+      "bisimulation_definition": "此例的概率双模拟为保持当前标签的状态等价关系 E，且相关状态到每个 E 等价类的转移概率总质量相同。",
+      "non_bisimulation_proof": "z0、z1 因标签不同必须分开。u、v、r 到标签 0 的总转移概率分别为 1、0、1/2，因此三者不能两两属于同一 E 类。若 p E q，p 到包含 u 的类概率为 1/2，而 q 到该类为 0，矛盾。",
+      "copy_test": "先走一步，到达隐藏的 mid 状态后复制当前状态，令两个副本使用独立未来随机源各走一步。p 侧两个答案必相同；q 侧答案不同的概率为 1/2。",
+      "copy_semantics": "复制的是已经实现的当前状态，独立性是对未来转移噪声的额外约定。如果复制完整伪随机数生成器状态且不引入独立噪声，两个副本可能同步，不能直接使用上述 1/2 预测。",
+      "what_it_proves": "普通单轨迹等价一般弱于保持分支结构的概率双模拟；复制接口能暴露发生随机承诺的阶段。",
+      "what_it_does_not_prove": "不否定完整轨迹律对普通可见历史策略的充分性；复制测试超出了该接口。也不证明现实推理器确有这种隐藏承诺。"
+    }
+  ],
+  "quotient_and_minimality_boundary": {
+    "physical_state_warning": "随机物理状态按未来轨迹律相同取商，未必能得到按物理转移概率下推的 Markov 商。上面的 p、q 轨迹等价，但其后继 u、v、r 的未来律三者不同，因而原转移在这些轨迹类上的推送分布不一致。不能直接照搬确定性 FutureEq 的转移同余证明。",
+    "history_predictive_equivalence": "对正概率可达的可见历史 h,h'，定义 h≈pred h' 当且仅当对每个未来动作词 a 和输出词 y，受控续行联合律 L_h(a,y)=L_h'(a,y)。该等价只针对声明的输入输出接口。",
+    "closure": "若 h≈pred h' 且当前动作 a 下输出 y 的概率 p>0，则两边这个概率相同，且 L_{hay}(v,z)=L_h(av,yz)/p=L_h'(av,yz)/p=L_{h'ay}(v,z)。因此成功观察扩展在等价类上有定义良好的更新。对 p=0 的分支不可擅自给条件概率语义。",
+    "contrast_of_constructions": "预测历史状态可以把尚未观察的物理分支混合为同一预测状态；它不是把每个物理后继逐一投到其单态未来律类。因此历史预测闭合与物理状态轨迹商不闭合并不矛盾。",
+    "minimality_statement": "若某历史表示 Z(h) 的相等保证全部受控未来联合律相等，则有定义良好的典范映射 Z(h)↦[h]pred，其定义域限于实际实现的表示值。该映射到预测商满射，并且在与原历史投影相容的映射中唯一。",
+    "minimality_limits": "这是相对于指定未来测试族的辨别信息最小性；不推出有限状态数、有限实向量维度、有限精度可实现性、最小计算时间、最小物理记忆或真实内部机制。"
+  },
+  "causal_conditioning_warning": {
+    "example": "公平比特 Y1 产生后，控制器设置 A2=Y1。在反馈数据中 P(Y1=1|A2=1)=1；外部预设 A2=1 不改变先前输出，因此受控系统下 P(Y1=1 | do(A2=1))=1/2。",
+    "meaning": "未来动作可能携带过去观察的信息。观测条件分布、外部固定动作的受控响应与因果干预不是可自由互换的记号。这里 do 仅表示明确给定的外部设定操作，不另行声称识别出实际神经因果机制。"
+  },
+  "recommendations_for_report_and_formalization": [
+    "确定性模块优先形式化有限协议对 FutureEq 的保持及固定词测试的反向嵌入；定义中明确查询是否只读。",
+    "随机扩展首先选有限 PMF/有理概率实例，分别定义 MarginalEq、ControlledTraceEq、PolicyEq 与 ProbabilisticBisimulation，不用一个含糊的“随机行为等价”覆盖全部。",
+    "将完整因果路径律乘策略因子的恒等式与边际反例并列；这样既指出不足，也避免制造错误的随机不可能性。",
+    "概率双模拟可以作为结构更强的充分条件，但无需宣称其是普通有限自适应不可区分的必要条件。",
+    "若选预测状态路线，零概率历史、表示实现值的范围及观察扩展闭合须进入规格；不能先假设存在有限预测核心再宣称已推出有限维压缩。",
+    "实验现象只能条件化陈述：若系统近似二轮相关性模型，固定输入边际可能相同而反馈产生差异；若系统具有晚期随机承诺且支持精确现态复制与独立续跑，复制分支相关性可能不同。没有这些假设时，不预测现实 LLM 必有该现象。",
+    "精确等价是数学量化命题；有限采样中未发现差异不是其证明，发现模型预测不符则需检查模型假设与观测接口。"
+  ]
+}

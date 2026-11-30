@@ -1,0 +1,407 @@
+{
+  "schema_version": 1,
+  "scope": "推理运动的连续 概率 预测状态与混合动力学候选",
+  "retrieved_on": "2026-12-01",
+  "reading_policy": "检索引擎仅用于定位；下列记录均已打开原始论文摘要或正文。reading_depth 标明实际阅读范围。此文件的 theorem_candidates 均为待形式化命题，不能作为已通过 Lean 的结果。",
+  "sources": [
+    {
+      "id": "D01",
+      "title": "The Geometry and Dynamics of Meaning",
+      "authors": [
+        "Peter Gärdenfors"
+      ],
+      "year": 2025,
+      "publication": "Topics in Cognitive Science 17(1), 34–56；在线发表 2024-11-10",
+      "type": "作者提出的理论模型与综合论述",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11792772/",
+      "reading_depth": "摘要及正文第1节；原文第2–4节结构已定位",
+      "source_claim": "以具有几何或拓扑结构的概念域表达意义，并用动态事件模型分析动词与事件结构。",
+      "our_inference": "几何应由任务相关的可区分性和操作后果赋予；事件的运动与推理该事件的状态更新必须分开。",
+      "limits": "该文的事件语义动力学不等于已发现普遍认知更新律；不能据此断定概念状态是欧氏向量或全局凸集。"
+    },
+    {
+      "id": "D02",
+      "title": "Predictive Representations of State",
+      "authors": [
+        "Michael L. Littman",
+        "Richard S. Sutton",
+        "Satinder Singh"
+      ],
+      "year": 2001,
+      "publication": "NIPS 2001, Advances in Neural Information Processing Systems 14；卷出版于2002",
+      "type": "原始理论论文；前两作者任职 AT&T Labs Research",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2001/file/1e4d36177d71bbb3558e43af9577d70e-Paper.pdf",
+      "reading_depth": "正文PDF首页、问题定义、float/reset例子及第1节",
+      "source_claim": "状态可用给定未来动作序列后的观测概率表示；有限隐藏状态系统存在维度不超过其最小POMDP状态数的线性PSR。",
+      "our_inference": "概念可先定义为对后续操作与查询的响应，再讨论坐标；这给函数表示提供预测充分性标准。",
+      "limits": "线性PSR指测试预测的线性表示，归一化后的状态更新一般不是线性；固定有限历史窗口不一定充分。官方摘要页漏列Singh，作者信息已用PDF核验。"
+    },
+    {
+      "id": "D03",
+      "title": "Computational Mechanics: Pattern and Prediction, Structure and Simplicity",
+      "authors": [
+        "Cosma Rohilla Shalizi",
+        "James P. Crutchfield"
+      ],
+      "year": 2001,
+      "publication": "Journal of Statistical Physics 104；arXiv:cond-mat/9907176v2",
+      "type": "原始理论论文",
+      "url": "https://arxiv.org/abs/cond-mat/9907176",
+      "reading_depth": "摘要；正文III.1、IV/V结构及VII.2假设限制",
+      "source_claim": "通过具有相同未来分布的过去定义因果状态，证明其预测最优性、相应最小性和唯一性。",
+      "our_inference": "使用未来响应等价类可给出载体无关的抽象状态；最小性必须相对于指定未来查询族。",
+      "limits": "原文以离散时间、离散值、平稳过程和精确联合概率为主要前提；预测性因果状态不能直接等同Pearl干预意义的因果机制。"
+    },
+    {
+      "id": "D04",
+      "title": "Computational Mechanics of Input–Output Processes: Structured Transformations and the ε-Transducer",
+      "authors": [
+        "Nix Barnett",
+        "James P. Crutchfield"
+      ],
+      "year": 2015,
+      "publication": "Journal of Statistical Physics 161(2), 404–451；arXiv:1412.2690v3",
+      "type": "原始理论论文",
+      "url": "https://arxiv.org/abs/1412.2690",
+      "reading_depth": "原始摘要及版本说明",
+      "source_claim": "把计算力学扩展到输入输出过程与有记忆通道，构造相应最优的ε-transducer模型。",
+      "our_inference": "多轮推理应采用受控输入输出的未来等价，而不能只比较自然发生的输出时间序列。",
+      "limits": "输入输出通道的预测结构仍不足以识别所有底层实现；输入干预语义和可达历史需另外规定。"
+    },
+    {
+      "id": "D05",
+      "title": "I-Divergence Geometry of Probability Distributions and Minimization Problems",
+      "authors": [
+        "Imre Csiszár"
+      ],
+      "year": 1975,
+      "publication": "The Annals of Probability 3(1), 146–158",
+      "type": "原始数学论文",
+      "url": "https://web.mit.edu/course/6/6.291/www/handouts/csiszar_Idiv.pdf",
+      "reading_depth": "PDF第一页图像：摘要及引言",
+      "source_claim": "将相对熵最小化解释为对概率分布集合的投影，并研究极小化分布的存在与刻画。",
+      "our_inference": "推理更新可以是概率空间中的约束投影，而非实体坐标空间的位移。",
+      "limits": "KL非对称且不满足度量公理；一般连续空间的存在性需要条件。不能把任意约束投影等同Bayes条件化。"
+    },
+    {
+      "id": "D06",
+      "title": "A general framework for updating belief distributions",
+      "authors": [
+        "Pier Giovanni Bissiri",
+        "Chris C. Holmes",
+        "Stephen G. Walker"
+      ],
+      "year": 2016,
+      "publication": "Journal of the Royal Statistical Society Series B 78(5), 1103–1130",
+      "type": "原始理论论文",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5082587/",
+      "reading_depth": "摘要；式(2)(3)、第1.1节式(7)(8)、第1.2节前提",
+      "source_claim": "以期望损失加KL先验偏离代价定义广义信念更新，得到指数损失加权的后验，并讨论累计损失的序贯一致性。",
+      "our_inference": "将目标c编码为损失，证据编码为损失增量，可统一普通Bayes与目标相关的信念修订。",
+      "limits": "唯一性论证依赖论文明确列出的条件，不是无条件第一性定律；损失选择仍是建模假设，且正规化积分必须正且有限。"
+    },
+    {
+      "id": "D07",
+      "title": "Neural networks and physical systems with emergent collective computational abilities",
+      "authors": [
+        "John J. Hopfield"
+      ],
+      "year": 1982,
+      "publication": "PNAS 79(8), 2554–2558",
+      "type": "原始计算模型论文；Caltech与Bell Laboratories",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC346238/",
+      "reading_depth": "原始摘要及元数据",
+      "source_claim": "构造异步更新网络，通过集体动力学实现内容寻址记忆及错误修正等行为。",
+      "our_inference": "推理候选可表示为吸引域中的松弛与竞争，读出不必逐步对应符号。",
+      "limits": "记忆恢复不是一般证明搜索；稳定性受连接结构与更新方式约束，不能推广成所有推理都单调下降同一能量。"
+    },
+    {
+      "id": "D08",
+      "title": "Free-energy and the brain",
+      "authors": [
+        "Karl J. Friston",
+        "Klaas E. Stephan"
+      ],
+      "year": 2007,
+      "publication": "Synthese 159(3), 417–458",
+      "type": "原始理论提案；作者明确说明包含启发式论述",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2660582/",
+      "reading_depth": "摘要与引言",
+      "source_claim": "提出用自由能界与层次概率生成模型联系知觉、学习、行动和适应。",
+      "our_inference": "可选取明确的变分目标作为某类推理模型的势函数，但必须单独规定状态空间、生成模型和更新律。",
+      "limits": "论文自己说明不是严格完整处理；变分自由能不自动是物理能量，也不证明现实推理必然最小化它。"
+    },
+    {
+      "id": "D09",
+      "title": "Transient Cognitive Dynamics, Metastability, and Decision Making",
+      "authors": [
+        "Mikhail I. Rabinovich",
+        "Ramón Huerta",
+        "Pablo Varona",
+        "Valentin S. Afraimovich"
+      ],
+      "year": 2008,
+      "publication": "PLoS Computational Biology 4(5), e1000072",
+      "type": "原始理论及模拟论文",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2358972/",
+      "reading_depth": "摘要及作者摘要",
+      "source_claim": "用稳定异宿通道描述亚稳认知状态间的暂态序列，并研究顺序决策模型和噪声作用。",
+      "our_inference": "连续推理未必等于收敛到单个终点，也可能沿亚稳态通道推进；停留时间与访问顺序是不同预测对象。",
+      "limits": "是所构造模型及模拟的机制，不是普遍人类或LLM定律；严格势函数下降模型不覆盖所有异宿循环或受迫切换。"
+    },
+    {
+      "id": "D10",
+      "title": "The Theory of Hybrid Automata",
+      "authors": [
+        "Thomas A. Henzinger"
+      ],
+      "year": 1996,
+      "publication": "LICS 1996；UCB/ERL M96/28",
+      "type": "原作者形式框架与理论结果综述",
+      "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/1996/Archive/ERL-96-28.pdf",
+      "reading_depth": "正文第1节定义1.1–1.6，包括连续流、离散跳变、时间抽象与非Zeno条件",
+      "source_claim": "用离散控制模式、连续变量、流条件、跳转条件和不变量定义混合自动机，给出转移语义。",
+      "our_inference": "规则M与控制c可作模式，推演量x作连续状态，证据触发跳变；跨载体可以只对齐事件边界而不共享内部时间。",
+      "limits": "一般混合自动机的可达性不保证可判定；模式数、维度与切换规则不是由形式框架自动决定。"
+    },
+    {
+      "id": "D11",
+      "title": "Koopman Invariant Subspaces and Finite Linear Representations of Nonlinear Dynamical Systems for Control",
+      "authors": [
+        "Steven L. Brunton",
+        "Bingni W. Brunton",
+        "Joshua L. Proctor",
+        "J. Nathan Kutz"
+      ],
+      "year": 2016,
+      "publication": "PLoS ONE 11(2), e0150171",
+      "type": "原始理论与数值研究",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0150171",
+      "reading_depth": "摘要、引言及有限维状态包含子空间的限制说明",
+      "source_claim": "Koopman通过观测函数上线性算子描述非线性动力学；精确有限维表示要求特定不变观测子空间。",
+      "our_inference": "函数表示可作为多种候选动力学共享的表示层；应先证明选定函数族闭合，再使用有限矩阵推进。",
+      "limits": "一般算子线性不意味着有限维闭合，也不意味着可逆恢复状态；论文关于固定点的全局线性表示限制不能省略其适用条件扩大为无条件定理。"
+    },
+    {
+      "id": "D12",
+      "title": "Generalizing Koopman Theory to allow for inputs and control",
+      "authors": [
+        "Joshua L. Proctor",
+        "Steven L. Brunton",
+        "J. Nathan Kutz"
+      ],
+      "year": 2016,
+      "publication": "arXiv:1602.07647v1（本次读取版本）",
+      "type": "原始理论及数值预印本",
+      "url": "https://arxiv.org/abs/1602.07647",
+      "reading_depth": "原始摘要",
+      "source_claim": "把Koopman框架扩展到含输入和控制的系统；外部驱动会影响普通自治系统DMD的解释。",
+      "our_inference": "多轮证据与目标变更不能被无条件吸收为自治演化噪声，宜使用受控算子族K_u。",
+      "limits": "没有给出任意认知系统的有限闭合字典；自治谱不应直接跨控制条件使用。"
+    },
+    {
+      "id": "D13",
+      "title": "Data-driven learning for the Mori-Zwanzig formalism: a generalization of the Koopman learning framework",
+      "authors": [
+        "Yen Ting Lin",
+        "Yifeng Tian",
+        "Marian Anghel",
+        "Daniel Livescu"
+      ],
+      "year": 2021,
+      "publication": "arXiv:2101.05873v3（本次读取版本）",
+      "type": "原始理论及数值预印本",
+      "url": "https://arxiv.org/abs/2101.05873",
+      "reading_depth": "原始摘要及版本信息",
+      "source_claim": "将Mori–Zwanzig与近似Koopman学习统一，学习Markov算子和记忆核，并在Lorenz96上进行验证。",
+      "our_inference": "粗粒化概念坐标若不闭合，记忆核是保留遗漏状态影响的一种候选表达。",
+      "limits": "Lorenz96数值结果不证明认知记忆核形状；记忆方程的精确性不等于计算压缩或有限记忆。"
+    },
+    {
+      "id": "D14",
+      "title": "Model Reduction with Memory and the Machine Learning of Dynamical Systems",
+      "authors": [
+        "Chao Ma",
+        "Jianchun Wang",
+        "Weinan E"
+      ],
+      "year": 2018,
+      "publication": "arXiv:1808.04258v1（本次读取版本）",
+      "type": "原始模型与数值预印本",
+      "url": "https://arxiv.org/abs/1808.04258",
+      "reading_depth": "原始摘要",
+      "source_claim": "研究循环神经网络与Mori–Zwanzig的联系，用带记忆约化模型模拟Kuramoto–Sivashinsky和Navier–Stokes系统。",
+      "our_inference": "加入记忆变量可视为恢复闭合状态的手段；神经实现只是实现方式之一。",
+      "limits": "其流体例子不能支持认知流体类比；带记忆模型是否低成本仍需另算。"
+    }
+  ],
+  "candidate_models": [
+    {
+      "id": "D-A",
+      "name": "未来响应商空间与预测状态",
+      "state": "历史h的等价类[h]；h≈h'当且仅当对全部允许的未来操作序列w及查询q有相同响应（随机情形比较完整条件分布）",
+      "update": "确定性：Φ_a([h])=[h·a]。随机情形对正概率动作观测扩展使用一致的条件分布更新。",
+      "first_principles": "从可区分性而非坐标开始：一个内部差异只有改变某个允许后续结果时才属于该任务的有效状态差异。",
+      "theorem_candidates": [
+        {
+          "statement": "确定性后续响应等价是右同余；因此历史追加在商空间上良定义。",
+          "proof_idea": "对任意w，用(a·w)作为原等价定义中的后续序列。",
+          "status": "待Lean形式化"
+        },
+        {
+          "statement": "任何充分表示σ都有唯一的满射range(σ)→H/≈使商映射分解；若σ也不区分未来等价历史则得到双射。",
+          "proof_idea": "定义[σ(h)]↦[h]；充分性保证与代表元无关。",
+          "status": "待Lean形式化"
+        },
+        {
+          "statement": "只有当前答案相同不能推出未来响应等价。",
+          "proof_idea": "构造相同读出但下一事件导致不同读出的二状态自动机。",
+          "status": "待Lean形式化"
+        }
+      ],
+      "conditional_predictions": [
+        "如果表示是充分状态，则相同状态和相同未来输入应产生相同未来响应分布，独立于到达该状态的历史。",
+        "扩大允许查询或操作族可能拆分旧等价类，因而有效状态复杂度上升；这不是必然的几何维度增加。"
+      ],
+      "limits": [
+        "它是规范的行为语义，不自动给出高效算法、有限维坐标或实际脑内实现。",
+        "允许输入必须包含所关心的干预；仅自然观测等价不足以推出干预等价。"
+      ],
+      "source_ids": [
+        "D02",
+        "D03",
+        "D04"
+      ]
+    },
+    {
+      "id": "D-B",
+      "name": "概率单纯形中的Bayes与广义损失更新",
+      "state": "有限假设集Θ上的p∈Δ(Θ)，假设可包含M、x；控制c决定损失或模型族",
+      "update": "B_l(p)_i = p_i l_i / Σ_j p_j l_j；l_i≥0且分母>0。广义更新取l_i=exp(-η L_i(o,c))。",
+      "first_principles": "允许同时维持多个相互竞争解释；更新需要在新证据约束与已有不确定性间规定一致的合成规则。",
+      "theorem_candidates": [
+        {
+          "statement": "若必要分母非零，则B_m(B_l(p))=B_(l·m)(p)=B_l(B_m(p))。",
+          "proof_idea": "展开归一化，约去中间正规化常数，逐项使用乘法结合交换律。",
+          "status": "待Lean形式化"
+        },
+        {
+          "statement": "后验支撑不超出先验支撑；正先验无法通过有限次正似然更新变为零，而先验零点不能恢复。",
+          "proof_idea": "直接由有限正正规化下的乘积零点判别。",
+          "status": "待Lean形式化"
+        },
+        {
+          "statement": "正权重时log(p'_i/p'_j)=log(p_i/p_j)+log(l_i/l_j)。",
+          "proof_idea": "消去共享分母，再用实对数乘除公式。",
+          "status": "待Lean形式化"
+        },
+        {
+          "statement": "硬证据指示函数更新B_1A在有定义时幂等；一般软证据B_l并不幂等。",
+          "proof_idea": "用1A²=1A；取二假设p=(1/2,1/2),l=(2,1)，一次得到(2/3,1/3)，两次得到(4/5,1/5)。",
+          "status": "待Lean形式化"
+        }
+      ],
+      "conditional_predictions": [
+        "在固定假设、固定似然且无中间近似投影的模型中，同一组似然因子的先后顺序不改变最终信念。",
+        "假设权重会连续改变，但argmax答案能在阈值处突然切换。",
+        "完全排除的假设不能仅靠该更新规则复活；若观察到复活，要增加假设生成、支撑重置或混合先验机制。"
+      ],
+      "limits": [
+        "交换性只针对固定似然因子；世界状态变更、依赖历史的损失、规则修订和中间截断可产生顺序效应。",
+        "对同一信息重复乘似然可能双重计数；重复呈现的建模语义需另外规定。",
+        "概率更新的一致性不保证模型正确、真值可达或计算过程遵循Bayes。"
+      ],
+      "source_ids": [
+        "D05",
+        "D06"
+      ]
+    },
+    {
+      "id": "D-C",
+      "name": "受控混合动力系统与记忆扩张",
+      "state": "离散模式m=(M,c)，连续状态z，必要时加入记忆r；完整状态s=(m,z,r)",
+      "update": "模式内 dz/dt = -G_m(z)^(-1)∇V_m(z)+B_m(z)u；事件a触发(m,z,r)↦J_a(m,z,r)。粗粒化时可用有限延迟或记忆核替代r。",
+      "first_principles": "连续细化、离散规则修订和历史依赖是不同结构需求；只在额外假设成立时将其中一部分简化成势函数松弛。",
+      "theorem_candidates": [
+        {
+          "statement": "若u=0、模式固定、G正定且V可微，则沿解dV/dt=-(∇V)^T G^-1∇V≤0。",
+          "proof_idea": "链式法则及正定二次型；严格小于零除非梯度为零。",
+          "status": "待Lean形式化"
+        },
+        {
+          "statement": "严格Lyapunov下降排除非平凡周期轨道，但不单独推出收敛全局最优或正确答案。",
+          "proof_idea": "周期积分需净变化为零，与沿非驻点严格下降矛盾。",
+          "status": "待Lean形式化"
+        },
+        {
+          "statement": "闭合粗粒化Φ满足π∘F=Φ∘π的必要充分条件是F保持π的纤维等价。",
+          "proof_idea": "必要性代入相同π；充分性在range(π)上选代表元定义Φ。",
+          "status": "待Lean形式化"
+        },
+        {
+          "statement": "F(x,v)=(x+v,v),π(x,v)=x不存在仅关于x的闭合一步更新。",
+          "proof_idea": "(0,0)和(0,1)有相同π，后继π分别为0和1。",
+          "status": "待Lean形式化"
+        },
+        {
+          "statement": "对x_(t+1)=a x_t+b x_(t-1)，加入r_t=x_(t-1)得到二维Markov更新(x,r)↦(ax+br,x)。",
+          "proof_idea": "将二阶递推改写为状态对的一阶递推并用归纳证明轨迹对应。",
+          "status": "待Lean形式化"
+        }
+      ],
+      "conditional_predictions": [
+        "固定势函数且无外部输入时，势函数应不增加；持续振荡会排除该严格子类，但不排除一般连续动力学。",
+        "模式切换可造成突变、阈值与迟滞；迟滞要求模式或记忆携带历史，并非所有混合模型自动具有。",
+        "相同观测z从不同历史出现不同后续，说明z不是闭合状态；增加记忆或改用完整未来响应表示可能消除分叉。"
+      ],
+      "limits": [
+        "模式内势函数可在模式切换时改变；跨切换的全局单调性需要共同Lyapunov函数等额外条件。",
+        "一般混合系统还需处理解存在唯一性、可达性与Zeno；不应把符号轮次与连续时间认作相同。",
+        "遗漏状态导致的记忆解释不证明系统实际缓存或重读历史的具体算法。"
+      ],
+      "source_ids": [
+        "D07",
+        "D08",
+        "D09",
+        "D10",
+        "D13",
+        "D14"
+      ]
+    }
+  ],
+  "representation_layer": {
+    "name": "受控Koopman观测函数表示",
+    "definition": "对确定性Φ_u定义K_u f=f∘Φ_u；对Markov核定义K_u f(s)=∫f(s')P_u(s,ds')。",
+    "own_deductions": [
+      "K_u对观测函数线性，但线性性不对状态Φ_u作限制。",
+      "若ψ(Φ_u(s))=A_u ψ(s)，则通过归纳得到任意操作串的精确矩阵推进；该条件是需要证明的闭合性。",
+      "对F(x)=x²，若有限多项式子空间包含x且对K不变，则需包含x^(2^n)全部n，与多项式线性独立矛盾；所以这个自然字典不存在有限闭合。"
+    ],
+    "status": "数学命题待Lean形式化；不声称是已证明的新结果",
+    "source_ids": [
+      "D11",
+      "D12",
+      "D13"
+    ],
+    "caution": "Koopman适合列为各模型的表示工具而非与离散/概率/混合机制互斥的第四种机制。"
+  },
+  "combination_proposals": [
+    {
+      "formula": "历史响应商空间 → 充分状态 → 选择离散/概率/混合实现 → 再选择观测函数坐标",
+      "meaning": "先决定哪些差异须保留，再增加几何、概率或连续性结构；这些附加结构无法仅从状态等价自动推出。"
+    },
+    {
+      "formula": "概率信念p更新 + 离散规则版本m切换 + 连续优化z近似求解",
+      "meaning": "三者可以组合，但中间近似、截断、模型更换会破坏纯Bayes交换性；应把交换失败写成可归因的假设变化。"
+    },
+    {
+      "formula": "若π不保持更新纤维，则扩张状态(π(s),r)或保留记忆核",
+      "meaning": "状态不足不是连续模型与离散模型孰优的直接结论，首先是闭合性问题。"
+    }
+  ],
+  "remaining_work": [
+    "扩展到主动控制、随机条件化的Lean形式化时，明确零概率历史与可测性条件。",
+    "为候选机制分别给出严格实例与反例，避免只证明同义定义。",
+    "将模型实现正确性、抽象映射正确性、经验对应性分开验收。"
+  ]
+}
