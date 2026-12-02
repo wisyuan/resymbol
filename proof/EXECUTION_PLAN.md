@@ -58,13 +58,15 @@ P6 (5×6 跨分支可区分性仲裁 + 全量门控校验 + predictions_matrix.m
 ### 进度状态总账
 | Task ID | 任务名称 | 前置依赖 | 独占交付路径 | 状态 | 验收摘要（完成后由执行 Agent 填写） |
 | - | - | - | - | - | - |
-| **P0** | 公共核心与门控底座 | 无 | `ReSymbol/Core/`, `core/` | `[ ]` | — |
-| **P1** | B1 固定/低维连续流 | P0 | `ReSymbol/Branches/B1ContinuousFlow.lean`, `branches/B1_continuous_flow/` | `[ ]` | — |
-| **P2** | B2 可变维函数空间 | P0 | `ReSymbol/Branches/B2VariableDimFunc.lean`, `branches/B2_variable_dim_func/` | `[ ]` | — |
-| **P3** | B3 稀疏局部图重写 | P0 | `ReSymbol/Branches/B3SparseRewrite.lean`, `branches/B3_sparse_rewrite/` | `[ ]` | — |
-| **P4** | B4 连续-离散混合切换 | P0 | `ReSymbol/Branches/B4HybridSwitched.lean`, `branches/B4_hybrid_switched/` | `[ ]` | — |
-| **P5** | B5 强历史不可闭合 | P0 | `ReSymbol/Branches/B5NonMarkovHistory.lean`, `branches/B5_non_markov_history/` | `[ ]` | — |
-| **P6** | 跨分支仲裁与预言总表 | P1–P5 | `core/verify_separability.py`, `predictions_matrix.md` | `[ ]` | — |
+| **P0** | 公共核心与门控底座 | 无 | `ReSymbol/Core/`, `core/` | `[x]` | 当前工作树 lake build、两份脚本、自测及 P0 门控均返回 0。9 项公理审计均仅用三项标准公理。反例的最坏误差下界为 1，成本扫参覆盖 315 组。 |
+| **P1** | B1 固定/低维连续流 | P0 | `ReSymbol/Branches/B1ContinuousFlow.lean`, `branches/B1_continuous_flow/` | `[x]` | P1 门控返回 0。3 项定理通过公理审计。扰动 R²=0.99999，维数比 1.00，状态主导率 1.00。 |
+| **P2** | B2 可变维函数空间 | P0 | `ReSymbol/Branches/B2VariableDimFunc.lean`, `branches/B2_variable_dim_func/` | `[x]` | P2 门控返回 0。3 项定理通过公理审计。扰动 R²>0.99999，维数比 5.87，归类 scaling。 |
+| **P3** | B3 稀疏局部图重写 | P0 | `ReSymbol/Branches/B3SparseRewrite.lean`, `branches/B3_sparse_rewrite/` | `[x]` | P3 门控返回 0。5 项审计仅用标准公理。反馈码字阶跃峰速比 40，非目标溢出 0，稀疏率 0.875。 |
+| **P4** | B4 连续-离散混合切换 | P0 | `ReSymbol/Branches/B4HybridSwitched.lean`, `branches/B4_hybrid_switched/` | `[x]` | P4 门控返回 0。2 项定理通过公理审计。D2 模态跳变峰速比 50.36，600 个修订分叉两臂准确率及位置不变度均为 1。 |
+| **P5** | B5 强历史不可闭合 | P0 | `ReSymbol/Branches/B5NonMarkovHistory.lean`, `branches/B5_non_markov_history/` | `[x]` | P5 门控返回 0。不可闭合定理无公理依赖，Nerode 商最小性仅用三项标准公理。误差增长 36 倍，截断下降 0.495，状态主导率 0。 |
+| **P6** | 跨分支仲裁与预言总表 | P1–P5 | `core/verify_separability.py`, `predictions_matrix.md` | `[x]` | 全量门控、P6 单项门控、独立仲裁均返回 0。24 项公理审计通过。10/10 对各分离 2–4 个维度。[30 项预言、证伪判据与 Phase 2 决策树](predictions_matrix.md) |
+
+本轮在当前工作树的 `proof/` 目录下使用锁定的 Lean 与 mathlib v4.36.0 验收。P1 的谱半径负对照使用不稳定特征方向上的非零误差或持续激励。初始误差也可能完全落在稳定子空间，具体反例见[符号检验](branches/B1_continuous_flow/symbolic_check.py)。五份种子为 42 的指标在独立临时目录重跑后均逐字节一致，每次训练与探测耗时 0.26–0.33 秒。
 
 ---
 

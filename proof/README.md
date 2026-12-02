@@ -4,6 +4,8 @@
 
 总览见 [docs/roadmap.md](../docs/roadmap.md)。**跨会话与多 Agent 执行请严格遵循分步操作与硬验收手册：[EXECUTION_PLAN.md](./EXECUTION_PLAN.md)**。
 
+[公共推导](core/summary.md)给出滚动误差与成本阈值。[分支判决总表](predictions_matrix.md)汇集五种机制的实测区间、证伪条件和 Phase 2 判定流程。在仓库根目录运行 `python proof/core/verify_gate.py --all` 可重新编译证明、训练五个玩具模型并核验十组配对。本次复验使用 Python 3.14.0、NumPy 2.4.4、SymPy 1.14.0 和随机种子 42。
+
 ---
 
 ## 1. 工作原则（面向 Agent 并行执行）

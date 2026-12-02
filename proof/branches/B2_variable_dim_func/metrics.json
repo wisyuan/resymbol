@@ -1,0 +1,98 @@
+{
+  "d1": {
+    "step1_err": 2.6443534584393592e-08,
+    "stepk_err": 4.5944953384426234e-08,
+    "growth_ratio": 1.7374460963870215,
+    "regime": "bounded"
+  },
+  "d2": {
+    "smoothness_r2": 0.9999999999994006,
+    "step_jump_ratio": 1.0000003714330221,
+    "monotone_score": 1.0,
+    "regime": "smooth"
+  },
+  "d4": {
+    "sparsity_ratio": 0.75,
+    "off_target_spillover": 0.33333333333333337,
+    "regime": "dense_global"
+  },
+  "d5": {
+    "continue_acc": 1.0,
+    "restart_acc": 1.0,
+    "state_invariance": 0.9999999872703763,
+    "regime": "operator_switch"
+  },
+  "d6": {
+    "truncation_drop": 0.0,
+    "state_dominance": 1.0,
+    "regime": "state_closed"
+  },
+  "rollout_hidden_rmse": [
+    2.6443534584393592e-08,
+    3.479343404037357e-08,
+    3.992858087099661e-08,
+    4.3069289920056044e-08,
+    4.4203290812641565e-08,
+    4.499095229524508e-08,
+    4.5574341036484734e-08,
+    4.593085806621377e-08,
+    4.617948311302204e-08,
+    4.5944953384426234e-08
+  ],
+  "branch_id": "B2",
+  "seed": 42,
+  "d3": {
+    "slope": 0.9832142615808181,
+    "max_to_min_ratio": 5.870108454460056,
+    "regime": "scaling"
+  },
+  "entity_counts": [
+    2,
+    4,
+    8,
+    12
+  ],
+  "effective_dimensions": [
+    2.0206903000231247,
+    4.030738701192403,
+    7.960268572861263,
+    11.861671214011173
+  ],
+  "heldout_fits": [
+    {
+      "cross_code_rmse": 4.227353003817546e-09,
+      "unaligned_rmse": 0.7709394626557285,
+      "transition_rmse": 3.508349464507179e-09,
+      "persistence_rmse": 0.3668252615466699
+    },
+    {
+      "cross_code_rmse": 4.43736659306115e-06,
+      "unaligned_rmse": 0.8096277489306164,
+      "transition_rmse": 4.437443209906335e-06,
+      "persistence_rmse": 0.3510051569142435
+    },
+    {
+      "cross_code_rmse": 1.1570150189010859e-06,
+      "unaligned_rmse": 0.6827478988048432,
+      "transition_rmse": 4.893155915321933e-07,
+      "persistence_rmse": 0.35633733843848264
+    },
+    {
+      "cross_code_rmse": 5.049011524500077e-07,
+      "unaligned_rmse": 0.7671730168294798,
+      "transition_rmse": 4.235394778738872e-08,
+      "persistence_rmse": 0.3571871788780848
+    }
+  ],
+  "matched_d4_4": {
+    "sparsity_ratio": 0.25,
+    "off_target_spillover": 0.33333333333333326,
+    "regime": "dense_global"
+  },
+  "efficiency": {
+    "neural_flops_proxy": 540,
+    "decoupled_flops_proxy": 24,
+    "neural_state_bytes": 816,
+    "decoupled_state_bytes": 144
+  }
+}

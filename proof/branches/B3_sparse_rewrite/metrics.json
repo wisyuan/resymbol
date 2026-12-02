@@ -1,0 +1,75 @@
+{
+  "branch_id": "B3",
+  "seed": 42,
+  "d1": {
+    "step1_err": 0.0,
+    "stepk_err": 0.0,
+    "growth_ratio": 1.0,
+    "regime": "bounded"
+  },
+  "d2": {
+    "smoothness_r2": 0.7285714285714286,
+    "step_jump_ratio": 39.999999999999964,
+    "monotone_score": 1.0,
+    "regime": "attractor_step"
+  },
+  "d3": {
+    "slope": 1.0,
+    "max_to_min_ratio": 2.0,
+    "regime": "scaling"
+  },
+  "d4": {
+    "sparsity_ratio": 0.875,
+    "off_target_spillover": 0.0,
+    "regime": "sparse_local"
+  },
+  "d5": {
+    "continue_acc": 1.0,
+    "restart_acc": 1.0,
+    "state_invariance": 1.0,
+    "regime": "operator_switch"
+  },
+  "d6": {
+    "truncation_drop": 0.0,
+    "state_dominance": 1.0,
+    "regime": "state_closed"
+  },
+  "efficiency": {
+    "neural_flops_proxy": 7688,
+    "decoupled_flops_proxy": 2,
+    "neural_state_bytes": 128,
+    "decoupled_state_bytes": 8
+  },
+  "measurements": {
+    "entities": [
+      4,
+      6,
+      8
+    ],
+    "participation_dimensions": [
+      4.0,
+      6.0,
+      8.0
+    ],
+    "rollout_error": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "first_crossing_interval": [
+      0.4,
+      0.42500000000000004
+    ],
+    "analog_r2": 0.7726585761499165,
+    "heldout_worlds": 384
+  }
+}
