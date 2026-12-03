@@ -2,7 +2,9 @@
 
 本目录与 [experiment/](../experiment/README.md) **松耦合并行推进**。核心任务不是空泛写论文，而是像理论物理建候选模型一样：**穷举“推理运动”的所有主要可能数学形态，用可执行代码完成符号推导、数值仿真与形式化校验，为每一条分支输出清晰、互相排斥的“实验判决预言”以及对应的“最优非神经计算/存储方案”**，交由实验轨道直接仲裁。
 
-总览见 [docs/roadmap.md](../docs/roadmap.md)。**跨会话与多 Agent 执行请严格遵循分步操作与硬验收手册：[EXECUTION_PLAN.md](./EXECUTION_PLAN.md)**。
+总览见 [docs/roadmap.md](../docs/roadmap.md)。**跨会话与多 Agent 执行请严格遵循分步操作与硬验收手册**：
+- 一期（`P0`–`P6`，已完成并合入 `main`）：[EXECUTION_PLAN.md](./EXECUTION_PLAN.md)
+- 二期（`P7`–`P16`，接口解耦 + 五分支控制方程反演 + B5 因果光锥省略 + 一期收口）：[EXECUTION_PLAN_V2.md](./EXECUTION_PLAN_V2.md)
 
 [公共推导](core/summary.md)给出滚动误差与成本阈值。[分支判决总表](predictions_matrix.md)汇集五种机制的实测区间、证伪条件和 Phase 2 判定流程。在仓库根目录运行 `python proof/core/verify_gate.py --all` 可重新编译证明、训练五个玩具模型并核验十组配对。本次复验使用 Python 3.14.0、NumPy 2.4.4、SymPy 1.14.0 和随机种子 42。
 
