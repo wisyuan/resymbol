@@ -1,0 +1,439 @@
+{
+  "run_id": "f45d99a012c04249be8e8fdd179bb0db",
+  "schema_version": "2.0.0",
+  "protocol_hash": "ab1f006b2e354eceb52d727836a05594d628c47ceb03c64ff90681210c9b73b3",
+  "seed": 42,
+  "phase_one_commit": "0b57d1b",
+  "profiles": {
+    "B1": {
+      "source": "dual_channel",
+      "regimes": [
+        "bounded",
+        "smooth",
+        "saturated",
+        "dense_global",
+        "operator_switch",
+        "state_closed"
+      ],
+      "efficiency": {
+        "neural_flops_proxy": 476,
+        "decoupled_flops_proxy": 32,
+        "neural_state_bytes": 65,
+        "decoupled_state_bytes": 65
+      },
+      "metrics": {
+        "d1": {
+          "step1_err": 2.419211195576423e-05,
+          "stepk_err": 2.3569380286665142e-05,
+          "growth_ratio": 0.9742588970943643,
+          "regime": "bounded"
+        },
+        "d2": {
+          "smoothness_r2": 0.9999999999959416,
+          "step_jump_ratio": 1.000001093578154,
+          "monotone_score": 1.0,
+          "regime": "smooth"
+        },
+        "d3": {
+          "slope": -2.537652627714644e-16,
+          "max_to_min_ratio": 1.0000000000000004,
+          "regime": "saturated"
+        },
+        "d4": {
+          "sparsity_ratio": 0.0,
+          "off_target_spillover": 0.7499953163881842,
+          "regime": "dense_global"
+        },
+        "d5": {
+          "continue_acc": 1.0,
+          "restart_acc": 1.0,
+          "state_invariance": 0.9999856289267463,
+          "regime": "operator_switch"
+        },
+        "d6": {
+          "truncation_drop": 0.0,
+          "state_dominance": 1.0,
+          "regime": "state_closed"
+        }
+      }
+    },
+    "B2": {
+      "source": "frozen",
+      "regimes": [
+        "bounded",
+        "smooth",
+        "scaling",
+        "dense_global",
+        "operator_switch",
+        "state_closed"
+      ],
+      "efficiency": {
+        "neural_flops_proxy": 540,
+        "decoupled_flops_proxy": 24,
+        "neural_state_bytes": 816,
+        "decoupled_state_bytes": 144
+      },
+      "metrics": {
+        "d1": {
+          "step1_err": 2.6443534584393592e-08,
+          "stepk_err": 4.5944953384426234e-08,
+          "growth_ratio": 1.7374460963870215,
+          "regime": "bounded"
+        },
+        "d2": {
+          "smoothness_r2": 0.9999999999994006,
+          "step_jump_ratio": 1.0000003714330221,
+          "monotone_score": 1.0,
+          "regime": "smooth"
+        },
+        "d3": {
+          "slope": 0.9832142615808181,
+          "max_to_min_ratio": 5.870108454460056,
+          "regime": "scaling"
+        },
+        "d4": {
+          "sparsity_ratio": 0.75,
+          "off_target_spillover": 0.33333333333333337,
+          "regime": "dense_global"
+        },
+        "d5": {
+          "continue_acc": 1.0,
+          "restart_acc": 1.0,
+          "state_invariance": 0.9999999872703763,
+          "regime": "operator_switch"
+        },
+        "d6": {
+          "truncation_drop": 0.0,
+          "state_dominance": 1.0,
+          "regime": "state_closed"
+        }
+      }
+    },
+    "B3": {
+      "source": "dual_channel",
+      "regimes": [
+        "bounded",
+        "attractor_step",
+        "scaling",
+        "sparse_local",
+        "operator_switch",
+        "state_closed"
+      ],
+      "efficiency": {
+        "neural_flops_proxy": 1728,
+        "decoupled_flops_proxy": 2,
+        "neural_state_bytes": 129,
+        "decoupled_state_bytes": 17
+      },
+      "metrics": {
+        "d1": {
+          "step1_err": 0.0,
+          "stepk_err": 0.0,
+          "growth_ratio": 1.0,
+          "regime": "bounded"
+        },
+        "d2": {
+          "smoothness_r2": 0.7501172058134083,
+          "step_jump_ratio": 79.00000000000001,
+          "monotone_score": 1.0,
+          "regime": "attractor_step"
+        },
+        "d3": {
+          "slope": 1.0,
+          "max_to_min_ratio": 4.0,
+          "regime": "scaling"
+        },
+        "d4": {
+          "sparsity_ratio": 0.875,
+          "off_target_spillover": 0.0,
+          "regime": "sparse_local"
+        },
+        "d5": {
+          "continue_acc": 1.0,
+          "restart_acc": 1.0,
+          "state_invariance": 1.0,
+          "regime": "operator_switch"
+        },
+        "d6": {
+          "truncation_drop": 0.0,
+          "state_dominance": 1.0,
+          "regime": "state_closed"
+        }
+      }
+    },
+    "B4": {
+      "source": "dual_channel",
+      "regimes": [
+        "divergent",
+        "mode_switch",
+        "saturated",
+        "sparse_local",
+        "operator_switch",
+        "state_closed"
+      ],
+      "efficiency": {
+        "neural_flops_proxy": 464,
+        "decoupled_flops_proxy": 3,
+        "neural_state_bytes": 33,
+        "decoupled_state_bytes": 33
+      },
+      "metrics": {
+        "d1": {
+          "step1_err": 1.916479568503661e-05,
+          "stepk_err": 0.00010948668054762966,
+          "growth_ratio": 5.712905977923266,
+          "regime": "divergent"
+        },
+        "d2": {
+          "smoothness_r2": 0.85561526282335,
+          "step_jump_ratio": 49.74913196773979,
+          "monotone_score": 1.0,
+          "regime": "mode_switch"
+        },
+        "d3": {
+          "slope": -1.7446361815538176e-16,
+          "max_to_min_ratio": 1.0000000000000007,
+          "regime": "saturated"
+        },
+        "d4": {
+          "sparsity_ratio": 0.5,
+          "off_target_spillover": 0.0,
+          "regime": "sparse_local"
+        },
+        "d5": {
+          "continue_acc": 1.0,
+          "restart_acc": 1.0,
+          "state_invariance": 0.9999903225984893,
+          "regime": "operator_switch"
+        },
+        "d6": {
+          "truncation_drop": 0.0,
+          "state_dominance": 1.0,
+          "regime": "state_closed"
+        }
+      }
+    },
+    "B5": {
+      "source": "frozen",
+      "regimes": [
+        "divergent",
+        "smooth",
+        "scaling",
+        "sparse_local",
+        "full_state_rewrite",
+        "history_dependent"
+      ],
+      "efficiency": {
+        "neural_flops_proxy": 149,
+        "decoupled_flops_proxy": 2,
+        "neural_state_bytes": 152,
+        "decoupled_state_bytes": 208
+      },
+      "metrics": {
+        "d1": {
+          "step1_err": 0.9766726388361259,
+          "stepk_err": 35.16021499810053,
+          "growth_ratio": 35.99999999996416,
+          "regime": "divergent"
+        },
+        "d2": {
+          "smoothness_r2": 1.0,
+          "step_jump_ratio": 1.0000000000000027,
+          "monotone_score": 1.0,
+          "regime": "smooth"
+        },
+        "d3": {
+          "slope": 0.986121741667646,
+          "max_to_min_ratio": 3.959661545410371,
+          "regime": "scaling"
+        },
+        "d4": {
+          "sparsity_ratio": 0.875,
+          "off_target_spillover": 0.04183081653754703,
+          "regime": "sparse_local"
+        },
+        "d5": {
+          "continue_acc": 1.0,
+          "restart_acc": 1.0,
+          "state_invariance": 0.02297877337680776,
+          "regime": "full_state_rewrite"
+        },
+        "d6": {
+          "truncation_drop": 0.49479166666666663,
+          "state_dominance": 0.0,
+          "regime": "history_dependent"
+        }
+      }
+    }
+  },
+  "pairs": {
+    "B1/B2": {
+      "count": 2,
+      "old_count": 2,
+      "axes": {
+        "d3": "saturated/scaling",
+        "d4": "matched spillover 0.7500/0.3333, gap 0.4167"
+      },
+      "old_axes": {
+        "d3": "saturated/scaling",
+        "d4": "matched spillover 0.8435/0.3333, gap 0.5101"
+      },
+      "lost": [],
+      "gained": []
+    },
+    "B1/B3": {
+      "count": 3,
+      "old_count": 3,
+      "axes": {
+        "d2": "smooth/attractor_step",
+        "d3": "saturated/scaling",
+        "d4": "dense_global/sparse_local"
+      },
+      "old_axes": {
+        "d2": "smooth/attractor_step",
+        "d3": "saturated/scaling",
+        "d4": "dense_global/sparse_local"
+      },
+      "lost": [],
+      "gained": []
+    },
+    "B1/B4": {
+      "count": 3,
+      "old_count": 2,
+      "axes": {
+        "d1": "bounded/divergent",
+        "d2": "smooth/mode_switch",
+        "d4": "dense_global/sparse_local"
+      },
+      "old_axes": {
+        "d2": "smooth/mode_switch",
+        "d4": "dense_global/sparse_local"
+      },
+      "lost": [],
+      "gained": [
+        "d1"
+      ]
+    },
+    "B1/B5": {
+      "count": 4,
+      "old_count": 4,
+      "axes": {
+        "d1": "bounded/divergent",
+        "d3": "saturated/scaling",
+        "d4": "dense_global/sparse_local",
+        "d6": "state_closed/history_dependent"
+      },
+      "old_axes": {
+        "d1": "bounded/divergent",
+        "d3": "saturated/scaling",
+        "d4": "dense_global/sparse_local",
+        "d6": "state_closed/history_dependent"
+      },
+      "lost": [],
+      "gained": []
+    },
+    "B2/B3": {
+      "count": 2,
+      "old_count": 2,
+      "axes": {
+        "d2": "smooth/attractor_step",
+        "d4": "dense_global/sparse_local"
+      },
+      "old_axes": {
+        "d2": "smooth/attractor_step",
+        "d4": "dense_global/sparse_local"
+      },
+      "lost": [],
+      "gained": []
+    },
+    "B2/B4": {
+      "count": 4,
+      "old_count": 3,
+      "axes": {
+        "d1": "bounded/divergent",
+        "d2": "smooth/mode_switch",
+        "d3": "scaling/saturated",
+        "d4": "dense_global/sparse_local"
+      },
+      "old_axes": {
+        "d2": "smooth/mode_switch",
+        "d3": "scaling/saturated",
+        "d4": "dense_global/sparse_local"
+      },
+      "lost": [],
+      "gained": [
+        "d1"
+      ]
+    },
+    "B2/B5": {
+      "count": 3,
+      "old_count": 3,
+      "axes": {
+        "d1": "bounded/divergent",
+        "d4": "dense_global/sparse_local",
+        "d6": "state_closed/history_dependent"
+      },
+      "old_axes": {
+        "d1": "bounded/divergent",
+        "d4": "dense_global/sparse_local",
+        "d6": "state_closed/history_dependent"
+      },
+      "lost": [],
+      "gained": []
+    },
+    "B3/B4": {
+      "count": 3,
+      "old_count": 2,
+      "axes": {
+        "d1": "bounded/divergent",
+        "d2": "attractor_step/mode_switch",
+        "d3": "scaling/saturated"
+      },
+      "old_axes": {
+        "d2": "attractor_step/mode_switch",
+        "d3": "scaling/saturated"
+      },
+      "lost": [],
+      "gained": [
+        "d1"
+      ]
+    },
+    "B3/B5": {
+      "count": 3,
+      "old_count": 3,
+      "axes": {
+        "d1": "bounded/divergent",
+        "d2": "attractor_step/smooth",
+        "d6": "state_closed/history_dependent"
+      },
+      "old_axes": {
+        "d1": "bounded/divergent",
+        "d2": "attractor_step/smooth",
+        "d6": "state_closed/history_dependent"
+      },
+      "lost": [],
+      "gained": []
+    },
+    "B4/B5": {
+      "count": 3,
+      "old_count": 4,
+      "axes": {
+        "d2": "mode_switch/smooth",
+        "d3": "saturated/scaling",
+        "d6": "state_closed/history_dependent"
+      },
+      "old_axes": {
+        "d1": "bounded/divergent",
+        "d2": "mode_switch/smooth",
+        "d3": "saturated/scaling",
+        "d6": "state_closed/history_dependent"
+      },
+      "lost": [
+        "d1"
+      ],
+      "gained": []
+    }
+  },
+  "pairs_at_least_two": 10,
+  "pairs_tested": 10
+}

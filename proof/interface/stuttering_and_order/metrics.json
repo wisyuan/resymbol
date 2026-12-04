@@ -1,0 +1,482 @@
+{
+  "raw_d1": {
+    "step1_err": 0.8328076325002538,
+    "stepk_err": 14.19962794288021,
+    "growth_ratio": 17.05030956576858,
+    "regime": "divergent"
+  },
+  "aligned_d1": {
+    "step1_err": 0.0,
+    "stepk_err": 0.0,
+    "growth_ratio": 1.0,
+    "regime": "bounded"
+  },
+  "raw_mean_error": 6.025801496015842,
+  "aligned_mean_error": 0.0,
+  "logical_endpoints": 4,
+  "error_reduction_ratio": null,
+  "ratio_note": "zero aligned error denominator",
+  "is_pseudo_b5": true,
+  "seed": 42,
+  "boundaries": [
+    1,
+    4,
+    6,
+    9
+  ],
+  "published_at": [
+    1,
+    4,
+    6,
+    9
+  ],
+  "boundary_score": {
+    "matched": 128,
+    "proposed": 128,
+    "actual": 128,
+    "precision": 1.0,
+    "recall": 1.0,
+    "mean_localization_error": 0.0
+  },
+  "micro_transitions": 320,
+  "stuttering_ratio": 0.6,
+  "calibration_threshold": 0.009865980718222755,
+  "forecast_gain": {
+    "raw": 1.1724137931034482,
+    "aligned": 2.0,
+    "random": 1.4277478940728543
+  },
+  "endpoint_absolute_errors": {
+    "raw": [
+      0.8328076325002538,
+      2.642010420345632,
+      6.428759988337272,
+      14.19962794288021
+    ],
+    "aligned": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "random": [
+      0.5758625718493187,
+      1.9739117179318793,
+      5.121698585760244,
+      11.919394944689653
+    ]
+  },
+  "reverse_publication_latency_microsteps": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "missing_planning": "unknown",
+  "weak_change": {
+    "matched": 3,
+    "proposed": 3,
+    "actual": 4,
+    "precision": 1.0,
+    "recall": 0.75,
+    "mean_localization_error": 0.0
+  },
+  "all_stutter": {
+    "matched": 0,
+    "proposed": 0,
+    "actual": 4,
+    "precision": null,
+    "recall": 0.0,
+    "mean_localization_error": null
+  },
+  "history_positive": {
+    "collision_pairs": 32,
+    "identical_prefix": true,
+    "common_worst_absolute_error": 1.0,
+    "expanded_history_max_error": 0.0,
+    "is_pseudo_b5": false
+  },
+  "prefix_suffix_stability": true,
+  "split_summary": {
+    "train": {
+      "worlds": 256,
+      "trajectories": 256,
+      "world_keys_sha256": "01c5eceb966db2fe3d60f1ef05dab88c36a9669cf404693e6ad8eaa2ecb8a05c"
+    },
+    "calibration": {
+      "worlds": 64,
+      "trajectories": 64,
+      "world_keys_sha256": "eb6ee531f52d2ee20a1b1365131ef61d68973dff8ee40c4f9aa6862d1c4ad7d2"
+    },
+    "test": {
+      "worlds": 32,
+      "trajectories": 32,
+      "world_keys_sha256": "19674fe8d07a2c84036b453024bcb8303df9d1d7255427489a2d5c3ae99ce050"
+    }
+  },
+  "schema_version": "2.0.0",
+  "run_id": "32976dd4c86843ab9b57af9d42abc285",
+  "protocol_hash": "ab1f006b2e354eceb52d727836a05594d628c47ceb03c64ff90681210c9b73b3",
+  "seeds": [
+    42,
+    1729,
+    65537
+  ],
+  "per_seed": [
+    {
+      "raw_d1": {
+        "step1_err": 0.8328076325002538,
+        "stepk_err": 14.19962794288021,
+        "growth_ratio": 17.05030956576858,
+        "regime": "divergent"
+      },
+      "aligned_d1": {
+        "step1_err": 0.0,
+        "stepk_err": 0.0,
+        "growth_ratio": 1.0,
+        "regime": "bounded"
+      },
+      "raw_mean_error": 6.025801496015842,
+      "aligned_mean_error": 0.0,
+      "logical_endpoints": 4,
+      "error_reduction_ratio": null,
+      "ratio_note": "zero aligned error denominator",
+      "is_pseudo_b5": true,
+      "seed": 42,
+      "boundaries": [
+        1,
+        4,
+        6,
+        9
+      ],
+      "published_at": [
+        1,
+        4,
+        6,
+        9
+      ],
+      "boundary_score": {
+        "matched": 128,
+        "proposed": 128,
+        "actual": 128,
+        "precision": 1.0,
+        "recall": 1.0,
+        "mean_localization_error": 0.0
+      },
+      "micro_transitions": 320,
+      "stuttering_ratio": 0.6,
+      "calibration_threshold": 0.009865980718222755,
+      "forecast_gain": {
+        "raw": 1.1724137931034482,
+        "aligned": 2.0,
+        "random": 1.4277478940728543
+      },
+      "endpoint_absolute_errors": {
+        "raw": [
+          0.8328076325002538,
+          2.642010420345632,
+          6.428759988337272,
+          14.19962794288021
+        ],
+        "aligned": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "random": [
+          0.5758625718493187,
+          1.9739117179318793,
+          5.121698585760244,
+          11.919394944689653
+        ]
+      },
+      "reverse_publication_latency_microsteps": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "missing_planning": "unknown",
+      "weak_change": {
+        "matched": 3,
+        "proposed": 3,
+        "actual": 4,
+        "precision": 1.0,
+        "recall": 0.75,
+        "mean_localization_error": 0.0
+      },
+      "all_stutter": {
+        "matched": 0,
+        "proposed": 0,
+        "actual": 4,
+        "precision": null,
+        "recall": 0.0,
+        "mean_localization_error": null
+      },
+      "history_positive": {
+        "collision_pairs": 32,
+        "identical_prefix": true,
+        "common_worst_absolute_error": 1.0,
+        "expanded_history_max_error": 0.0,
+        "is_pseudo_b5": false
+      },
+      "prefix_suffix_stability": true,
+      "split_summary": {
+        "train": {
+          "worlds": 256,
+          "trajectories": 256,
+          "world_keys_sha256": "01c5eceb966db2fe3d60f1ef05dab88c36a9669cf404693e6ad8eaa2ecb8a05c"
+        },
+        "calibration": {
+          "worlds": 64,
+          "trajectories": 64,
+          "world_keys_sha256": "eb6ee531f52d2ee20a1b1365131ef61d68973dff8ee40c4f9aa6862d1c4ad7d2"
+        },
+        "test": {
+          "worlds": 32,
+          "trajectories": 32,
+          "world_keys_sha256": "19674fe8d07a2c84036b453024bcb8303df9d1d7255427489a2d5c3ae99ce050"
+        }
+      }
+    },
+    {
+      "raw_d1": {
+        "step1_err": 0.8259977495708078,
+        "stepk_err": 14.083517330826384,
+        "growth_ratio": 17.050309565768423,
+        "regime": "divergent"
+      },
+      "aligned_d1": {
+        "step1_err": 0.0,
+        "stepk_err": 0.0,
+        "growth_ratio": 1.0,
+        "regime": "bounded"
+      },
+      "raw_mean_error": 5.976528409239785,
+      "aligned_mean_error": 0.0,
+      "logical_endpoints": 4,
+      "error_reduction_ratio": null,
+      "ratio_note": "zero aligned error denominator",
+      "is_pseudo_b5": true,
+      "seed": 1729,
+      "boundaries": [
+        1,
+        4,
+        6,
+        9
+      ],
+      "published_at": [
+        1,
+        4,
+        6,
+        9
+      ],
+      "boundary_score": {
+        "matched": 128,
+        "proposed": 128,
+        "actual": 128,
+        "precision": 1.0,
+        "recall": 1.0,
+        "mean_localization_error": 0.0
+      },
+      "micro_transitions": 320,
+      "stuttering_ratio": 0.6,
+      "calibration_threshold": 0.008851961861473405,
+      "forecast_gain": {
+        "raw": 1.1724137931034484,
+        "aligned": 2.0,
+        "random": 1.4679447395582235
+      },
+      "endpoint_absolute_errors": {
+        "raw": [
+          0.8259977495708078,
+          2.6204066538108393,
+          6.376191902751111,
+          14.083517330826384
+        ],
+        "aligned": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "random": [
+          0.5310340410580963,
+          1.84159670921377,
+          4.827498365910475,
+          11.33477315992897
+        ]
+      },
+      "reverse_publication_latency_microsteps": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "missing_planning": "unknown",
+      "weak_change": {
+        "matched": 3,
+        "proposed": 3,
+        "actual": 4,
+        "precision": 1.0,
+        "recall": 0.75,
+        "mean_localization_error": 0.0
+      },
+      "all_stutter": {
+        "matched": 0,
+        "proposed": 0,
+        "actual": 4,
+        "precision": null,
+        "recall": 0.0,
+        "mean_localization_error": null
+      },
+      "history_positive": {
+        "collision_pairs": 32,
+        "identical_prefix": true,
+        "common_worst_absolute_error": 1.0,
+        "expanded_history_max_error": 0.0,
+        "is_pseudo_b5": false
+      },
+      "prefix_suffix_stability": true,
+      "split_summary": {
+        "train": {
+          "worlds": 256,
+          "trajectories": 256,
+          "world_keys_sha256": "6a4d4674c66158cd3c19e1917337bb8d5a76fb15623f5b4f01440cbe248434f8"
+        },
+        "calibration": {
+          "worlds": 64,
+          "trajectories": 64,
+          "world_keys_sha256": "aff714071fd6b5af47bc4c33cdad74ae435d0eaabed0a987805e37ca244fce83"
+        },
+        "test": {
+          "worlds": 32,
+          "trajectories": 32,
+          "world_keys_sha256": "93831f1488bf77cf9ca0f4c878f2b5a7e16ee5209a54b77fe1153af1c910166e"
+        }
+      }
+    },
+    {
+      "raw_d1": {
+        "step1_err": 0.8576400050398401,
+        "stepk_err": 14.623027581933128,
+        "growth_ratio": 17.05030956576914,
+        "regime": "divergent"
+      },
+      "aligned_d1": {
+        "step1_err": 0.0,
+        "stepk_err": 0.0,
+        "growth_ratio": 1.0,
+        "regime": "bounded"
+      },
+      "raw_mean_error": 6.205476779669798,
+      "aligned_mean_error": 0.0,
+      "logical_endpoints": 4,
+      "error_reduction_ratio": null,
+      "ratio_note": "zero aligned error denominator",
+      "is_pseudo_b5": true,
+      "seed": 65537,
+      "boundaries": [
+        1,
+        4,
+        6,
+        9
+      ],
+      "published_at": [
+        1,
+        4,
+        6,
+        9
+      ],
+      "boundary_score": {
+        "matched": 128,
+        "proposed": 128,
+        "actual": 128,
+        "precision": 1.0,
+        "recall": 1.0,
+        "mean_localization_error": 0.0
+      },
+      "micro_transitions": 320,
+      "stuttering_ratio": 0.6,
+      "calibration_threshold": 0.009509848467531947,
+      "forecast_gain": {
+        "raw": 1.1724137931034482,
+        "aligned": 2.0,
+        "random": 1.4281673025357582
+      },
+      "endpoint_absolute_errors": {
+        "raw": [
+          0.8576400050398401,
+          2.7207889815056996,
+          6.620450550200526,
+          14.623027581933128
+        ],
+        "aligned": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "random": [
+          0.5925988053550063,
+          2.031527848039785,
+          5.271756868181278,
+          12.269741228894864
+        ]
+      },
+      "reverse_publication_latency_microsteps": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "missing_planning": "unknown",
+      "weak_change": {
+        "matched": 3,
+        "proposed": 3,
+        "actual": 4,
+        "precision": 1.0,
+        "recall": 0.75,
+        "mean_localization_error": 0.0
+      },
+      "all_stutter": {
+        "matched": 0,
+        "proposed": 0,
+        "actual": 4,
+        "precision": null,
+        "recall": 0.0,
+        "mean_localization_error": null
+      },
+      "history_positive": {
+        "collision_pairs": 32,
+        "identical_prefix": true,
+        "common_worst_absolute_error": 1.0,
+        "expanded_history_max_error": 0.0,
+        "is_pseudo_b5": false
+      },
+      "prefix_suffix_stability": true,
+      "split_summary": {
+        "train": {
+          "worlds": 256,
+          "trajectories": 256,
+          "world_keys_sha256": "6b0f3ff0281fced7181ca734bced95f7adb77c4c024de8208c83ab29ed6e26d6"
+        },
+        "calibration": {
+          "worlds": 64,
+          "trajectories": 64,
+          "world_keys_sha256": "07b03ed3fcc6289ca1c51820eced2ee68ed59c240223a792384f5b65c858db7e"
+        },
+        "test": {
+          "worlds": 32,
+          "trajectories": 32,
+          "world_keys_sha256": "dd7ab5578310b56e1c5161ddc650466c201612603df40896f33d36cbaac6e146"
+        }
+      }
+    }
+  ]
+}

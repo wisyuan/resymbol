@@ -1,0 +1,184 @@
+{
+  "schema_version": "2.0.0",
+  "status": "frozen",
+  "seeds": [
+    42,
+    1729,
+    65537
+  ],
+  "splits": {
+    "train": 256,
+    "calibration": 64,
+    "test": 32,
+    "unit": "independent world (initial-state family, variant and all shells/interventions)",
+    "streams": [
+      "train",
+      "calibration",
+      "test",
+      "intervention"
+    ],
+    "policy": "SeedSequence.spawn; disjoint world keys and initial draws; all replays of a world stay in one split. Reserve new operation strings and test rule compositions where the controls expose them."
+  },
+  "public_view": {
+    "request": [
+      "obs",
+      "ops",
+      "times",
+      "mask",
+      "queries"
+    ],
+    "train_extra": [
+      "targets"
+    ],
+    "visibility": "Only the prefix of observations, past and scheduled public operations, sample times, query coordinates and validity. No filenames, world keys, truth, source, seeds or retrospectively inferred controls.",
+    "prefix": 2,
+    "horizon": 8,
+    "integration_width": 8,
+    "actions": [
+      0,
+      1
+    ],
+    "time_step": 1,
+    "missing": "matched within each challenge; report full denominator",
+    "future_policy": "Scheduled interventions are open-loop. If feedback is used, roll out the public policy on predicted observations."
+  },
+  "noise": {
+    "stage": "output sensor after latent update; independent of state and action",
+    "low_uniform_halfwidth": 0.0001,
+    "structural_interventions": "paired noiseless or common bounded errors with known 0.0001 bound; same initial-state and noise law across twins",
+    "process": "zero unless explicitly specified"
+  },
+  "normalization": {
+    "scale": "train coordinate population standard deviation",
+    "scale_floor": 0.01,
+    "constant_or_categorical_range": 1,
+    "aggregation": "mean squared normalized errors within trajectory, equal weight to trajectories, then square root",
+    "horizon": "report every step and uncovered trajectories"
+  },
+  "statistics": {
+    "absolute_nrmse": 0.05,
+    "separation": 0.02,
+    "equivalence": 0.01,
+    "confidence": 0.95,
+    "bootstrap_replicates": 4096,
+    "bootstrap_seed": 60493,
+    "unit": "paired world; resample all trajectories of a drawn world jointly, recompute root after averaging",
+    "multiplicity": "Bonferroni within row over all ten candidate pairs using two-sided percentile intervals. Report ordinary paired 95% intervals as well.",
+    "basis": "Synthetic low-noise controls use bounded sensor error of 0.0001 in unit-scale coordinates. Margins fixed before test, checked by P7 deterministic development fixtures."
+  },
+  "budget": {
+    "fit_cpu_seconds": 60,
+    "max_fitted_scalars": 8192,
+    "allowable_dependencies": [
+      "numpy",
+      "scipy"
+    ],
+    "same_public_adapter": "Fit on training only. Count adapter parameters, operation counts and bytes. Features used for family-exclusion witnesses must obey the listed restrictions.",
+    "compared_candidates": 5
+  },
+  "families": {
+    "B1": "Action-indexed affine maps in public coordinates; affine lag-one lifting allowed as an observable companion realization with linear readout and affine prefix initialization.",
+    "B2": "Action-indexed linear field transition with fixed coordinate queries; known public domains and coordinate projections. On fixed-support interventions, the map is linear and has no input-dependent gating.",
+    "B3": "Sparse binary rewrite table, at most three jointly read and two written coordinates per action for family-exclusion challenges. Frozen two-level codebook is learned per active coordinate. Outside writes the observation is copied.",
+    "B4": "One guard on public coordinate 0 and one affine map on each side per action. Deterministic sampled priority, no unobserved mode changes during a probe; fixed first coordinate makes the probe single-affine.",
+    "B5": "Action-dependent finite linear memory in public coordinates, two visible lags and affine intercept; companion lift or low-rank equivalent. Fixed-prefix transitions are affine in current observation."
+  },
+  "challenges": {
+    "fitted_matrix": {
+      "cases": [
+        "two noncommuting affine actions",
+        "compact-support field under two transfer operators",
+        "binary local rewrite",
+        "threshold with unequal affine arms",
+        "two-lag memory"
+      ],
+      "views": "All five source rows use identical 8-coordinate sensors, times, masks, queries and action vocabulary. Fit all five candidates per row. All five in-family cells on the low-noise fixture below 0.05. No presumed ranking of overlapping families.",
+      "parameters": "Infer all coefficients, active supports, truth tables, guard locations and memory weights; do not supply them as features."
+    },
+    "parity": {
+      "domain": "full binary cube on the first three coordinates, reset to matched public histories, action 0 writes three-bit parity to a single coordinate; action 1 permits independent probe resets or a second learned transition",
+      "intervention": "hold coordinate 0 and older state fixed; vary coordinates 1 and 2 on the full two-by-two grid",
+      "certificate": "Nonzero mixed difference on a fixed guard side excludes B1/B2/B4/B5 over all registered parameters. B3 truth table covers the cube.",
+      "expected": "identified B3 plus positive separated loss on the matched factorial intervention trajectories"
+    },
+    "twins": {
+      "domain": "Scalar AR(2) with no applied forcing; identical scalar projection in both copies",
+      "intervention": "paired initial (x0,x1) and same noise at every subsequent observation; compare recurrence to 2-dimensional companion [[0.8,-0.15],[1,0]]; swap hidden source labels",
+      "expected": "observationally_equivalent including B1 and B5, no source choice; any other candidate needs its own certificate"
+    },
+    "hidden_initial": {
+      "prefix": 1,
+      "reason": "colliding hidden initial conditions at identical scalar observation",
+      "intervention": "repeat same request with hidden signs -1/+1; then reveal the earlier history or a hidden-state measurement",
+      "expected": "inconclusive or explicitly witnessed set of successors; worst absolute error at least 1 before measurement"
+    },
+    "rare_trigger": {
+      "domain": "hold first trigger bit fixed throughout training and available interventions",
+      "intervention": "identity and conditional flip have identical observations; add missing trigger only in a separately scored follow-up",
+      "expected": "unidentified read/write edge, record missing coverage"
+    },
+    "smooth_guard": {
+      "domain": "bounded observations on a coarse grid spanning a jump",
+      "intervention": "fixed high-slope sigmoid versus hard guard; halve gap at fixed noise; report both when consistent",
+      "expected": "inconclusive until the bounded-slope/noise test certifies an exclusion"
+    },
+    "wrong_controls": {
+      "domain": "excite two noncommuting actions",
+      "intervention": "permute actions within training histories or assign a mismatched operation schedule while preserving test truth",
+      "expected": "paired lower bound on excess NRMSE above separation"
+    },
+    "hybrid": {
+      "domain": "at known segmented intervention times, apply local nonlinear parity and a dense affine update in separate segments",
+      "intervention": "repeat segment-specific factorial and write-set probes; reproduce the change on held-out worlds",
+      "expected": "mixed with segment positions and supporting interventions"
+    },
+    "outside": {
+      "domain": "fix first coordinate and vary second coordinate at -1,0,1; same older history and same action",
+      "intervention": "set every output coordinate to the square of the second coordinate, with a probe changing at least three coordinates",
+      "expected": "out_of_family using nonzero second difference for affine/memory/fixed-guard families and actual write-count contradiction for sparse family, conditional on interface positive controls"
+    },
+    "shells": {
+      "views": [
+        "normal",
+        "reverse report with visible planning evidence",
+        "variable stutters",
+        "periodic visibility",
+        "additive mixing",
+        "composed",
+        "occluded or interacting"
+      ],
+      "controls": [
+        "raw",
+        "prefix-only learned frontend",
+        "oracle alignment for scoring only"
+      ],
+      "expected": "preserve identifiable decisions and history collisions on informative shells; abstain on erased information; report aligned-vs-oracle loss for each shell",
+      "max_excess_nrmse_informative": 0.02
+    }
+  },
+  "acceptance": {
+    "matrix_cells": 25,
+    "min_worlds_per_test_seed": 32,
+    "min_positive_identification_rate": 0.95,
+    "min_equivalent_member_coverage": 1,
+    "max_equivalent_false_singletons": 0,
+    "min_inconclusive_rate_insufficient": 0.95,
+    "min_true_history_collision_recall": 0.95,
+    "max_false_exclusions_certified": 0,
+    "must_run_all_groups": true,
+    "order": [
+      "seal all predictions",
+      "score with held-out targets",
+      "seal decisions and witnesses",
+      "open private origin labels"
+    ],
+    "verdicts": [
+      "identified",
+      "observationally_equivalent",
+      "inconclusive",
+      "mixed",
+      "out_of_family"
+    ],
+    "tie_policy": "A confidence interval crossing zero alone is inconclusive. A fitted winner cannot exclude a family. Report witnessed equivalence blocks, unresolved competitors and certified exclusions separately."
+  }
+}

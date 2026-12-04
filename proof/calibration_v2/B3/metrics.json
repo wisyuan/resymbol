@@ -1,0 +1,689 @@
+{
+  "branch_id": "B3",
+  "seed": 42,
+  "d1": {
+    "step1_err": 0.0,
+    "stepk_err": 0.0,
+    "growth_ratio": 1.0,
+    "regime": "bounded"
+  },
+  "d2": {
+    "smoothness_r2": 0.7501172058134083,
+    "step_jump_ratio": 79.00000000000001,
+    "monotone_score": 1.0,
+    "regime": "attractor_step"
+  },
+  "d3": {
+    "slope": 1.0,
+    "max_to_min_ratio": 4.0,
+    "regime": "scaling"
+  },
+  "d4": {
+    "sparsity_ratio": 0.875,
+    "off_target_spillover": 0.0,
+    "regime": "sparse_local"
+  },
+  "d5": {
+    "continue_acc": 1.0,
+    "restart_acc": 1.0,
+    "state_invariance": 1.0,
+    "regime": "operator_switch"
+  },
+  "d6": {
+    "truncation_drop": 0.0,
+    "state_dominance": 1.0,
+    "regime": "state_closed"
+  },
+  "efficiency": {
+    "neural_flops_proxy": 1728,
+    "decoupled_flops_proxy": 2,
+    "neural_state_bytes": 129,
+    "decoupled_state_bytes": 17
+  },
+  "measurements": {
+    "paired_accuracy": {
+      "state_swap": 1.0,
+      "history_swap": 1.0,
+      "retrospective": 1.0,
+      "prospective": 1.0,
+      "crossed_transition": 1.0,
+      "crossed_correction": 1.0
+    },
+    "sham_max_change": 0.0,
+    "shuffled_target_acc": 0.03125,
+    "recall_acc": 1.0,
+    "recall_truncated_acc": 0.0,
+    "prospective_drift_relative": 0.0,
+    "state_conflict_trials": 32,
+    "rollout_rmse": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective_dims": [
+      2.0,
+      4.0,
+      8.0
+    ],
+    "dev_max_errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "calibration_tolerance": 0.06,
+    "events": [
+      "advance",
+      "next",
+      "guard",
+      "prospective",
+      "retroactive",
+      "current",
+      "recall"
+    ],
+    "noisy_rollout": {
+      "nrmse": 5.835295457646311e-05,
+      "step_nrmse": [
+        5.8423416471045414e-05,
+        5.7389603616983276e-05,
+        5.704566570954647e-05,
+        6.076328223789322e-05,
+        5.686864709950311e-05,
+        5.935222105963811e-05,
+        5.859355179017371e-05,
+        5.828686252804757e-05
+      ],
+      "persistence_nrmse": 1.075290180629194,
+      "persistence_minus_fitted_ci95": [
+        1.0215597187111034,
+        1.1275413117419757
+      ],
+      "noise_floor_nrmse": 5.835295457646311e-05,
+      "fitted_world_mse": [
+        2.739358395823878e-09,
+        2.7057700612975e-09,
+        3.2767640077025133e-09,
+        3.50737643086118e-09,
+        2.9562201081775596e-09,
+        3.640763218377322e-09,
+        3.1694028860948395e-09,
+        3.8719020319457385e-09,
+        3.5416903943831927e-09,
+        2.9499565188161286e-09,
+        3.329253658118238e-09,
+        3.2981661739929246e-09,
+        3.22603574683614e-09,
+        3.402459949408167e-09,
+        3.538002167989689e-09,
+        4.21177920475424e-09,
+        3.943866281129991e-09,
+        3.6319195816457315e-09,
+        3.5299011212603155e-09,
+        2.6890679732834516e-09,
+        2.926474865159051e-09,
+        3.086382516844653e-09,
+        2.928611323486138e-09,
+        3.969271486040587e-09,
+        3.890967673456584e-09,
+        3.771381125692834e-09,
+        3.1701440736986964e-09,
+        3.6718519836544443e-09,
+        4.033466260323672e-09,
+        3.5141907997229992e-09,
+        3.798365393070471e-09,
+        3.0413904366396725e-09
+      ],
+      "persistence_world_mse": [
+        1.2500161528852294,
+        1.6874678771949811,
+        1.3749600845986212,
+        0.8125218986868349,
+        0.9999822486701074,
+        1.3124839199788318,
+        1.3124965981227747,
+        1.43749737207498,
+        1.0625121019059582,
+        1.312496142364403,
+        1.5624719523114419,
+        1.0625204375403048,
+        0.9375022888656018,
+        1.062475399966679,
+        0.9999796766143708,
+        1.687478679697484,
+        0.687505221019274,
+        0.5625085537955802,
+        1.12505366061681,
+        1.0625128208218093,
+        1.2500182667443354,
+        0.6875064768512766,
+        1.7500030930637456,
+        1.1250126769985334,
+        0.9374609290704011,
+        1.4999898507110552,
+        1.750007148589134,
+        0.6875049043270673,
+        0.8124951340146505,
+        1.0000061477997104,
+        1.3125184983173417,
+        0.8750009076227279
+      ],
+      "world_count": 32,
+      "uncovered": 0,
+      "train_scale": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "learned_output_scalars": 616,
+    "shared_frozen_scalars": 24,
+    "positive_controls": {
+      "crossed_sources_min_accuracy": 1.0,
+      "required_accuracy": 0.95
+    },
+    "negative_controls": {
+      "sham": {
+        "expected": "bitwise unchanged prediction and mode",
+        "observed_max_change": 0.0
+      },
+      "shuffled_targets": {
+        "expected_min_accuracy_loss": 0.5,
+        "observed_accuracy_loss": 0.96875
+      },
+      "history_removed_on_recall": {
+        "expected_min_accuracy_loss": 0.3,
+        "observed_accuracy_loss": 1.0
+      }
+    }
+  },
+  "split_summary": {
+    "train": {
+      "worlds": 256,
+      "sha256": "bcf5079a8b589cd95758b4d3cbe0d348d1d4fa5a3eb43e42ab411ba93e890148"
+    },
+    "calibration": {
+      "worlds": 64,
+      "sha256": "111ed2a92a12b6c285f2f51232a20dfc8470387c0d5002a4e00015e73eef5d4e"
+    },
+    "test": {
+      "worlds": 32,
+      "sha256": "4c46bab9671a3d2bfb47941d98a453696a97301571abef923d6e9c8e0929f42e"
+    }
+  },
+  "run_id": "f45d99a012c04249be8e8fdd179bb0db",
+  "schema_version": "2.0.0",
+  "protocol_hash": "ab1f006b2e354eceb52d727836a05594d628c47ceb03c64ff90681210c9b73b3",
+  "anchor_seed": 42,
+  "seed_list": [
+    42,
+    1729,
+    65537
+  ],
+  "other_seeds": [
+    {
+      "branch_id": "B3",
+      "seed": 1729,
+      "d1": {
+        "step1_err": 0.0,
+        "stepk_err": 0.0,
+        "growth_ratio": 1.0,
+        "regime": "bounded"
+      },
+      "d2": {
+        "smoothness_r2": 0.7501172058134083,
+        "step_jump_ratio": 79.00000000000001,
+        "monotone_score": 1.0,
+        "regime": "attractor_step"
+      },
+      "d3": {
+        "slope": 1.0,
+        "max_to_min_ratio": 4.0,
+        "regime": "scaling"
+      },
+      "d4": {
+        "sparsity_ratio": 0.875,
+        "off_target_spillover": 0.0,
+        "regime": "sparse_local"
+      },
+      "d5": {
+        "continue_acc": 1.0,
+        "restart_acc": 1.0,
+        "state_invariance": 1.0,
+        "regime": "operator_switch"
+      },
+      "d6": {
+        "truncation_drop": 0.0,
+        "state_dominance": 1.0,
+        "regime": "state_closed"
+      },
+      "efficiency": {
+        "neural_flops_proxy": 1728,
+        "decoupled_flops_proxy": 2,
+        "neural_state_bytes": 129,
+        "decoupled_state_bytes": 17
+      },
+      "measurements": {
+        "paired_accuracy": {
+          "state_swap": 1.0,
+          "history_swap": 1.0,
+          "retrospective": 1.0,
+          "prospective": 1.0,
+          "crossed_transition": 1.0,
+          "crossed_correction": 1.0
+        },
+        "sham_max_change": 0.0,
+        "shuffled_target_acc": 0.0,
+        "recall_acc": 1.0,
+        "recall_truncated_acc": 0.0,
+        "prospective_drift_relative": 0.0,
+        "state_conflict_trials": 32,
+        "rollout_rmse": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "effective_dims": [
+          2.0,
+          4.0,
+          8.0
+        ],
+        "dev_max_errors": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "calibration_tolerance": 0.06,
+        "events": [
+          "advance",
+          "next",
+          "guard",
+          "prospective",
+          "retroactive",
+          "current",
+          "recall"
+        ],
+        "noisy_rollout": {
+          "nrmse": 5.773065838767595e-05,
+          "step_nrmse": [
+            5.724075528442373e-05,
+            5.3362701469775985e-05,
+            5.8172234146955566e-05,
+            5.9034397192157844e-05,
+            5.757367901951089e-05,
+            5.8117253575115264e-05,
+            5.74092486577473e-05,
+            6.067384099774754e-05
+          ],
+          "persistence_nrmse": 1.038329108288556,
+          "persistence_minus_fitted_ci95": [
+            0.996029563066191,
+            1.0779557425476003
+          ],
+          "noise_floor_nrmse": 5.773065838767595e-05,
+          "fitted_world_mse": [
+            3.1354191545665623e-09,
+            3.938737536163604e-09,
+            2.6696409491587803e-09,
+            2.463821537891111e-09,
+            3.167985025652038e-09,
+            2.5584860211936568e-09,
+            3.754763636300585e-09,
+            3.582689529241332e-09,
+            3.4189157389035916e-09,
+            3.1060746466450378e-09,
+            3.0486952585524856e-09,
+            3.5322467892355917e-09,
+            3.984613984229438e-09,
+            3.0029829784226062e-09,
+            3.7069515279318275e-09,
+            3.0067912499337487e-09,
+            3.1266374325288617e-09,
+            3.5108646514093675e-09,
+            3.7155906879878244e-09,
+            3.893258165875974e-09,
+            3.7763698195779e-09,
+            3.5286426220201095e-09,
+            4.023916476886709e-09,
+            3.3493406558259614e-09,
+            2.960499644014692e-09,
+            3.5921029032503476e-09,
+            2.973415737915589e-09,
+            3.581733858392537e-09,
+            3.6743676333275677e-09,
+            3.5476342687462497e-09,
+            2.5459782233910156e-09,
+            2.7713570268125807e-09
+          ],
+          "persistence_world_mse": [
+            1.124982361102642,
+            1.2499963020797047,
+            1.2499934970633602,
+            0.6875272389632923,
+            1.3125133628533716,
+            0.8750050137655958,
+            0.8749877885586907,
+            1.499989092817311,
+            1.2500063854464,
+            1.0625067256739023,
+            0.7500070619940569,
+            1.4375067464034075,
+            0.9375052870500173,
+            1.250011357832496,
+            0.6874810393526241,
+            0.9374950562139404,
+            1.1875129761837457,
+            1.1874799548007877,
+            1.312512254217465,
+            1.2500148416647496,
+            0.8124762363197588,
+            1.187531173665588,
+            1.000004512410603,
+            0.9375148804555298,
+            0.8749967396048951,
+            1.5625168924682704,
+            1.374991097778529,
+            0.9374968384320852,
+            0.5625177996968374,
+            0.9375129843286001,
+            1.187493416327781,
+            0.9999878722918125
+          ],
+          "world_count": 32,
+          "uncovered": 0,
+          "train_scale": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "learned_output_scalars": 616,
+        "shared_frozen_scalars": 24,
+        "positive_controls": {
+          "crossed_sources_min_accuracy": 1.0,
+          "required_accuracy": 0.95
+        },
+        "negative_controls": {
+          "sham": {
+            "expected": "bitwise unchanged prediction and mode",
+            "observed_max_change": 0.0
+          },
+          "shuffled_targets": {
+            "expected_min_accuracy_loss": 0.5,
+            "observed_accuracy_loss": 1.0
+          },
+          "history_removed_on_recall": {
+            "expected_min_accuracy_loss": 0.3,
+            "observed_accuracy_loss": 1.0
+          }
+        }
+      },
+      "split_summary": {
+        "train": {
+          "worlds": 256,
+          "sha256": "fa702fc79d48cfc762bd8d55f9f2609ec77dfd7dde332ecaf4dd787ba9dcbc83"
+        },
+        "calibration": {
+          "worlds": 64,
+          "sha256": "dd61a651ccdb7efecda60eaf43a9b2b6b7524f4fb571c02ed7e4e975476f9f28"
+        },
+        "test": {
+          "worlds": 32,
+          "sha256": "7535e46439767473f361d4f699fc3599e1c1b0796e045d038e24fb4a22e243f7"
+        }
+      }
+    },
+    {
+      "branch_id": "B3",
+      "seed": 65537,
+      "d1": {
+        "step1_err": 0.0,
+        "stepk_err": 0.0,
+        "growth_ratio": 1.0,
+        "regime": "bounded"
+      },
+      "d2": {
+        "smoothness_r2": 0.7383966244725738,
+        "step_jump_ratio": 79.00000000000001,
+        "monotone_score": 1.0,
+        "regime": "attractor_step"
+      },
+      "d3": {
+        "slope": 1.0,
+        "max_to_min_ratio": 4.0,
+        "regime": "scaling"
+      },
+      "d4": {
+        "sparsity_ratio": 0.875,
+        "off_target_spillover": 0.0,
+        "regime": "sparse_local"
+      },
+      "d5": {
+        "continue_acc": 1.0,
+        "restart_acc": 1.0,
+        "state_invariance": 1.0,
+        "regime": "operator_switch"
+      },
+      "d6": {
+        "truncation_drop": 0.0,
+        "state_dominance": 1.0,
+        "regime": "state_closed"
+      },
+      "efficiency": {
+        "neural_flops_proxy": 1728,
+        "decoupled_flops_proxy": 2,
+        "neural_state_bytes": 129,
+        "decoupled_state_bytes": 17
+      },
+      "measurements": {
+        "paired_accuracy": {
+          "state_swap": 1.0,
+          "history_swap": 1.0,
+          "retrospective": 1.0,
+          "prospective": 1.0,
+          "crossed_transition": 1.0,
+          "crossed_correction": 1.0
+        },
+        "sham_max_change": 0.0,
+        "shuffled_target_acc": 0.0,
+        "recall_acc": 1.0,
+        "recall_truncated_acc": 0.03125,
+        "prospective_drift_relative": 0.0,
+        "state_conflict_trials": 32,
+        "rollout_rmse": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "effective_dims": [
+          2.0,
+          4.0,
+          8.0
+        ],
+        "dev_max_errors": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "calibration_tolerance": 0.06,
+        "events": [
+          "advance",
+          "next",
+          "guard",
+          "prospective",
+          "retroactive",
+          "current",
+          "recall"
+        ],
+        "noisy_rollout": {
+          "nrmse": 5.8561398336734776e-05,
+          "step_nrmse": [
+            5.777830006438826e-05,
+            6.096128804954215e-05,
+            5.600428622361765e-05,
+            5.994545144965382e-05,
+            6.059384089908231e-05,
+            5.559057999010987e-05,
+            5.919986074536455e-05,
+            5.817560937806918e-05
+          ],
+          "persistence_nrmse": 1.0959813614715137,
+          "persistence_minus_fitted_ci95": [
+            1.0504272921232995,
+            1.139602967504093
+          ],
+          "noise_floor_nrmse": 5.8561398336734776e-05,
+          "fitted_world_mse": [
+            3.109184177349657e-09,
+            3.6189033157561874e-09,
+            3.313112301840054e-09,
+            3.097227475621382e-09,
+            3.011879968381538e-09,
+            3.4937522503237934e-09,
+            3.0562426045873937e-09,
+            4.002880856849354e-09,
+            3.3511216979270817e-09,
+            3.1428013900958075e-09,
+            3.5536562017126695e-09,
+            3.496480967227422e-09,
+            3.382574209426929e-09,
+            3.6994795325523306e-09,
+            3.0346507238302784e-09,
+            3.1825955534708316e-09,
+            3.1512273459267803e-09,
+            3.6309475968670657e-09,
+            3.994687376555931e-09,
+            2.9339800053612696e-09,
+            4.336114400803275e-09,
+            3.4155917641945206e-09,
+            3.0663888134483783e-09,
+            3.896327159122394e-09,
+            3.849828649047551e-09,
+            3.4267719056792876e-09,
+            3.6666899915511788e-09,
+            3.161728303955456e-09,
+            3.78312805820353e-09,
+            2.9536532837340978e-09,
+            3.6206047927976002e-09,
+            3.3077833307181e-09
+          ],
+          "persistence_world_mse": [
+            0.9375128630947349,
+            1.3750092781106833,
+            1.3749836009145766,
+            0.7500180906938598,
+            1.0000124529115357,
+            0.8750210758701144,
+            1.000028956640628,
+            1.5624886254057868,
+            1.187487358996195,
+            1.1249982781684407,
+            1.500033781613646,
+            1.1249921260273492,
+            1.1875188666521783,
+            1.5625272408872637,
+            1.624999719280915,
+            1.4374998789043223,
+            1.3125196636187912,
+            0.9999920697867142,
+            1.4375133680899905,
+            0.8750014745124499,
+            1.1874822555279951,
+            1.3749603301616,
+            1.5625355190784322,
+            0.7499864748897525,
+            1.3750306204915153,
+            1.3749838546858242,
+            0.8125043211210956,
+            1.4374800938268528,
+            1.4374748584471928,
+            1.2500114031444833,
+            1.1250089962724243,
+            0.4999871323471468
+          ],
+          "world_count": 32,
+          "uncovered": 0,
+          "train_scale": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "learned_output_scalars": 616,
+        "shared_frozen_scalars": 24,
+        "positive_controls": {
+          "crossed_sources_min_accuracy": 1.0,
+          "required_accuracy": 0.95
+        },
+        "negative_controls": {
+          "sham": {
+            "expected": "bitwise unchanged prediction and mode",
+            "observed_max_change": 0.0
+          },
+          "shuffled_targets": {
+            "expected_min_accuracy_loss": 0.5,
+            "observed_accuracy_loss": 1.0
+          },
+          "history_removed_on_recall": {
+            "expected_min_accuracy_loss": 0.3,
+            "observed_accuracy_loss": 0.96875
+          }
+        }
+      },
+      "split_summary": {
+        "train": {
+          "worlds": 256,
+          "sha256": "6d27a168f04ce78791978f6159fffec5afde119f833bf93a9f699a0bae48eee2"
+        },
+        "calibration": {
+          "worlds": 64,
+          "sha256": "b0c8d5000d7a03a8eb45462f5b1fc9f3cbca8b16513e7c2d3cb2cf35c8c39720"
+        },
+        "test": {
+          "worlds": 32,
+          "sha256": "0cd286bfe411d901614adb36b8d08fc3e12eb37323f41afbf66292a0a5b14189"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,799 @@
+{
+  "parameter_identifiable": true,
+  "parameter_recovery_err": 7.952892933307596e-06,
+  "lag_window": 8,
+  "recovered_kernel": [
+    -0.5200041355043253,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "reference_kernel": [
+    -0.52,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "projected_markov": 0.519996474843731,
+  "first_kernel": -0.5200041355043253,
+  "true_tail_bound": 0.0,
+  "initialization": {
+    "public_prefix": 2,
+    "hidden_reset": 0,
+    "measurement_sigma": 0.0001
+  },
+  "residual": {
+    "initial_term_max": 0.0,
+    "measured_dev_max": 0.00019104664307442037,
+    "measurement_bound": 0.00020400000000000003
+  },
+  "efficiency": {
+    "baseline_ops": 96,
+    "model_ops": 40,
+    "baseline_bytes": 72,
+    "model_bytes": 16
+  },
+  "efficiency_gain": 0.5833333333333333,
+  "negative_controls": {
+    "mismatch": [
+      {
+        "expected": "memoryless fit exceeds paired margin",
+        "measured": [
+          0.8203079351315581,
+          1.1013970173169851
+        ],
+        "passed": true
+      }
+    ],
+    "nonidentifiability": [
+      {
+        "expected": "zero kernel, unresolved initial coordinate",
+        "measured": {
+          "public_prefix": [
+            0
+          ],
+          "possible_successors": [
+            -1.0,
+            1.0
+          ],
+          "minimax_error": 1.0,
+          "shared_prediction": 2.4472850790276083e-17,
+          "observed_worst_abs_error": 1.0,
+          "verdict": "inconclusive",
+          "reason": "The earlier public lag is unavailable.",
+          "extra_observation": "reveal y0 or an informative preparation history"
+        },
+        "passed": true
+      },
+      {
+        "expected": "unexcited trajectories fit opposite kernels; design rank deficient",
+        "measured": {
+          "compatible_k0": [
+            -0.52,
+            0.52
+          ],
+          "ranks": {
+            "0.0": 1
+          },
+          "verdict": "inconclusive"
+        },
+        "passed": true
+      }
+    ],
+    "protocol_failure": [
+      {
+        "expected": "public request rejects test_y",
+        "measured": "ValueError",
+        "passed": true
+      }
+    ]
+  },
+  "schema_version": "2.0.0",
+  "run_id": "788ff3010cdf4ca0aadae79194454eed",
+  "protocol_hash": "ab1f006b2e354eceb52d727836a05594d628c47ceb03c64ff90681210c9b73b3",
+  "seed": 42,
+  "branch_id": "B5",
+  "prediction_ref": "predictions.npz",
+  "split_summary": {
+    "train": {
+      "worlds": 256,
+      "trajectories": 256,
+      "world_keys_sha256": "01c5eceb966db2fe3d60f1ef05dab88c36a9669cf404693e6ad8eaa2ecb8a05c"
+    },
+    "calibration": {
+      "worlds": 64,
+      "trajectories": 64,
+      "world_keys_sha256": "eb6ee531f52d2ee20a1b1365131ef61d68973dff8ee40c4f9aa6862d1c4ad7d2"
+    },
+    "test": {
+      "worlds": 32,
+      "trajectories": 32,
+      "world_keys_sha256": "19674fe8d07a2c84036b453024bcb8303df9d1d7255427489a2d5c3ae99ce050"
+    }
+  },
+  "in_family_rollout_nrmse": 0.0004223502732486248,
+  "scores": {
+    "nrmse": 0.00042044526419098493,
+    "trajectory_mse": [
+      6.069171136945283e-08,
+      1.786862738289618e-07,
+      2.2877758618159697e-07,
+      1.8404851482619744e-07,
+      2.5877634088238435e-07,
+      1.3990714367559835e-07,
+      1.9328474474049716e-07,
+      1.4554999050999562e-07,
+      2.113702208282291e-07,
+      1.1263401231448113e-07,
+      2.4743942906665444e-07,
+      2.0262517703591913e-07,
+      1.734851733709088e-07,
+      2.1728466217006978e-07,
+      1.9164403510468699e-07,
+      1.7345223787321261e-07,
+      2.2249820917516104e-07,
+      2.219414988987178e-07,
+      1.719994408706848e-07,
+      5.7010382326911904e-08,
+      2.311048677497071e-07,
+      9.760625520342414e-08,
+      2.545289197109616e-07,
+      1.058152560082117e-07,
+      1.3737603767345705e-07,
+      8.256575353175019e-08,
+      2.259344258870935e-07,
+      2.309462047870625e-07,
+      1.5347970294377094e-07,
+      2.8839336069278636e-07,
+      1.131937382516368e-07,
+      1.427237382898834e-07
+    ],
+    "step_rmse": [
+      0.00053620801450253,
+      0.0004624582627320116,
+      0.0004460042433589738,
+      0.00037038030326493645,
+      0.0004057042495880127,
+      0.00038266825594999006,
+      0.0003718022611935915,
+      0.00035698441708858516
+    ],
+    "missing_fraction": 0.0,
+    "uncovered_trajectories": 0,
+    "world_rows": 32,
+    "prediction_sha256": "f4151146216b5e4fae2b031be3001bd2a93a4db4e59e7d9f1939960b0c99cc67"
+  },
+  "identified_structure": {
+    "lag_count": 2,
+    "initialization": "last two public observations, oldest first",
+    "full_column_rank": true,
+    "design_rank": {
+      "0.0": 3
+    },
+    "actions": [
+      0.0
+    ],
+    "coefficients": {
+      "0.0": [
+        [
+          0.519996474843731
+        ],
+        [
+          -0.5200041355043253
+        ],
+        [
+          -9.993353140757763e-07
+        ]
+      ]
+    }
+  },
+  "seeds": [
+    42,
+    1729,
+    65537
+  ],
+  "seed_results": [
+    {
+      "parameter_identifiable": true,
+      "parameter_recovery_err": 7.952892933307596e-06,
+      "lag_window": 8,
+      "recovered_kernel": [
+        -0.5200041355043253,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reference_kernel": [
+        -0.52,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "projected_markov": 0.519996474843731,
+      "first_kernel": -0.5200041355043253,
+      "true_tail_bound": 0.0,
+      "initialization": {
+        "public_prefix": 2,
+        "hidden_reset": 0,
+        "measurement_sigma": 0.0001
+      },
+      "residual": {
+        "initial_term_max": 0.0,
+        "measured_dev_max": 0.00019104664307442037,
+        "measurement_bound": 0.00020400000000000003
+      },
+      "efficiency": {
+        "baseline_ops": 96,
+        "model_ops": 40,
+        "baseline_bytes": 72,
+        "model_bytes": 16
+      },
+      "efficiency_gain": 0.5833333333333333,
+      "negative_controls": {
+        "mismatch": [
+          {
+            "expected": "memoryless fit exceeds paired margin",
+            "measured": [
+              0.8203079351315581,
+              1.1013970173169851
+            ],
+            "passed": true
+          }
+        ],
+        "nonidentifiability": [
+          {
+            "expected": "zero kernel, unresolved initial coordinate",
+            "measured": {
+              "public_prefix": [
+                0
+              ],
+              "possible_successors": [
+                -1.0,
+                1.0
+              ],
+              "minimax_error": 1.0,
+              "shared_prediction": 2.4472850790276083e-17,
+              "observed_worst_abs_error": 1.0,
+              "verdict": "inconclusive",
+              "reason": "The earlier public lag is unavailable.",
+              "extra_observation": "reveal y0 or an informative preparation history"
+            },
+            "passed": true
+          },
+          {
+            "expected": "unexcited trajectories fit opposite kernels; design rank deficient",
+            "measured": {
+              "compatible_k0": [
+                -0.52,
+                0.52
+              ],
+              "ranks": {
+                "0.0": 1
+              },
+              "verdict": "inconclusive"
+            },
+            "passed": true
+          }
+        ],
+        "protocol_failure": [
+          {
+            "expected": "public request rejects test_y",
+            "measured": "ValueError",
+            "passed": true
+          }
+        ]
+      },
+      "schema_version": "2.0.0",
+      "run_id": "788ff3010cdf4ca0aadae79194454eed",
+      "protocol_hash": "ab1f006b2e354eceb52d727836a05594d628c47ceb03c64ff90681210c9b73b3",
+      "seed": 42,
+      "branch_id": "B5",
+      "prediction_ref": "predictions.npz#seed_42",
+      "split_summary": {
+        "train": {
+          "worlds": 256,
+          "trajectories": 256,
+          "world_keys_sha256": "01c5eceb966db2fe3d60f1ef05dab88c36a9669cf404693e6ad8eaa2ecb8a05c"
+        },
+        "calibration": {
+          "worlds": 64,
+          "trajectories": 64,
+          "world_keys_sha256": "eb6ee531f52d2ee20a1b1365131ef61d68973dff8ee40c4f9aa6862d1c4ad7d2"
+        },
+        "test": {
+          "worlds": 32,
+          "trajectories": 32,
+          "world_keys_sha256": "19674fe8d07a2c84036b453024bcb8303df9d1d7255427489a2d5c3ae99ce050"
+        }
+      },
+      "in_family_rollout_nrmse": 0.00042044526419098493,
+      "scores": {
+        "nrmse": 0.00042044526419098493,
+        "trajectory_mse": [
+          6.069171136945283e-08,
+          1.786862738289618e-07,
+          2.2877758618159697e-07,
+          1.8404851482619744e-07,
+          2.5877634088238435e-07,
+          1.3990714367559835e-07,
+          1.9328474474049716e-07,
+          1.4554999050999562e-07,
+          2.113702208282291e-07,
+          1.1263401231448113e-07,
+          2.4743942906665444e-07,
+          2.0262517703591913e-07,
+          1.734851733709088e-07,
+          2.1728466217006978e-07,
+          1.9164403510468699e-07,
+          1.7345223787321261e-07,
+          2.2249820917516104e-07,
+          2.219414988987178e-07,
+          1.719994408706848e-07,
+          5.7010382326911904e-08,
+          2.311048677497071e-07,
+          9.760625520342414e-08,
+          2.545289197109616e-07,
+          1.058152560082117e-07,
+          1.3737603767345705e-07,
+          8.256575353175019e-08,
+          2.259344258870935e-07,
+          2.309462047870625e-07,
+          1.5347970294377094e-07,
+          2.8839336069278636e-07,
+          1.131937382516368e-07,
+          1.427237382898834e-07
+        ],
+        "step_rmse": [
+          0.00053620801450253,
+          0.0004624582627320116,
+          0.0004460042433589738,
+          0.00037038030326493645,
+          0.0004057042495880127,
+          0.00038266825594999006,
+          0.0003718022611935915,
+          0.00035698441708858516
+        ],
+        "missing_fraction": 0.0,
+        "uncovered_trajectories": 0,
+        "world_rows": 32,
+        "prediction_sha256": "f4151146216b5e4fae2b031be3001bd2a93a4db4e59e7d9f1939960b0c99cc67"
+      },
+      "identified_structure": {
+        "lag_count": 2,
+        "initialization": "last two public observations, oldest first",
+        "full_column_rank": true,
+        "design_rank": {
+          "0.0": 3
+        },
+        "actions": [
+          0.0
+        ],
+        "coefficients": {
+          "0.0": [
+            [
+              0.519996474843731
+            ],
+            [
+              -0.5200041355043253
+            ],
+            [
+              -9.993353140757763e-07
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "parameter_identifiable": true,
+      "parameter_recovery_err": 8.186851386132304e-06,
+      "lag_window": 8,
+      "recovered_kernel": [
+        -0.5200042571627208,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reference_kernel": [
+        -0.52,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "projected_markov": 0.5200179143972751,
+      "first_kernel": -0.5200042571627208,
+      "true_tail_bound": 0.0,
+      "initialization": {
+        "public_prefix": 2,
+        "hidden_reset": 0,
+        "measurement_sigma": 0.0001
+      },
+      "residual": {
+        "initial_term_max": 0.0,
+        "measured_dev_max": 0.00018995601535800807,
+        "measurement_bound": 0.00020400000000000003
+      },
+      "efficiency": {
+        "baseline_ops": 96,
+        "model_ops": 40,
+        "baseline_bytes": 72,
+        "model_bytes": 16
+      },
+      "efficiency_gain": 0.5833333333333333,
+      "negative_controls": {
+        "mismatch": [
+          {
+            "expected": "memoryless fit exceeds paired margin",
+            "measured": [
+              0.8128459121877314,
+              1.0982188907306898
+            ],
+            "passed": true
+          }
+        ],
+        "nonidentifiability": [
+          {
+            "expected": "zero kernel, unresolved initial coordinate",
+            "measured": {
+              "public_prefix": [
+                0
+              ],
+              "possible_successors": [
+                -1.0,
+                1.0
+              ],
+              "minimax_error": 1.0,
+              "shared_prediction": -1.4718775237599528e-18,
+              "observed_worst_abs_error": 1.0,
+              "verdict": "inconclusive",
+              "reason": "The earlier public lag is unavailable.",
+              "extra_observation": "reveal y0 or an informative preparation history"
+            },
+            "passed": true
+          },
+          {
+            "expected": "unexcited trajectories fit opposite kernels; design rank deficient",
+            "measured": {
+              "compatible_k0": [
+                -0.52,
+                0.52
+              ],
+              "ranks": {
+                "0.0": 1
+              },
+              "verdict": "inconclusive"
+            },
+            "passed": true
+          }
+        ],
+        "protocol_failure": [
+          {
+            "expected": "public request rejects test_y",
+            "measured": "ValueError",
+            "passed": true
+          }
+        ]
+      },
+      "schema_version": "2.0.0",
+      "run_id": "788ff3010cdf4ca0aadae79194454eed",
+      "protocol_hash": "ab1f006b2e354eceb52d727836a05594d628c47ceb03c64ff90681210c9b73b3",
+      "seed": 1729,
+      "branch_id": "B5",
+      "prediction_ref": "predictions.npz#seed_1729",
+      "split_summary": {
+        "train": {
+          "worlds": 256,
+          "trajectories": 256,
+          "world_keys_sha256": "6a4d4674c66158cd3c19e1917337bb8d5a76fb15623f5b4f01440cbe248434f8"
+        },
+        "calibration": {
+          "worlds": 64,
+          "trajectories": 64,
+          "world_keys_sha256": "aff714071fd6b5af47bc4c33cdad74ae435d0eaabed0a987805e37ca244fce83"
+        },
+        "test": {
+          "worlds": 32,
+          "trajectories": 32,
+          "world_keys_sha256": "93831f1488bf77cf9ca0f4c878f2b5a7e16ee5209a54b77fe1153af1c910166e"
+        }
+      },
+      "in_family_rollout_nrmse": 0.0004183935028250889,
+      "scores": {
+        "nrmse": 0.0004183935028250889,
+        "trajectory_mse": [
+          1.4340386269592577e-07,
+          2.4429539599725584e-07,
+          1.9494448456579454e-07,
+          1.7462032114831379e-07,
+          1.1822667093706368e-07,
+          2.1485622381806417e-07,
+          2.0798972517265756e-07,
+          1.7281294814099932e-07,
+          1.0864647589059695e-07,
+          2.0332314263655305e-07,
+          1.8991517357772934e-07,
+          1.1925496371338043e-07,
+          1.8959368768163994e-07,
+          7.089179780836157e-08,
+          2.2167917408567784e-07,
+          2.0684349321478872e-07,
+          1.0484307163177909e-07,
+          2.2719099844743484e-07,
+          9.328657492481504e-08,
+          2.2586440108721609e-07,
+          2.049326791915838e-07,
+          1.473520625887375e-07,
+          1.837699272283414e-07,
+          1.1874770443119367e-07,
+          2.5301400106433853e-07,
+          2.0311124269236254e-07,
+          1.520085621860014e-07,
+          1.5278963730577946e-07,
+          1.2136836020518895e-07,
+          1.8263691133072408e-07,
+          2.710283400388849e-07,
+          1.7845792716074152e-07
+        ],
+        "step_rmse": [
+          0.000491366693684267,
+          0.00043401868231049266,
+          0.0004597151855210078,
+          0.0003410275471832002,
+          0.0004206721936119608,
+          0.00040136690159339457,
+          0.0003970233811207927,
+          0.000383778129037163
+        ],
+        "missing_fraction": 0.0,
+        "uncovered_trajectories": 0,
+        "world_rows": 32,
+        "prediction_sha256": "f427f8c8fde377f422b9de73b638eafd81e9c8ceb4c13e175a04e64fcb90e3a1"
+      },
+      "identified_structure": {
+        "lag_count": 2,
+        "initialization": "last two public observations, oldest first",
+        "full_column_rank": true,
+        "design_rank": {
+          "0.0": 3
+        },
+        "actions": [
+          0.0
+        ],
+        "coefficients": {
+          "0.0": [
+            [
+              0.5200179143972751
+            ],
+            [
+              -0.5200042571627208
+            ],
+            [
+              -1.6333203894229077e-06
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "parameter_identifiable": true,
+      "parameter_recovery_err": 1.2681611494045e-05,
+      "lag_window": 8,
+      "recovered_kernel": [
+        -0.5200065944379769,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reference_kernel": [
+        -0.52,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "projected_markov": 0.5200212182981416,
+      "first_kernel": -0.5200065944379769,
+      "true_tail_bound": 0.0,
+      "initialization": {
+        "public_prefix": 2,
+        "hidden_reset": 0,
+        "measurement_sigma": 0.0001
+      },
+      "residual": {
+        "initial_term_max": 0.0,
+        "measured_dev_max": 0.00018113068336535199,
+        "measurement_bound": 0.00020400000000000003
+      },
+      "efficiency": {
+        "baseline_ops": 96,
+        "model_ops": 40,
+        "baseline_bytes": 72,
+        "model_bytes": 16
+      },
+      "efficiency_gain": 0.5833333333333333,
+      "negative_controls": {
+        "mismatch": [
+          {
+            "expected": "memoryless fit exceeds paired margin",
+            "measured": [
+              0.8729312076346936,
+              1.1756558436854176
+            ],
+            "passed": true
+          }
+        ],
+        "nonidentifiability": [
+          {
+            "expected": "zero kernel, unresolved initial coordinate",
+            "measured": {
+              "public_prefix": [
+                0
+              ],
+              "possible_successors": [
+                -1.0,
+                1.0
+              ],
+              "minimax_error": 1.0,
+              "shared_prediction": 1.1182856982536738e-17,
+              "observed_worst_abs_error": 1.0,
+              "verdict": "inconclusive",
+              "reason": "The earlier public lag is unavailable.",
+              "extra_observation": "reveal y0 or an informative preparation history"
+            },
+            "passed": true
+          },
+          {
+            "expected": "unexcited trajectories fit opposite kernels; design rank deficient",
+            "measured": {
+              "compatible_k0": [
+                -0.52,
+                0.52
+              ],
+              "ranks": {
+                "0.0": 1
+              },
+              "verdict": "inconclusive"
+            },
+            "passed": true
+          }
+        ],
+        "protocol_failure": [
+          {
+            "expected": "public request rejects test_y",
+            "measured": "ValueError",
+            "passed": true
+          }
+        ]
+      },
+      "schema_version": "2.0.0",
+      "run_id": "788ff3010cdf4ca0aadae79194454eed",
+      "protocol_hash": "ab1f006b2e354eceb52d727836a05594d628c47ceb03c64ff90681210c9b73b3",
+      "seed": 65537,
+      "branch_id": "B5",
+      "prediction_ref": "predictions.npz#seed_65537",
+      "split_summary": {
+        "train": {
+          "worlds": 256,
+          "trajectories": 256,
+          "world_keys_sha256": "6b0f3ff0281fced7181ca734bced95f7adb77c4c024de8208c83ab29ed6e26d6"
+        },
+        "calibration": {
+          "worlds": 64,
+          "trajectories": 64,
+          "world_keys_sha256": "07b03ed3fcc6289ca1c51820eced2ee68ed59c240223a792384f5b65c858db7e"
+        },
+        "test": {
+          "worlds": 32,
+          "trajectories": 32,
+          "world_keys_sha256": "dd7ab5578310b56e1c5161ddc650466c201612603df40896f33d36cbaac6e146"
+        }
+      },
+      "in_family_rollout_nrmse": 0.00042814940914672443,
+      "scores": {
+        "nrmse": 0.00042814940914672443,
+        "trajectory_mse": [
+          3.2083924241702535e-07,
+          1.204270438919421e-07,
+          1.8250823957778312e-07,
+          1.5100813189739032e-07,
+          1.689348407651353e-07,
+          1.0192184084752018e-07,
+          2.6814967004112805e-07,
+          2.792465926200288e-07,
+          1.394649910406979e-07,
+          1.743547524115234e-07,
+          1.474536341088458e-07,
+          1.0955939035743278e-07,
+          1.8609236201010702e-07,
+          2.1841766089955571e-07,
+          1.7646915035333546e-07,
+          1.3290286744650844e-07,
+          2.6249793185144195e-07,
+          1.261681277724962e-07,
+          1.4721085182392273e-07,
+          1.513116317536964e-07,
+          1.5681326755106413e-07,
+          8.256333135891674e-08,
+          1.725986634905042e-07,
+          1.7002003032793874e-07,
+          2.0246641682812077e-07,
+          1.0220864843731983e-07,
+          2.421410545709481e-07,
+          1.784446638737341e-07,
+          3.053417085790449e-07,
+          8.926279394912068e-08,
+          4.3849205149042406e-07,
+          1.6068974534140263e-07
+        ],
+        "step_rmse": [
+          0.0004615749016893835,
+          0.000418819469352996,
+          0.0005238548453239054,
+          0.0003771348983819289,
+          0.0003840380518694846,
+          0.00045920694714567795,
+          0.00038846535830532297,
+          0.00039002305560325353
+        ],
+        "missing_fraction": 0.0,
+        "uncovered_trajectories": 0,
+        "world_rows": 32,
+        "prediction_sha256": "68794f4bb005da5a373988874685b204aead7314f74cf0d42554edbefd93ccef"
+      },
+      "identified_structure": {
+        "lag_count": 2,
+        "initialization": "last two public observations, oldest first",
+        "full_column_rank": true,
+        "design_rank": {
+          "0.0": 3
+        },
+        "actions": [
+          0.0
+        ],
+        "coefficients": {
+          "0.0": [
+            [
+              0.5200212182981416
+            ],
+            [
+              -0.5200065944379769
+            ],
+            [
+              -9.29014328447924e-07
+            ]
+          ]
+        }
+      }
+    }
+  ]
+}

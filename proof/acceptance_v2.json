@@ -1,0 +1,954 @@
+{
+  "protocol_hash": "ab1f006b2e354eceb52d727836a05594d628c47ceb03c64ff90681210c9b73b3",
+  "schema_version": "2.0.0",
+  "audit_sources": {
+    "core/verify_gate_v2.py": "d133ec23f636e6f814eb194304d7e96ba09216a2d887b83b2d294563c9b20de5",
+    "core/theorem_statements_v2.json": "ece5523c35d8cf9fe09828806bddd823e8404e8b4e8b818d424caf357d9a0553",
+    "ReSymbol.lean": "59345c224b042fc59e7f94eba303923f93ebd805083aa2d266da0eda7e6a6f9a",
+    "ReSymbol/PhaseTwoExamples.lean": "8437fc0c3571491c1d8b4dec77fbb35cc5e4fb9431c8ed4260f143bf92d1c2ac"
+  },
+  "scientific_results": {
+    "blind_matrix": {
+      "B1": {
+        "B1": 0.00022381355441978995,
+        "B2": 0.6008418785696215,
+        "B3": 1.2455123155067556,
+        "B4": 0.00022381355441978906,
+        "B5": 0.00022080146341615922
+      },
+      "B2": {
+        "B1": 0.000384442168427217,
+        "B2": 0.0003828816405072432,
+        "B3": 0.9479466996158169,
+        "B4": 0.00038444216842721687,
+        "B5": 0.0003882525523472475
+      },
+      "B3": {
+        "B1": 0.23193845477454214,
+        "B2": 0.22429019952581952,
+        "B3": 7.852134011943746e-05,
+        "B4": 0.23748038146186987,
+        "B5": 0.23438520137073718
+      },
+      "B4": {
+        "B1": 0.045473200698434336,
+        "B2": 0.5437954956605928,
+        "B3": 1.1706850522042227,
+        "B4": 0.0001681556185322295,
+        "B5": 0.045473200698434336
+      },
+      "B5": {
+        "B1": 0.0002949401457394626,
+        "B2": 0.7855596191202002,
+        "B3": 2.3529909368501434,
+        "B4": 0.7095017694681618,
+        "B5": 0.0002949401457394626
+      }
+    },
+    "registered_interventions": {
+      "parity": {
+        "accepted_worlds": 96,
+        "tested_worlds": 96
+      },
+      "twins": {
+        "accepted_worlds": 96,
+        "tested_worlds": 96
+      },
+      "hidden_initial": {
+        "accepted_worlds": 96,
+        "tested_worlds": 96
+      },
+      "rare_trigger": {
+        "accepted_worlds": 96,
+        "tested_worlds": 96
+      },
+      "smooth_guard": {
+        "accepted_worlds": 96,
+        "tested_worlds": 96
+      },
+      "hybrid": {
+        "accepted_worlds": 96,
+        "tested_worlds": 96
+      },
+      "outside": {
+        "accepted_worlds": 96,
+        "tested_worlds": 96
+      }
+    },
+    "verdicts_and_assumptions": "equations_and_interface_guide.md"
+  },
+  "commands_succeeded": true,
+  "tasks": {
+    "P7": {
+      "task": "P7",
+      "run_id": "f45d99a012c04249be8e8fdd179bb0db",
+      "commands": [
+        {
+          "argv": [
+            "lake",
+            "build",
+            "ReSymbol.Branches.B1ContinuousFlow",
+            "ReSymbol.Interface.StutteringAndOrder",
+            "ReSymbol.Interface.FactorizedReadout",
+            "ReSymbol.Branches.B5CausalPruning",
+            "ReSymbol.Equations.B1Generator",
+            "ReSymbol.Equations.B2OperatorField",
+            "ReSymbol.Equations.B3AttractorRewrite",
+            "ReSymbol.Equations.B4HybridAutomaton",
+            "ReSymbol.Equations.B5MoriZwanzig"
+          ],
+          "exit": 0,
+          "seconds": 11.114
+        },
+        {
+          "argv": [
+            "lake",
+            "build"
+          ],
+          "exit": 0,
+          "seconds": 10.349
+        },
+        {
+          "argv": [
+            "lake",
+            "env",
+            "lean",
+            "--stdin"
+          ],
+          "exit": 0,
+          "seconds": 18.275
+        },
+        {
+          "argv": [
+            "python",
+            "core/blind_selftest.py"
+          ],
+          "exit": 0,
+          "seconds": 2.991
+        },
+        {
+          "argv": [
+            "python",
+            "core/protocol_fixtures.py"
+          ],
+          "exit": 0,
+          "seconds": 9.05
+        },
+        {
+          "argv": [
+            "python",
+            "core/verify_frozen_baseline.py"
+          ],
+          "exit": 0,
+          "seconds": 0.303
+        },
+        {
+          "argv": [
+            "python",
+            "core/verify_gate.py",
+            "--all"
+          ],
+          "exit": 0,
+          "seconds": 62.491
+        },
+        {
+          "argv": [
+            "python",
+            "calibration_v2/run_calibration.py",
+            "--output-dir",
+            "calibration_v2",
+            "--run-id",
+            "f45d99a012c04249be8e8fdd179bb0db"
+          ],
+          "exit": 0,
+          "seconds": 0.419
+        }
+      ],
+      "axioms": {
+        "ReSymbol.ContinuousFlowSystem.b1_fixed_dim_capacity_obstruction": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "protocol_hash": "ab1f006b2e354eceb52d727836a05594d628c47ceb03c64ff90681210c9b73b3",
+      "complete": true,
+      "shared_build_id": "5630f1f9a54a454bb4da40ef840a430b",
+      "evidence": [
+        "calibration_v2/separability.json",
+        "calibration_v2/protocol_dev.json",
+        "calibration_v2/B1/metrics.json",
+        "calibration_v2/B3/metrics.json",
+        "calibration_v2/B4/metrics.json"
+      ],
+      "digests": {
+        "calibration_v2/B1/metrics.json": "687964644a06c53edd657fd0ff15119dc1c6e171c0e8b5557374e9eba9eb64e3",
+        "calibration_v2/B1/toy_sim.py": "415d2440e76b95cbbdd5772bb162c095941800ae4fd4b46a9311fa7a336d9c59",
+        "calibration_v2/B3/metrics.json": "301997c16441ec9e45a5f292d88eaa79b918957402fd606db51d9197d2f175d4",
+        "calibration_v2/B3/toy_sim.py": "54c215ece226d41e36dd75351c23809385c80855063e9f90596972a2bbc376f1",
+        "calibration_v2/B4/metrics.json": "b1d118da9f8d8b590cdb36cde08efc1346dda7d33aa21700f1f29caaebbe0492",
+        "calibration_v2/B4/toy_sim.py": "d0b48165c5b154943afe8ca0503a47025a9146ce686b14589a24309460f0fa18",
+        "calibration_v2/dual_channel.py": "8a9dedffaf4c7d7ffd0787955b75771cd2099ddbcdabcc64bd42fe4627ff04cf",
+        "calibration_v2/protocol_dev.json": "6f19b1146222cfb35c8ec23aa797c3e2b848000422fb6b1a4055ce322a9eb55f",
+        "calibration_v2/run_calibration.py": "d8b229aaac448e1e723c325fe8799a3991b2594744de2233f1cef3e936671ed4",
+        "calibration_v2/separability.json": "65bdbcac9c151794fc85b8b666a3a480e502b24e7e2386808a7eee559225b225",
+        "core/benchmark_views.py": "a617335a2ab730582dfd39d02acbd5dbb4b673bb771a1e89e9c412ee42e6368b",
+        "core/blind_acceptance.py": "54c34ee6af5dd9f6c482bf08b42740bb396aae4ad030d17e57ec03ec5765c27f",
+        "core/blind_evaluator.py": "9857301125511a2d5db39b5e3101413836f7ba52918d9eaeafcf70f64d5275cb",
+        "core/blind_example.json": "ff2a16d2c5a489857aa5ecfd7df9ec746b93ab4aa26387875ee8c7b4db0723c0",
+        "core/blind_protocol.json": "ab1f006b2e354eceb52d727836a05594d628c47ceb03c64ff90681210c9b73b3",
+        "core/blind_selftest.py": "c6dec76ab8e223bcf7f0f41d86ffcc812a701a4b96df472be491d68a271ff2b3",
+        "core/blind_worker.py": "f67a8daf04ff9e3c1ba6ad83bacff48f67d4054bf5dbdc8246c76c031d483cde",
+        "core/interface_diagnostics.py": "2be1d5a4b17d30e6c1031a657e6e5a7aa5daf4f8c5bf192ad6622e606b00e470",
+        "core/inverse_id_schema.py": "e6ecacd39271e77a22aed65d361ea0e27919ee8909a6130fade2df5d02bdef74",
+        "core/protocol_fixtures.py": "8b8e17193c5011f56c39322bf96616f0f3e18c92e905aec5607326c715cb9f0e",
+        "ReSymbol/Branches/B1ContinuousFlow.lean": "37ab816bf546ff98a97d687d0abfea8c637be9e8fc0031313978d0bf6bef670a"
+      }
+    },
+    "P8": {
+      "task": "P8",
+      "run_id": "32976dd4c86843ab9b57af9d42abc285",
+      "commands": [
+        {
+          "argv": [
+            "lake",
+            "build",
+            "ReSymbol.Branches.B1ContinuousFlow",
+            "ReSymbol.Interface.StutteringAndOrder",
+            "ReSymbol.Interface.FactorizedReadout",
+            "ReSymbol.Branches.B5CausalPruning",
+            "ReSymbol.Equations.B1Generator",
+            "ReSymbol.Equations.B2OperatorField",
+            "ReSymbol.Equations.B3AttractorRewrite",
+            "ReSymbol.Equations.B4HybridAutomaton",
+            "ReSymbol.Equations.B5MoriZwanzig"
+          ],
+          "exit": 0,
+          "seconds": 11.114
+        },
+        {
+          "argv": [
+            "lake",
+            "build"
+          ],
+          "exit": 0,
+          "seconds": 10.349
+        },
+        {
+          "argv": [
+            "lake",
+            "env",
+            "lean",
+            "--stdin"
+          ],
+          "exit": 0,
+          "seconds": 33.69
+        },
+        {
+          "argv": [
+            "python",
+            "interface/stuttering_and_order/symbolic_check.py"
+          ],
+          "exit": 0,
+          "seconds": 0.078
+        },
+        {
+          "argv": [
+            "python",
+            "interface/stuttering_and_order/toy_sim.py"
+          ],
+          "exit": 0,
+          "seconds": 0.34
+        }
+      ],
+      "axioms": {
+        "ReSymbol.stuttering_semiconj_compose": [],
+        "ReSymbol.order_mismatch_pseudo_b5": [],
+        "ReSymbol.commuting_adjacent_events": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "protocol_hash": "ab1f006b2e354eceb52d727836a05594d628c47ceb03c64ff90681210c9b73b3",
+      "complete": true,
+      "shared_build_id": "5630f1f9a54a454bb4da40ef840a430b",
+      "evidence": [
+        "interface/stuttering_and_order/metrics.json"
+      ],
+      "digests": {
+        "core/blind_protocol.json": "ab1f006b2e354eceb52d727836a05594d628c47ceb03c64ff90681210c9b73b3",
+        "interface/stuttering_and_order/frontend.py": "dcfacb5494dfabc6a98cde0783d6b485941475750331c406ef072278344bbc3d",
+        "interface/stuttering_and_order/metrics.json": "294468b1dbb3b24112e42961d9aa14f86ffdbe524171c589a8d8e89d763fcc3f",
+        "interface/stuttering_and_order/symbolic_check.py": "837797f85e0704f07eb47919fb881294953a3477cda5387cd1a602698aa701f5",
+        "interface/stuttering_and_order/toy_sim.py": "c29e684d871ab6ddf7833454729f21b759e3bdb09589d80199b0fc503e7b9697",
+        "ReSymbol/Interface/StutteringAndOrder.lean": "9348f156b97b305c8826baf3aacc3daad8fe1215b8e9a646dc937f252ffffd96"
+      }
+    },
+    "P9": {
+      "task": "P9",
+      "run_id": "8d119e1bf046463298ce97091323af43",
+      "commands": [
+        {
+          "argv": [
+            "lake",
+            "build",
+            "ReSymbol.Branches.B1ContinuousFlow",
+            "ReSymbol.Interface.StutteringAndOrder",
+            "ReSymbol.Interface.FactorizedReadout",
+            "ReSymbol.Branches.B5CausalPruning",
+            "ReSymbol.Equations.B1Generator",
+            "ReSymbol.Equations.B2OperatorField",
+            "ReSymbol.Equations.B3AttractorRewrite",
+            "ReSymbol.Equations.B4HybridAutomaton",
+            "ReSymbol.Equations.B5MoriZwanzig"
+          ],
+          "exit": 0,
+          "seconds": 11.114
+        },
+        {
+          "argv": [
+            "lake",
+            "build"
+          ],
+          "exit": 0,
+          "seconds": 10.349
+        },
+        {
+          "argv": [
+            "lake",
+            "env",
+            "lean",
+            "--stdin"
+          ],
+          "exit": 0,
+          "seconds": 32.007
+        },
+        {
+          "argv": [
+            "python",
+            "interface/factorized_readout/symbolic_check.py"
+          ],
+          "exit": 0,
+          "seconds": 0.603
+        },
+        {
+          "argv": [
+            "python",
+            "interface/factorized_readout/toy_sim.py"
+          ],
+          "exit": 0,
+          "seconds": 0.361
+        }
+      ],
+      "axioms": {
+        "ReSymbol.factorized_product_semiconj": [
+          "propext"
+        ],
+        "ReSymbol.unfactored_aliasing_obstruction": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ReSymbol.factorial_2x2_recovery": [
+          "propext"
+        ]
+      },
+      "protocol_hash": "ab1f006b2e354eceb52d727836a05594d628c47ceb03c64ff90681210c9b73b3",
+      "complete": true,
+      "shared_build_id": "5630f1f9a54a454bb4da40ef840a430b",
+      "evidence": [
+        "interface/factorized_readout/metrics.json"
+      ],
+      "digests": {
+        "core/blind_protocol.json": "ab1f006b2e354eceb52d727836a05594d628c47ceb03c64ff90681210c9b73b3",
+        "interface/factorized_readout/frontend.py": "7a179d42405bd7cde27aaac617de8b33a5221e326b513ad3b223d643f1804833",
+        "interface/factorized_readout/metrics.json": "4d5b8ea8248970518c9c335e5beeea2e45a4a28dc90ae6ce8e7e0c400706d512",
+        "interface/factorized_readout/symbolic_check.py": "cbded02351f6f7b7390eb430a57db4c43b6a677817b99733e63b67b068ee1d04",
+        "interface/factorized_readout/toy_sim.py": "6414f16a0f0ba2613394b34cd3a5fbbe3ac70b321c6c94474c85bd6bb7df5421",
+        "ReSymbol/Interface/FactorizedReadout.lean": "ad0f9f0c393f66bbc8149ad5bfe3e550fe19ad53718de205b4c55df830b37a98"
+      }
+    },
+    "P10": {
+      "task": "P10",
+      "run_id": "38ea34edf10e48a1b5ff6c9189f804a0",
+      "commands": [
+        {
+          "argv": [
+            "lake",
+            "build",
+            "ReSymbol.Branches.B1ContinuousFlow",
+            "ReSymbol.Interface.StutteringAndOrder",
+            "ReSymbol.Interface.FactorizedReadout",
+            "ReSymbol.Branches.B5CausalPruning",
+            "ReSymbol.Equations.B1Generator",
+            "ReSymbol.Equations.B2OperatorField",
+            "ReSymbol.Equations.B3AttractorRewrite",
+            "ReSymbol.Equations.B4HybridAutomaton",
+            "ReSymbol.Equations.B5MoriZwanzig"
+          ],
+          "exit": 0,
+          "seconds": 11.114
+        },
+        {
+          "argv": [
+            "lake",
+            "build"
+          ],
+          "exit": 0,
+          "seconds": 10.349
+        },
+        {
+          "argv": [
+            "lake",
+            "env",
+            "lean",
+            "--stdin"
+          ],
+          "exit": 0,
+          "seconds": 31.998
+        },
+        {
+          "argv": [
+            "python",
+            "branches/B5_non_markov_history/causal_pruning/symbolic_check.py"
+          ],
+          "exit": 0,
+          "seconds": 0.6
+        },
+        {
+          "argv": [
+            "python",
+            "branches/B5_non_markov_history/causal_pruning/pruning_sim.py"
+          ],
+          "exit": 0,
+          "seconds": 0.493
+        }
+      ],
+      "axioms": {
+        "ReSymbol.Pruning.causal_cone_intersection_exact": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ReSymbol.Pruning.early_cutoff_exactness": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ReSymbol.Pruning.selector_net_speedup_iff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "protocol_hash": "ab1f006b2e354eceb52d727836a05594d628c47ceb03c64ff90681210c9b73b3",
+      "complete": true,
+      "shared_build_id": "5630f1f9a54a454bb4da40ef840a430b",
+      "evidence": [
+        "branches/B5_non_markov_history/causal_pruning/metrics.json"
+      ],
+      "digests": {
+        "branches/B5_non_markov_history/causal_pruning/metrics.json": "5acf55711e480941e2b5dd3cd4a89555259286cb574675572c94a30c660aef5c",
+        "branches/B5_non_markov_history/causal_pruning/pruning_sim.py": "1f4a8f38d5bf3a62539e6b6be36319d4c0edec708d5fffc03d9031ddf470b217",
+        "branches/B5_non_markov_history/causal_pruning/symbolic_check.py": "c182fd66564865d7f1a5644c7743ac1ee8e43680db3397a64305b6364347f4cf",
+        "core/blind_protocol.json": "ab1f006b2e354eceb52d727836a05594d628c47ceb03c64ff90681210c9b73b3",
+        "ReSymbol/Branches/B5CausalPruning.lean": "310745d37041ebc4c40ca463f68c34340b30d176188b600258f5b9cbaf217a62"
+      }
+    },
+    "P11": {
+      "task": "P11",
+      "run_id": "4667d01898f24d31b5a1193f4c3f237d",
+      "commands": [
+        {
+          "argv": [
+            "lake",
+            "build",
+            "ReSymbol.Branches.B1ContinuousFlow",
+            "ReSymbol.Interface.StutteringAndOrder",
+            "ReSymbol.Interface.FactorizedReadout",
+            "ReSymbol.Branches.B5CausalPruning",
+            "ReSymbol.Equations.B1Generator",
+            "ReSymbol.Equations.B2OperatorField",
+            "ReSymbol.Equations.B3AttractorRewrite",
+            "ReSymbol.Equations.B4HybridAutomaton",
+            "ReSymbol.Equations.B5MoriZwanzig"
+          ],
+          "exit": 0,
+          "seconds": 11.114
+        },
+        {
+          "argv": [
+            "lake",
+            "build"
+          ],
+          "exit": 0,
+          "seconds": 10.349
+        },
+        {
+          "argv": [
+            "lake",
+            "env",
+            "lean",
+            "--stdin"
+          ],
+          "exit": 0,
+          "seconds": 33.384
+        },
+        {
+          "argv": [
+            "python",
+            "equations/B1_generator/symbolic_check.py"
+          ],
+          "exit": 0,
+          "seconds": 0.597
+        },
+        {
+          "argv": [
+            "python",
+            "equations/B1_generator/inverse_id.py"
+          ],
+          "exit": 0,
+          "seconds": 4.048
+        }
+      ],
+      "axioms": {
+        "ReSymbol.b1_gauge_conjugacy_invariance": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ReSymbol.b1_euler_discretization_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ReSymbol.b1_fixed_horizon_euler_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "protocol_hash": "ab1f006b2e354eceb52d727836a05594d628c47ceb03c64ff90681210c9b73b3",
+      "complete": true,
+      "shared_build_id": "5630f1f9a54a454bb4da40ef840a430b",
+      "evidence": [
+        "equations/B1_generator/id_metrics.json",
+        "equations/B1_generator/predictions.npz"
+      ],
+      "digests": {
+        "core/blind_protocol.json": "ab1f006b2e354eceb52d727836a05594d628c47ceb03c64ff90681210c9b73b3",
+        "equations/B1_generator/benchmark.py": "49abbb6078dd09882f28a3e33066897a1b69e94c5e0f8e34a91c331fa785f4b8",
+        "equations/B1_generator/id_metrics.json": "de20b39ee36bcb3653d7e178c42e0e232dabeccf5a076a990874a0a2c5dab44a",
+        "equations/B1_generator/inverse_id.py": "d113f4564ad04e0db54ccf85de41dccb1997fc2b1df555f1180503b8040cf436",
+        "equations/B1_generator/predictions.npz": "7a124aea4ec33b4de0b46501ece0098a1dd2f67a75e98676a9edb020fd498194",
+        "equations/B1_generator/symbolic_check.py": "d2ba42053ac1b11cf9895f9ea1f6ef613856c812b4af1ba7d7c9a1286f52ba37",
+        "ReSymbol/Equations/B1Generator.lean": "53ef1a2e6864b6fedd27f610eeb2a32557dffed990d61942f751fa55775d884a"
+      }
+    },
+    "P12": {
+      "task": "P12",
+      "run_id": "54b8dd1fc77043f791dd322321b41741",
+      "commands": [
+        {
+          "argv": [
+            "lake",
+            "build",
+            "ReSymbol.Branches.B1ContinuousFlow",
+            "ReSymbol.Interface.StutteringAndOrder",
+            "ReSymbol.Interface.FactorizedReadout",
+            "ReSymbol.Branches.B5CausalPruning",
+            "ReSymbol.Equations.B1Generator",
+            "ReSymbol.Equations.B2OperatorField",
+            "ReSymbol.Equations.B3AttractorRewrite",
+            "ReSymbol.Equations.B4HybridAutomaton",
+            "ReSymbol.Equations.B5MoriZwanzig"
+          ],
+          "exit": 0,
+          "seconds": 11.114
+        },
+        {
+          "argv": [
+            "lake",
+            "build"
+          ],
+          "exit": 0,
+          "seconds": 10.349
+        },
+        {
+          "argv": [
+            "lake",
+            "env",
+            "lean",
+            "--stdin"
+          ],
+          "exit": 0,
+          "seconds": 31.983
+        },
+        {
+          "argv": [
+            "python",
+            "equations/B2_operator_field/symbolic_check.py"
+          ],
+          "exit": 0,
+          "seconds": 0.563
+        },
+        {
+          "argv": [
+            "python",
+            "equations/B2_operator_field/inverse_id.py"
+          ],
+          "exit": 0,
+          "seconds": 5.036
+        }
+      ],
+      "axioms": {
+        "ReSymbol.b2_galerkin_projection_exact": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ReSymbol.b2_gram_spectrum_gauge_invariant": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ReSymbol.b2_dynamic_truncation_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "protocol_hash": "ab1f006b2e354eceb52d727836a05594d628c47ceb03c64ff90681210c9b73b3",
+      "complete": true,
+      "shared_build_id": "5630f1f9a54a454bb4da40ef840a430b",
+      "evidence": [
+        "equations/B2_operator_field/id_metrics.json",
+        "equations/B2_operator_field/predictions.npz"
+      ],
+      "digests": {
+        "core/blind_protocol.json": "ab1f006b2e354eceb52d727836a05594d628c47ceb03c64ff90681210c9b73b3",
+        "equations/B2_operator_field/benchmark.py": "57cf76da4280bb45d550bcb558fdaa1295f636a7e3a38e62bb86d4adcfe3f72d",
+        "equations/B2_operator_field/id_metrics.json": "3f78e0359bb916c76b7e2e040c0e9a89e51d8c0a85fe62d3f21301db4ca0049a",
+        "equations/B2_operator_field/inverse_id.py": "1aecceb5cae79303088c9ac737f3ed8e2d2dab7d40faa9108383d7da919de665",
+        "equations/B2_operator_field/predictions.npz": "1334650579458d26eab72d168f374a3cefa191ceec61ba78699b5f80e7409e3f",
+        "equations/B2_operator_field/symbolic_check.py": "8eca52edf4567256a7e97e802501c89b6d96a74837534af8d085963769cc30a9",
+        "ReSymbol/Equations/B2OperatorField.lean": "71186bd6c66d10e63128adc70125b54eeb526de26179c3a7a4babc218d4ade4b"
+      }
+    },
+    "P13": {
+      "task": "P13",
+      "run_id": "03f356e195a042dd830b9ca321efbf93",
+      "commands": [
+        {
+          "argv": [
+            "lake",
+            "build",
+            "ReSymbol.Branches.B1ContinuousFlow",
+            "ReSymbol.Interface.StutteringAndOrder",
+            "ReSymbol.Interface.FactorizedReadout",
+            "ReSymbol.Branches.B5CausalPruning",
+            "ReSymbol.Equations.B1Generator",
+            "ReSymbol.Equations.B2OperatorField",
+            "ReSymbol.Equations.B3AttractorRewrite",
+            "ReSymbol.Equations.B4HybridAutomaton",
+            "ReSymbol.Equations.B5MoriZwanzig"
+          ],
+          "exit": 0,
+          "seconds": 11.114
+        },
+        {
+          "argv": [
+            "lake",
+            "build"
+          ],
+          "exit": 0,
+          "seconds": 10.349
+        },
+        {
+          "argv": [
+            "lake",
+            "env",
+            "lean",
+            "--stdin"
+          ],
+          "exit": 0,
+          "seconds": 32.764
+        },
+        {
+          "argv": [
+            "python",
+            "equations/B3_attractor_rewrite/symbolic_check.py"
+          ],
+          "exit": 0,
+          "seconds": 0.59
+        },
+        {
+          "argv": [
+            "python",
+            "equations/B3_attractor_rewrite/inverse_id.py"
+          ],
+          "exit": 0,
+          "seconds": 8.342
+        }
+      ],
+      "axioms": {
+        "ReSymbol.Rewrite.b3_potential_well_contraction": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ReSymbol.Rewrite.b3_minimal_write_set_identifiable": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ReSymbol.Rewrite.b3_semantic_reads_suffice": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ReSymbol.Rewrite.b3_sample_witness_lower_bounds": []
+      },
+      "protocol_hash": "ab1f006b2e354eceb52d727836a05594d628c47ceb03c64ff90681210c9b73b3",
+      "complete": true,
+      "shared_build_id": "5630f1f9a54a454bb4da40ef840a430b",
+      "evidence": [
+        "equations/B3_attractor_rewrite/id_metrics.json",
+        "equations/B3_attractor_rewrite/predictions.npz"
+      ],
+      "digests": {
+        "core/blind_protocol.json": "ab1f006b2e354eceb52d727836a05594d628c47ceb03c64ff90681210c9b73b3",
+        "equations/B3_attractor_rewrite/benchmark.py": "3e40af737a41c236e816a2fdc4dfaf63c828ec475594a875e7f9535895741e5b",
+        "equations/B3_attractor_rewrite/id_metrics.json": "131012a87faf73e337da9647fcebcab252801b6af54d54ecadb0acca9f115945",
+        "equations/B3_attractor_rewrite/inverse_id.py": "c8116c2617772cc210e41a3dee7e8817b44e97e9b662c3878735d82a877606c1",
+        "equations/B3_attractor_rewrite/predictions.npz": "182addec1ea3e500f3e8d569a5a22e85112bc8b49dcf95d41de02084af67b968",
+        "equations/B3_attractor_rewrite/symbolic_check.py": "1ea19fc8c06df8395161a2f9590b791831f97ff38faedb24472683bdaa2a88d4",
+        "ReSymbol/Equations/B3AttractorRewrite.lean": "da06a4bf2d83904ff4b96020068f7508327680b7cae2dfb102595d7cf9435c40"
+      }
+    },
+    "P14": {
+      "task": "P14",
+      "run_id": "2741781083f446d38b524d4b4c41b8a2",
+      "commands": [
+        {
+          "argv": [
+            "lake",
+            "build",
+            "ReSymbol.Branches.B1ContinuousFlow",
+            "ReSymbol.Interface.StutteringAndOrder",
+            "ReSymbol.Interface.FactorizedReadout",
+            "ReSymbol.Branches.B5CausalPruning",
+            "ReSymbol.Equations.B1Generator",
+            "ReSymbol.Equations.B2OperatorField",
+            "ReSymbol.Equations.B3AttractorRewrite",
+            "ReSymbol.Equations.B4HybridAutomaton",
+            "ReSymbol.Equations.B5MoriZwanzig"
+          ],
+          "exit": 0,
+          "seconds": 11.114
+        },
+        {
+          "argv": [
+            "lake",
+            "build"
+          ],
+          "exit": 0,
+          "seconds": 10.349
+        },
+        {
+          "argv": [
+            "lake",
+            "env",
+            "lean",
+            "--stdin"
+          ],
+          "exit": 0,
+          "seconds": 31.388
+        },
+        {
+          "argv": [
+            "python",
+            "equations/B4_hybrid_automaton/symbolic_check.py"
+          ],
+          "exit": 0,
+          "seconds": 0.599
+        },
+        {
+          "argv": [
+            "python",
+            "equations/B4_hybrid_automaton/inverse_id.py"
+          ],
+          "exit": 0,
+          "seconds": 3.425
+        }
+      ],
+      "axioms": {
+        "ReSymbol.Equations.b4_hybrid_trajectory_unique": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ReSymbol.Equations.b4_guard_threshold_identifiable": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ReSymbol.Equations.b4_guard_example": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ReSymbol.Equations.b4_no_slope_bound_counterexample": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "protocol_hash": "ab1f006b2e354eceb52d727836a05594d628c47ceb03c64ff90681210c9b73b3",
+      "complete": true,
+      "shared_build_id": "5630f1f9a54a454bb4da40ef840a430b",
+      "evidence": [
+        "equations/B4_hybrid_automaton/id_metrics.json",
+        "equations/B4_hybrid_automaton/predictions.npz"
+      ],
+      "digests": {
+        "core/blind_protocol.json": "ab1f006b2e354eceb52d727836a05594d628c47ceb03c64ff90681210c9b73b3",
+        "equations/B4_hybrid_automaton/benchmark.py": "bf78908ad4dbc65084ff47f040dc715c96c60e13e9f12d1443c99dc4ba88f389",
+        "equations/B4_hybrid_automaton/id_metrics.json": "4963813d11647b45b0e82267b4df0d742446a0752a4579a908e7dcb3fcec70c3",
+        "equations/B4_hybrid_automaton/inverse_id.py": "b3d28447d66738bae1b088387ce67d9bfe9ad94a856547cd2b3be3890f1f70d3",
+        "equations/B4_hybrid_automaton/predictions.npz": "3e1abc6dd9bda8ffbc4f71803085c28facf5336078924e97479a47e3bb7c31ed",
+        "equations/B4_hybrid_automaton/symbolic_check.py": "d3ed939f397013a7737ffc3eafeaec8970214516261515647df294f213e43266",
+        "ReSymbol/Equations/B4HybridAutomaton.lean": "effe03c6f315820fcf5bedfd01302d52b42ccbdb331470e2fd5841187a442897"
+      }
+    },
+    "P15": {
+      "task": "P15",
+      "run_id": "788ff3010cdf4ca0aadae79194454eed",
+      "commands": [
+        {
+          "argv": [
+            "lake",
+            "build",
+            "ReSymbol.Branches.B1ContinuousFlow",
+            "ReSymbol.Interface.StutteringAndOrder",
+            "ReSymbol.Interface.FactorizedReadout",
+            "ReSymbol.Branches.B5CausalPruning",
+            "ReSymbol.Equations.B1Generator",
+            "ReSymbol.Equations.B2OperatorField",
+            "ReSymbol.Equations.B3AttractorRewrite",
+            "ReSymbol.Equations.B4HybridAutomaton",
+            "ReSymbol.Equations.B5MoriZwanzig"
+          ],
+          "exit": 0,
+          "seconds": 11.114
+        },
+        {
+          "argv": [
+            "lake",
+            "build"
+          ],
+          "exit": 0,
+          "seconds": 10.349
+        },
+        {
+          "argv": [
+            "lake",
+            "env",
+            "lean",
+            "--stdin"
+          ],
+          "exit": 0,
+          "seconds": 31.961
+        },
+        {
+          "argv": [
+            "python",
+            "equations/B5_mori_zwanzig/symbolic_check.py"
+          ],
+          "exit": 0,
+          "seconds": 0.621
+        },
+        {
+          "argv": [
+            "python",
+            "equations/B5_mori_zwanzig/inverse_id.py"
+          ],
+          "exit": 0,
+          "seconds": 4.884
+        }
+      ],
+      "axioms": {
+        "ReSymbol.Equations.b5_discrete_mori_zwanzig_identity": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ReSymbol.Equations.b5_finite_rank_markov_embedding": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ReSymbol.Equations.b5_augmented_residual_step": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ReSymbol.Equations.b5_zero_kernel_hidden_split": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "protocol_hash": "ab1f006b2e354eceb52d727836a05594d628c47ceb03c64ff90681210c9b73b3",
+      "complete": true,
+      "shared_build_id": "5630f1f9a54a454bb4da40ef840a430b",
+      "evidence": [
+        "equations/B5_mori_zwanzig/id_metrics.json",
+        "equations/B5_mori_zwanzig/predictions.npz"
+      ],
+      "digests": {
+        "core/blind_protocol.json": "ab1f006b2e354eceb52d727836a05594d628c47ceb03c64ff90681210c9b73b3",
+        "equations/B5_mori_zwanzig/benchmark.py": "5737499eb944d55a9685f6135c5bb44aacae4fd010eaf1ae63bdab667cb9feff",
+        "equations/B5_mori_zwanzig/id_metrics.json": "5e9389beb74634fc05b994f1a1852cb387dec27479db8784400e5dd888c93364",
+        "equations/B5_mori_zwanzig/inverse_id.py": "bf4fe6939b1674df3d1aba372a4bd2d177a800b3136dc1dbba453c33ab677039",
+        "equations/B5_mori_zwanzig/predictions.npz": "ed1b82156a9f96b5e9f17f888ec61807fafad50b0fad1d92becce83c0739e21b",
+        "equations/B5_mori_zwanzig/symbolic_check.py": "1dfbf73245bfc014cebcc48e3537575360334e513a044ea11fb96d9378b9fb97",
+        "ReSymbol/Equations/B5MoriZwanzig.lean": "928320c2a4661e4780cc0dc46de48484a518f7dd9bfdeeda872f00101ac2cf85"
+      }
+    },
+    "P16": {
+      "task": "P16",
+      "run_id": "91b705073ea946fb996d8bccf8c7e763",
+      "commands": [
+        {
+          "argv": [
+            "python",
+            "core/verify_equation_mismatch.py"
+          ],
+          "exit": 0,
+          "seconds": 110.468
+        }
+      ],
+      "axioms": {},
+      "protocol_hash": "ab1f006b2e354eceb52d727836a05594d628c47ceb03c64ff90681210c9b73b3",
+      "complete": true,
+      "evidence": [
+        "equations/mismatch_metrics.json",
+        "equations_and_interface_guide.md",
+        "equations/mismatch_predictions.zip"
+      ],
+      "digests": {
+        "core/blind_challenges.py": "502119453a535aa1fd44ad7e0bd2c244c17a9ad47979af096e69fd78b8d452f3",
+        "core/blind_matrix.py": "f1049632d3db4e9ecd97cbe14a8ea22c194b9b9564b93d526fbbafd7c3e76aae",
+        "core/blind_protocol.json": "ab1f006b2e354eceb52d727836a05594d628c47ceb03c64ff90681210c9b73b3",
+        "core/blind_shells.py": "ddc100f270cf24da28e2d358bfc631fc44eed19232516657ec69294a2cc57b05",
+        "core/parameter_bounds.py": "65a765b6ef97ceb4497071dc7135d2c609769d40139c828a56eba6c506485df9",
+        "core/verify_blind_archive.py": "0d94c9c6e23916785d1a3d8582c040f4a4ed52e14de29f2eb1ef6823d500abf1",
+        "core/verify_equation_mismatch.py": "1f501a330273aea94fd541bc21a124213911486092616dfd5614603437359232",
+        "equations/mismatch_metrics.json": "36f0f6851dd655132d58020e7c446bdffeefaefff16604104705a306e211db66",
+        "equations/mismatch_predictions.zip": "b5fd4d89dfc2f13b4f7ee705d415f2131f24d761175dcd3ed340af99b92c5346",
+        "equations_and_interface_guide.md": "529b299cacb6a024a58ed2fdbf19879a3e07c8e33b945f5a6805ac6456e25836"
+      }
+    }
+  }
+}

@@ -1,0 +1,576 @@
+{
+  "run_id": "38ea34edf10e48a1b5ff6c9189f804a0",
+  "schema_version": "2.0.0",
+  "protocol_hash": "ab1f006b2e354eceb52d727836a05594d628c47ceb03c64ff90681210c9b73b3",
+  "seed": 42,
+  "seed_results": {
+    "42": {
+      "sparse": {
+        "32": {
+          "queries": 128,
+          "exact_matches": 128,
+          "nodes": 32,
+          "index_build": 87,
+          "online_costs": {
+            "enumerate_node": 1183,
+            "enumerate_edge": 1319,
+            "intersection_and_sort": 607,
+            "node_work": 4320,
+            "read_parent": 221,
+            "compare": 135,
+            "write_cache": 129,
+            "dirty_parent_check": 170
+          },
+          "total_costs": {
+            "full": 142208,
+            "ancestor": 22123,
+            "online": 8084,
+            "without_cutoff": 8022,
+            "nodes_cut": 135,
+            "nodes_uncut": 138,
+            "cone": 138
+          },
+          "cone_fraction": 0.03369140625,
+          "early_cutoff_extra_savings": 3,
+          "net_vs_full": 0.9425419104410441,
+          "net_vs_query_ancestors": 0.6306558784974913,
+          "cold_vs_full": 0.8648458595859586,
+          "cold_vs_query_ancestors": 0.13122090132441355,
+          "worst_query": {
+            "edit": 8,
+            "query": 15,
+            "fraction_vs_ancestors": -0.25
+          }
+        },
+        "128": {
+          "queries": 128,
+          "exact_matches": 128,
+          "nodes": 128,
+          "index_build": 337,
+          "online_costs": {
+            "enumerate_node": 1085,
+            "enumerate_edge": 1112,
+            "intersection_and_sort": 562,
+            "node_work": 3360,
+            "read_parent": 184,
+            "compare": 105,
+            "write_cache": 90,
+            "dirty_parent_check": 156
+          },
+          "total_costs": {
+            "full": 567424,
+            "ancestor": 20842,
+            "online": 6654,
+            "without_cutoff": 6989,
+            "nodes_cut": 105,
+            "nodes_uncut": 119,
+            "cone": 119
+          },
+          "cone_fraction": 0.00726318359375,
+          "early_cutoff_extra_savings": 14,
+          "net_vs_full": 0.9876794072862621,
+          "net_vs_query_ancestors": 0.6645715382400921,
+          "cold_vs_full": 0.9122525659824047,
+          "cold_vs_query_ancestors": -1.3889262066980135,
+          "worst_query": {
+            "edit": 72,
+            "query": 75,
+            "fraction_vs_ancestors": -0.26923076923076916
+          }
+        },
+        "512": {
+          "queries": 128,
+          "exact_matches": 128,
+          "nodes": 512,
+          "index_build": 1295,
+          "online_costs": {
+            "enumerate_node": 1123,
+            "enumerate_edge": 1149,
+            "intersection_and_sort": 579,
+            "node_work": 3424,
+            "read_parent": 189,
+            "compare": 107,
+            "write_cache": 91,
+            "dirty_parent_check": 165
+          },
+          "total_costs": {
+            "full": 2262912,
+            "ancestor": 21164,
+            "online": 6827,
+            "without_cutoff": 7219,
+            "nodes_cut": 107,
+            "nodes_uncut": 123,
+            "cone": 123
+          },
+          "cone_fraction": 0.0018768310546875,
+          "early_cutoff_extra_savings": 16,
+          "net_vs_full": 0.9964108193336727,
+          "net_vs_query_ancestors": 0.6162351162351163,
+          "cold_vs_full": 0.9237323413371797,
+          "cold_vs_query_ancestors": -7.1547439047439045,
+          "worst_query": {
+            "edit": 480,
+            "query": 487,
+            "fraction_vs_ancestors": -0.38888888888888884
+          }
+        }
+      },
+      "full_dependency_chain": {
+        "queries": 4,
+        "exact_matches": 4,
+        "nodes": 128,
+        "index_build": 255,
+        "online_costs": {
+          "enumerate_node": 1536,
+          "enumerate_edge": 1016,
+          "intersection_and_sort": 4096,
+          "node_work": 16384,
+          "read_parent": 508,
+          "compare": 512,
+          "write_cache": 512,
+          "dirty_parent_check": 508
+        },
+        "total_costs": {
+          "full": 17404,
+          "ancestor": 22008,
+          "online": 25072,
+          "without_cutoff": 24564,
+          "nodes_cut": 512,
+          "nodes_uncut": 512,
+          "cone": 512
+        },
+        "cone_fraction": 1.0,
+        "early_cutoff_extra_savings": 0,
+        "net_vs_full": -0.455240174672489,
+        "net_vs_query_ancestors": -0.1508087968011631,
+        "cold_vs_full": -0.4991955872213285,
+        "cold_vs_query_ancestors": -0.18556888404216654,
+        "worst_query": {
+          "edit": 0,
+          "query": 127,
+          "fraction_vs_ancestors": -0.1392221010541621
+        }
+      },
+      "expensive_selector": {
+        "queries": 16,
+        "exact_matches": 16,
+        "nodes": 512,
+        "index_build": 1314,
+        "online_costs": {
+          "node_work": 262784,
+          "read_parent": 12865,
+          "compare": 8212,
+          "enumerate_node": 155,
+          "enumerate_edge": 150,
+          "intersection_and_sort": 99,
+          "dirty_parent_check": 30,
+          "write_cache": 16
+        },
+        "total_costs": {
+          "full": 283168,
+          "ancestor": 2729,
+          "online": 284311,
+          "without_cutoff": 284385,
+          "nodes_cut": 8212,
+          "nodes_uncut": 8215,
+          "cone": 23
+        },
+        "cone_fraction": 0.0028076171875,
+        "early_cutoff_extra_savings": 3,
+        "net_vs_full": -0.008676827890157002,
+        "net_vs_query_ancestors": -103.6628801758886,
+        "cold_vs_full": -0.07828215052548315,
+        "cold_vs_query_ancestors": -110.88530597288384,
+        "worst_query": {
+          "edit": 265,
+          "query": 457,
+          "fraction_vs_ancestors": -245.11111111111111
+        }
+      }
+    },
+    "1729": {
+      "sparse": {
+        "32": {
+          "queries": 128,
+          "exact_matches": 128,
+          "nodes": 32,
+          "index_build": 83,
+          "online_costs": {
+            "enumerate_node": 1153,
+            "enumerate_edge": 1145,
+            "intersection_and_sort": 661,
+            "node_work": 3968,
+            "read_parent": 171,
+            "compare": 124,
+            "write_cache": 106,
+            "dirty_parent_check": 172
+          },
+          "total_costs": {
+            "full": 141696,
+            "ancestor": 19483,
+            "online": 7500,
+            "without_cutoff": 8167,
+            "nodes_cut": 124,
+            "nodes_uncut": 148,
+            "cone": 148
+          },
+          "cone_fraction": 0.0361328125,
+          "early_cutoff_extra_savings": 24,
+          "net_vs_full": 0.946484022131888,
+          "net_vs_query_ancestors": 0.6107888928809732,
+          "cold_vs_full": 0.8720923667570009,
+          "cold_vs_query_ancestors": 0.06975311810296159,
+          "worst_query": {
+            "edit": 24,
+            "query": 31,
+            "fraction_vs_ancestors": -0.4027777777777777
+          }
+        },
+        "128": {
+          "queries": 128,
+          "exact_matches": 128,
+          "nodes": 128,
+          "index_build": 337,
+          "online_costs": {
+            "enumerate_node": 1165,
+            "enumerate_edge": 1252,
+            "intersection_and_sort": 655,
+            "node_work": 4192,
+            "read_parent": 231,
+            "compare": 131,
+            "write_cache": 116,
+            "dirty_parent_check": 195
+          },
+          "total_costs": {
+            "full": 567424,
+            "ancestor": 21554,
+            "online": 7937,
+            "without_cutoff": 8023,
+            "nodes_cut": 131,
+            "nodes_uncut": 139,
+            "cone": 139
+          },
+          "cone_fraction": 0.00848388671875,
+          "early_cutoff_extra_savings": 8,
+          "net_vs_full": 0.9854183115271825,
+          "net_vs_query_ancestors": 0.6161269369954533,
+          "cold_vs_full": 0.909991470223325,
+          "cold_vs_query_ancestors": -1.36953697689524,
+          "worst_query": {
+            "edit": 0,
+            "query": 7,
+            "fraction_vs_ancestors": -0.3070175438596492
+          }
+        },
+        "512": {
+          "queries": 128,
+          "exact_matches": 128,
+          "nodes": 512,
+          "index_build": 1298,
+          "online_costs": {
+            "enumerate_node": 1151,
+            "enumerate_edge": 1186,
+            "intersection_and_sort": 597,
+            "node_work": 3680,
+            "read_parent": 190,
+            "compare": 115,
+            "write_cache": 101,
+            "dirty_parent_check": 166
+          },
+          "total_costs": {
+            "full": 2263296,
+            "ancestor": 21443,
+            "online": 7186,
+            "without_cutoff": 7471,
+            "nodes_cut": 115,
+            "nodes_uncut": 128,
+            "cone": 128
+          },
+          "cone_fraction": 0.001953125,
+          "early_cutoff_extra_savings": 13,
+          "net_vs_full": 0.9962514845605701,
+          "net_vs_query_ancestors": 0.6043464067527864,
+          "cold_vs_full": 0.9234169989254609,
+          "cold_vs_query_ancestors": -7.083290584339878,
+          "worst_query": {
+            "edit": 432,
+            "query": 439,
+            "fraction_vs_ancestors": -0.3472222222222223
+          }
+        }
+      },
+      "full_dependency_chain": {
+        "queries": 4,
+        "exact_matches": 4,
+        "nodes": 128,
+        "index_build": 255,
+        "online_costs": {
+          "enumerate_node": 1536,
+          "enumerate_edge": 1016,
+          "intersection_and_sort": 4096,
+          "node_work": 16384,
+          "read_parent": 508,
+          "compare": 512,
+          "write_cache": 512,
+          "dirty_parent_check": 508
+        },
+        "total_costs": {
+          "full": 17404,
+          "ancestor": 22008,
+          "online": 25072,
+          "without_cutoff": 24564,
+          "nodes_cut": 512,
+          "nodes_uncut": 512,
+          "cone": 512
+        },
+        "cone_fraction": 1.0,
+        "early_cutoff_extra_savings": 0,
+        "net_vs_full": -0.455240174672489,
+        "net_vs_query_ancestors": -0.1508087968011631,
+        "cold_vs_full": -0.4991955872213285,
+        "cold_vs_query_ancestors": -0.18556888404216654,
+        "worst_query": {
+          "edit": 0,
+          "query": 127,
+          "fraction_vs_ancestors": -0.1392221010541621
+        }
+      },
+      "expensive_selector": {
+        "queries": 16,
+        "exact_matches": 16,
+        "nodes": 512,
+        "index_build": 1333,
+        "online_costs": {
+          "node_work": 262880,
+          "read_parent": 13186,
+          "compare": 8215,
+          "enumerate_node": 175,
+          "enumerate_edge": 212,
+          "intersection_and_sort": 102,
+          "write_cache": 21,
+          "dirty_parent_check": 43
+        },
+        "total_costs": {
+          "full": 283472,
+          "ancestor": 3640,
+          "online": 284834,
+          "without_cutoff": 284899,
+          "nodes_cut": 8215,
+          "nodes_uncut": 8218,
+          "cone": 26
+        },
+        "cone_fraction": 0.003173828125,
+        "early_cutoff_extra_savings": 3,
+        "net_vs_full": -0.009507111813512381,
+        "net_vs_query_ancestors": -77.61730769230769,
+        "cold_vs_full": -0.08004317886775403,
+        "cold_vs_query_ancestors": -83.11043956043956,
+        "worst_query": {
+          "edit": 239,
+          "query": 409,
+          "fraction_vs_ancestors": -245.13888888888889
+        }
+      }
+    },
+    "65537": {
+      "sparse": {
+        "32": {
+          "queries": 128,
+          "exact_matches": 128,
+          "nodes": 32,
+          "index_build": 81,
+          "online_costs": {
+            "enumerate_node": 1170,
+            "enumerate_edge": 1160,
+            "intersection_and_sort": 614,
+            "node_work": 4320,
+            "read_parent": 207,
+            "compare": 135,
+            "write_cache": 127,
+            "dirty_parent_check": 170
+          },
+          "total_costs": {
+            "full": 141440,
+            "ancestor": 19104,
+            "online": 7903,
+            "without_cutoff": 7911,
+            "nodes_cut": 135,
+            "nodes_uncut": 140,
+            "cone": 140
+          },
+          "cone_fraction": 0.0341796875,
+          "early_cutoff_extra_savings": 5,
+          "net_vs_full": 0.943552036199095,
+          "net_vs_query_ancestors": 0.5820770519262981,
+          "cold_vs_full": 0.8708215497737557,
+          "cold_vs_query_ancestors": 0.04360343383584586,
+          "worst_query": {
+            "edit": 16,
+            "query": 19,
+            "fraction_vs_ancestors": -0.375
+          }
+        },
+        "128": {
+          "queries": 128,
+          "exact_matches": 128,
+          "nodes": 128,
+          "index_build": 317,
+          "online_costs": {
+            "enumerate_node": 1088,
+            "enumerate_edge": 1106,
+            "intersection_and_sort": 559,
+            "node_work": 3168,
+            "read_parent": 165,
+            "compare": 99,
+            "write_cache": 78,
+            "dirty_parent_check": 153
+          },
+          "total_costs": {
+            "full": 564864,
+            "ancestor": 19845,
+            "online": 6416,
+            "without_cutoff": 7027,
+            "nodes_cut": 99,
+            "nodes_uncut": 121,
+            "cone": 121
+          },
+          "cone_fraction": 0.00738525390625,
+          "early_cutoff_extra_savings": 22,
+          "net_vs_full": 0.9880803166779968,
+          "net_vs_query_ancestors": 0.6607205845301083,
+          "cold_vs_full": 0.9168082936777702,
+          "cold_vs_query_ancestors": -1.367951625094482,
+          "worst_query": {
+            "edit": 96,
+            "query": 103,
+            "fraction_vs_ancestors": -0.38888888888888884
+          }
+        },
+        "512": {
+          "queries": 128,
+          "exact_matches": 128,
+          "nodes": 512,
+          "index_build": 1333,
+          "online_costs": {
+            "enumerate_node": 1162,
+            "enumerate_edge": 1294,
+            "intersection_and_sort": 602,
+            "node_work": 3424,
+            "read_parent": 209,
+            "compare": 107,
+            "write_cache": 91,
+            "dirty_parent_check": 179
+          },
+          "total_costs": {
+            "full": 2267776,
+            "ancestor": 23043,
+            "online": 7068,
+            "without_cutoff": 7591,
+            "nodes_cut": 107,
+            "nodes_uncut": 127,
+            "cone": 127
+          },
+          "cone_fraction": 0.0019378662109375,
+          "early_cutoff_extra_savings": 20,
+          "net_vs_full": 0.9962954895016086,
+          "net_vs_query_ancestors": 0.6354207351473333,
+          "cold_vs_full": 0.9216448185358695,
+          "cold_vs_query_ancestors": -6.711322310463047,
+          "worst_query": {
+            "edit": 208,
+            "query": 215,
+            "fraction_vs_ancestors": -0.3472222222222223
+          }
+        }
+      },
+      "full_dependency_chain": {
+        "queries": 4,
+        "exact_matches": 4,
+        "nodes": 128,
+        "index_build": 255,
+        "online_costs": {
+          "enumerate_node": 1536,
+          "enumerate_edge": 1016,
+          "intersection_and_sort": 4096,
+          "node_work": 16384,
+          "read_parent": 508,
+          "compare": 512,
+          "write_cache": 512,
+          "dirty_parent_check": 508
+        },
+        "total_costs": {
+          "full": 17404,
+          "ancestor": 22008,
+          "online": 25072,
+          "without_cutoff": 24564,
+          "nodes_cut": 512,
+          "nodes_uncut": 512,
+          "cone": 512
+        },
+        "cone_fraction": 1.0,
+        "early_cutoff_extra_savings": 0,
+        "net_vs_full": -0.455240174672489,
+        "net_vs_query_ancestors": -0.1508087968011631,
+        "cold_vs_full": -0.4991955872213285,
+        "cold_vs_query_ancestors": -0.18556888404216654,
+        "worst_query": {
+          "edit": 0,
+          "query": 127,
+          "fraction_vs_ancestors": -0.1392221010541621
+        }
+      },
+      "expensive_selector": {
+        "queries": 16,
+        "exact_matches": 16,
+        "nodes": 512,
+        "index_build": 1315,
+        "online_costs": {
+          "node_work": 262496,
+          "read_parent": 12865,
+          "compare": 8203,
+          "enumerate_node": 137,
+          "enumerate_edge": 135,
+          "intersection_and_sort": 62,
+          "write_cache": 10,
+          "dirty_parent_check": 14
+        },
+        "total_costs": {
+          "full": 283184,
+          "ancestor": 2349,
+          "online": 283922,
+          "without_cutoff": 284012,
+          "nodes_cut": 8203,
+          "nodes_uncut": 8206,
+          "cone": 14
+        },
+        "cone_fraction": 0.001708984375,
+        "early_cutoff_extra_savings": 3,
+        "net_vs_full": -0.007249703373071847,
+        "net_vs_query_ancestors": -120.42911877394636,
+        "cold_vs_full": -0.07690406237640546,
+        "cold_vs_query_ancestors": -128.82630906768838,
+        "worst_query": {
+          "edit": 366,
+          "query": 8,
+          "fraction_vs_ancestors": -519.7058823529412
+        }
+      }
+    }
+  },
+  "exact_match_rate": 1.0,
+  "controls": {
+    "diamond_unchanged_parent": 0,
+    "diamond_wrong_global_stop": 0,
+    "diamond_true_query": 2,
+    "missing_edge_query": 0,
+    "stale_versions_rejected": 2
+  },
+  "split_summary": {
+    "query_pairs_per_sparse_graph": 128,
+    "independent_graph_seeds": [
+      42,
+      1729,
+      65537
+    ]
+  }
+}

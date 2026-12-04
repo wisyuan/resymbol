@@ -1,334 +1,165 @@
-# ReSymbol `proof/` 路线二期分步执行与硬验收计划书（Phase II）
+# ReSymbol 二期执行计划 · 盲测、条件证明与可识别性
 
-> **前置基础**：一期计划 [EXECUTION_PLAN.md](./EXECUTION_PLAN.md)（`P0`–`P6`）已全部验收通过并合入 `main`（`0b57d1b`）。
-> **二期目标**：在不破坏一期全部门控的前提下，全量补齐 4 大核心板块——**一期校准收口（D）**、**符号-概念接口四维解耦（A）**、**B5 因果光锥省略理论（C）**、以及**五分支标准动力学方程与 5×5 反演可识别性（B）**，直接为 `experiment/` Phase 1–3 提供数学底座与可复用拟合代码。
+本版取代原二期草案，沿用 P7–P16 编号。二期检验在指定读出、干预和可见历史下，哪些动力学性质可以恢复，哪些不同表示会产生相同观测。下文保留冻结时的执行规范和验收设计值。十项任务已通过全量复验。[二期验收总账](acceptance_v2.json)逐项记录运行标识、命令退出码、声明公理和证据摘要。实测矩阵、判词及适用条件见[集成判决指南](equations_and_interface_guide.md)。一期数据见[一期总账](EXECUTION_PLAN.md)与[一期校准矩阵](predictions_matrix.md)。
 
----
+## 执行顺序与交付
 
-## 一、全局铁律（继承一期全部零作弊规范 + 新增二期硬约束）
+先实现 P7，并在 P7 内冻结下文的 P16 数据与验收标准，用小型测试件验收。随后 P8–P15 可并行开发。八项门控通过后，由 P16 执行跨分支盲测、端到端验证及回归。路径均相对 `proof/`，命令从仓库根目录运行。
 
-### 1. 环境与版本锁定
-1. **严禁执行 `lake update`**，保持 `lean-toolchain`（`v4.36.0`）与 `mathlib v4.36.0` 锁定不变；Windows PowerShell 运行 `lake` / `lean` 前必须执行：
-   ```powershell
-   $env:Path += ";$env:USERPROFILE\.elan\bin"
-   ```
-2. **严禁破坏一期门控**：任何二期改动后，原有一期命令 `python proof/core/verify_gate.py --all` 必须继续返回退出码 `0`。
-3. **独占写入边界**：`P8`–`P15` 并行执行时，各 Agent 仅允许修改自己独占的 Lean 文件与 Python 目录，以及在 `proof/ReSymbol.lean` 追加单行 `import`（严禁改动他人模块或 `proof/core/`）。
+| 任务 | 前置 | 主要交付与写入范围 | 状态 |
+| --- | --- | --- | --- |
+| P7 公共协议 | 一期 P0–P6 | [冻结协议](core/blind_protocol.json)、[开发对照](calibration_v2/protocol_dev.json)、[双通道校准](calibration_v2/summary.md)与 B1 容量定理 | [x] |
+| P8 事件与滑行 | P7 | `ReSymbol/Interface/StutteringAndOrder.lean`、`interface/stuttering_and_order/` | [x] |
+| P9 因子与位置 | P7 | `ReSymbol/Interface/FactorizedReadout.lean`、`interface/factorized_readout/` | [x] |
+| P10 裁剪与早停 | P7 | `ReSymbol/Branches/B5CausalPruning.lean`、`branches/B5_non_markov_history/causal_pruning/` | [x] |
+| P11 连续流 | P7 | `ReSymbol/Equations/B1Generator.lean`、`equations/B1_generator/` | [x] |
+| P12 变维场 | P7 | `ReSymbol/Equations/B2OperatorField.lean`、`equations/B2_operator_field/` | [x] |
+| P13 局部重写 | P7 | `ReSymbol/Equations/B3AttractorRewrite.lean`、`equations/B3_attractor_rewrite/` | [x] |
+| P14 混合切换 | P7 | `ReSymbol/Equations/B4HybridAutomaton.lean`、`equations/B4_hybrid_automaton/` | [x] |
+| P15 历史记忆 | P7 | `ReSymbol/Equations/B5MoriZwanzig.lean`、`equations/B5_mori_zwanzig/` | [x] |
+| P16 集成仲裁 | P8–P15 | [完整实测结果](equations/mismatch_metrics.json)、[封存预测与重评分数据](equations/mismatch_predictions.zip)、[判决指南](equations_and_interface_guide.md) | [x] |
 
-### 2. Lean 4 形式化零作弊铁律
-- 所有二期新模块必须从 `proof/ReSymbol.lean` 可达，`lake build` 返回退出码 `0`；
-- 严禁非注释区的 `sorry`、`admit`、自定义 `axiom`、`opaque`；
-- 每个必证主定理必须在文件末尾标注 `#print axioms <FullName>`，并通过独立 `lake env lean --stdin` 审计（仅允许 `{propext, Classical.choice, Quot.sound}`）；
-- 每个带前提的定理必须附带至少 1 个**非空具体实例化 `example`**（证明前件非空、结论非空洞）。
+**公共证明门控。** 保持 Lean 与 mathlib v4.36.0 及现有依赖锁，不运行 `lake update`。每个新增模块先单编，再将 import 合入 `ReSymbol.lean`，串行执行根构建，避免并发改根入口造成假失败。`REQUIRED_V2` 应逐项登记下文具名定理及要求的推论（包括固定时域误差、动态截断界等），检查可达性、声明和实际结论。禁止非注释的 `sorry`、`admit`、自定义 `axiom`、`opaque`。每项以完整限定名 `#print axioms`，另用 `lake env lean --stdin` 独立审计，仅接受 `propext`、`Classical.choice`、`Quot.sound` 的子集。带前提的主定理附具体可满足的 `example`。定理证明给出全称性质，数值基准分别记录其采样域及失败例。
 
-### 3. Python 仿真与反演新增铁律（堵住一期审查发现的薄弱点）
-1. **严禁“外部 Python 接口短路”**：凡涉及“状态通道 vs. 历史通道”的竞争测试（包括 `P7` 收口的 B1/B3/B4 与二期所有新仿真），**两个通道必须同时输入同一个拟合后的神经前向函数**，严禁写 `if checkpoint is None: ... else: state = checkpoint` 绕过历史输入。
-2. **严禁反演作弊**：`P11`–`P15` 的方程反演脚本 `inverse_id.py` 必须仅从**带噪训练轨迹**估计方程参数（禁止将真值参数透传给反演器），并在**独立随机流生成的留出轨迹**上计算多步滚动误差与残差指标；同时必须暴露统一的 `fit_identifier(train_data)` / `predict_rollout(model, init_state, ops)` 函数供 `P16` 跨分支 5×5 错配反演直接调用！
-3. **固定种子、真实断言、必须含负对照**：默认 `seed = 42`，无弹窗交互，运行时间单脚本 ≤ 60 秒；每个脚本必须包含至少 1 个会触发失败或分离的负对照检验，并按 schema 产出新鲜的 JSON 指标文件。
+**公共实验门控。** 每项含可复跑的正例、能击败错误实现的负对照、实测 JSON 和分支摘要。P11–P15 各交付 `benchmark.py`、`inverse_id.py`、`symbolic_check.py`、`id_metrics.json`、`summary.md`。生成数据与拟合候选分属两个模块。直接运行 `inverse_id.py` 时委托公共评估器跑该分支基准。门控清空本次输出目标或用新运行目录，检查生成时间、内容、协议版本、运行标识、划分摘要、有限性及阈值。记录逐项退出码、运行时间、公理清单及反例结果。单个符号或拟合实验按原 CPU 60 秒预算设计，汇总门控另报整批耗时。门控退出 0 表示约定的正例、反例和判词均得到验证。升级实验推翻旧校准时保留证据。
 
-### 4. 状态回写规范
-Agent 仅在亲自跑通对应 Task 的 `verify_gate_v2.py --task <TaskID>`（退出码 `0`）并在回复中贴出真实退出码、`#print axioms` 审计结果及关键指标后，方可将该 Task 在下表中由 `[ ]` 改为 `[x]`。
+## P7　冻结盲测协议与 P16 验收标准
 
----
+### 1. 谁能看到什么
 
-## 二、任务依赖图与进度总账
+`core/inverse_id_schema.py` 定义以下对象和仅有的两项**候选反演**调用。`core/blind_evaluator.py` 管理数据生成、隔离、指标计算和文件写出。`fit_and_rollout(dataset)` 退出协议，门控不加载可整个读取训练及测试包并自行报分的候选。
 
-### 拓扑依赖（8 路全并行结构）
-```text
-P7 (一期校准收口 + 二期门控器 verify_gate_v2.py + 共享接口/反演协议)
- ├──▶ P8  [A1+A2] 异步/滑行弱半共轭 & 顺序错配致伪 B5              ┐
- ├──▶ P9  [A3]    多因子并发通道 & 位置门控非连续显影               │
- ├──▶ P10 [C]     B5 前后向因果光锥交集 & Early Cutoff & 选择器界   │
- ├──▶ P11 [B-B1]  B1 双线性 ODE / 李生成元 & 相似规范可识别性       ├── 8 路完全正交，
- ├──▶ P12 [B-B2]  B2 算子场 / 动态 Galerkin 方程 & 核谱可识别性     │   可跨会话并行
- ├──▶ P13 [B-B3]  B3 多势阱松弛到重写收敛 & 因果读写集反演          │
- ├──▶ P14 [B-B4]  B4 混合自动机 (C,F,D,G) 方程 & 守卫面反演        │
- └──▶ P15 [B-B5]  B5 离散 Mori-Zwanzig / Volterra 记忆核与反演     ┘
-                                                                    ▼
-P16 (5×5 跨方程错配反演仲裁 + 一二期全量回归验收 + Phase 1–3 对接指南)
-```
+| 角色或调用 | 允许输入 | 返回及边界 |
+| --- | --- | --- |
+| 评估器调用 `benchmark.generate_benchmark_dataset(config, rngs)` | 私有生成配置、分组及独立随机流 | 产生训练、校准、测试和私有真值。评估器构造下面的只读视图。源分支、生成参数、隐藏模态、真边界/支撑、相关噪声实现和测试答案仅在评分侧保存。 |
+| `model = fit_identifier(train_data)` | 有监督的**训练**轨迹，含公开观测、操作、时间戳、有效掩膜、对应训练目标。校准与调参使用开发划分 | 返回可冻结的模型及基于公开数据的估计结构（可带参数区间、候选解释和覆盖诊断）。多个动作共享同一规范。模型不会收到盲测答案、私有生成种子或来源标签。 |
+| `prediction = predict_rollout(model, request)` | `request` 仅含截至起点的公共观测/操作前缀、事先给出的未来操作和采样时刻、公共查询与掩膜 | 返回与公共目标同尺度的逐步预测，可附可行区间或弃判理由。整段开环运行，下一步不得用测试真值更新隐态。每个候选均可用同样长的历史预热和同样的控制信息。未来控制若由未公开的状态或反馈决定，只给公开策略，用候选自己的滚动预测执行。 |
+| 在线前端 `fit_frontend(train_data)`、`transform_prefix(frontend, public_prefix)` | 开发集拟合的冻结参数，每次调用仅到当前可见微步。操作和结构位置只有在部署时可知才公开 | P8 返回已发布的边界、事件和顺序证据。P9 返回因子响应、位置及交互证据。记录发布时刻和延迟，同一预测起点已用的输出不得被后到的后缀修改。完整路径仅用于离线对照。 |
 
-### 进度状态总账
-| Task ID | 所属板块 | 任务名称 | 前置依赖 | 独占交付路径 | 状态 | 验收摘要 |
-| - | - | - | - | - | - | - |
-| **P7** | D + 底座 | 一期收口与二期门控协议 | `P0`–`P6` | `ReSymbol/Branches/B1ContinuousFlow.lean`, `branches/B{1,3,4}_*/toy_sim.py`, `core/verify_gate_v2.py`, `core/interface_diagnostics.py`, `core/inverse_id_schema.py` | `[ ]` | — |
-| **P8** | A1+A2 | 异步滑行半共轭与伪 B5 | P7 | `ReSymbol/Interface/StutteringAndOrder.lean`, `interface/stuttering_and_order/` | `[ ]` | — |
-| **P9** | A3 | 多因子并发与非连续显影 | P7 | `ReSymbol/Interface/FactorizedReadout.lean`, `interface/factorized_readout/` | `[ ]` | — |
-| **P10** | C | B5 因果光锥与早停省略 | P7 | `ReSymbol/Branches/B5CausalPruning.lean`, `branches/B5_non_markov_history/causal_pruning/` | `[ ]` | — |
-| **P11** | B-B1 | B1 李生成元方程与反演 | P7 | `ReSymbol/Equations/B1Generator.lean`, `equations/B1_generator/` | `[ ]` | — |
-| **P12** | B-B2 | B2 动态 Galerkin 方程与反演 | P7 | `ReSymbol/Equations/B2OperatorField.lean`, `equations/B2_operator_field/` | `[ ]` | — |
-| **P13** | B-B3 | B3 多势阱松弛与重写反演 | P7 | `ReSymbol/Equations/B3AttractorRewrite.lean`, `equations/B3_attractor_rewrite/` | `[ ]` | — |
-| **P14** | B-B4 | B4 混合自动机方程与反演 | P7 | `ReSymbol/Equations/B4HybridAutomaton.lean`, `equations/B4_hybrid_automaton/` | `[ ]` | — |
-| **P15** | B-B5 | B5 Mori-Zwanzig 记忆核与反演 | P7 | `ReSymbol/Equations/B5MoriZwanzig.lean`, `equations/B5_mori_zwanzig/` | `[ ]` | — |
-| **P16** | 总收敛 | 5×5 错配仲裁与工程指南 | P8–P15 | `core/verify_equation_mismatch.py`, `equations_and_interface_guide.md` | `[ ]` | — |
+公开字段固定为 `obs`、`ops`、`times`、`mask`、`queries`，仅训练视图另含 `targets`。成对干预的公开臂、剂量及写入位置编码在 `ops` 或 `queries` 中。公开数组固定为“轨迹 × 时间 × 观测/操作特征”，变长序列用公共填充及掩膜。五个候选在同一行逐字节接收相同的视图。跨行用相同的传感器、尺度、动作词表、长度及缺失模式设计匹配对照，防止从张量形状或文件名猜标签。一个候选在某行无法原生处理变维或符号输入时，使用在训练集拟合、计入预算的适配器，禁止用真实分支选择适配器或填充伪分数。候选进程只接收训练或预测请求，不安装私有数据生成模块，不挂载真值文件。所有评分及可视化均由评估侧从预测重算。
 
----
+### 2. 划分、计分与判词
 
-## 三、分任务详细执行操作与硬验收条件
+在查看盲测结果前，P7 将 `blind_protocol.json` 连同版本摘要锁定。逐个挑战指定观测与动作范围、可比较的候选子族及容量上限、公开预热前缀长度、滚动步数、输入和测量噪声、查询、归一化、失配裕量、等价容差、样本量和预算。种子 42 为回放锚点，另设至少两个独立种子。每种子派生彼此隔离的训练、校准、测试和干预流。相同世界、初态家族、规则和所有外壳/反事实归入同一分组。划分应同时包含未见轨迹、动作组合及适用的未见规则配置。针对每个实验写清哪些参数为公共常量、哪些须从训练或前缀估计。只在训练/校准集选阈值、字典和超参数，封存盲测流及真值。协议改版须重留测试组，并保留原结果。
 
----
+协议的起始设计为每种子至少 32 个独立测试世界、8 个逻辑步、2 个公开预热观测。需要不同窗口的挑战须在 P7 明列原因，同一挑战的五列使用同一窗口。预设 NRMSE 分离裕量 0.02、等价容差 0.01。P7 可依据独立开发集噪声调整并留存依据及数值，冻结后不得按盲测结果改动。诊断用真对齐、真模态、真支撑的数据另存为带 oracle 标记的上限对照，禁止进入盲测矩阵。
 
-### Task P7：一期校准收口（Module D）+ 二期门控与共享协议底座
+- **统一误差。** 在训练数据上按输出坐标计算标准差，并取它与预定正下限的较大者为 `s_j`（常量或类别通道使用预定量程/固定码本）。每条轨迹取有效时间和坐标上 `((预测−目标)/s_j)²` 的均值，等权平均轨迹后开方得到 NRMSE。预测长度、可用前缀及噪声层级按行固定，禁止按答案删点。另报每步误差、未覆盖率、跨种子结果、噪声地板，以及按**独立世界**配对重采样的 95% 区间（同一世界的壳与候选共用抽样索引，整组有放回抽样后重新计算两候选的 NRMSE 差）。同族 <0.05 是下文**低噪、充分激励、可初始化**基准的要求。高噪声和遮挡组另列。
+- **分离与等价。** 正例先过绝对误差与结构检查，再比较同批轨迹的误差差值区间。P7 在开发数据上登记正的分离裕量 `δ`、等价容差 `ε`、噪声依据及多候选区间规则。若对方误差减本候选误差的区间下界 > `δ`，可记录给定预算下的预测胜者 `benchmark_winner`。要排除整个候选子族，还须给出适用于其全部可行参数的干预矛盾或误差下界（也可给出全局最优拟合的可核验界）。一次拟合失败只评价该拟合器。区间横跨 0 只说明证据不足。标注**观测等价**还要有在约定观测和干预域上保持公开预测分布的证据，例如状态变换、显式同分布生成式或有限域穷举。在带噪基准上同时核对各成员达到绝对精度要求，且配对差区间位于 `[−ε, ε]`。复杂度/效率单列，可推荐类内较简实现。必须说明等价域和可打破它的附加观察。若域内全部允许操作都等价，应注明要扩展何种测量。
+- **判词。** `identified` 要求在预登记候选库中仅余一个相容子族，且对所有排除项都有上述排除依据，参数恢复至事先声明的规范等价类即可。`observationally_equivalent` 返回有见证的成员集合。`inconclusive` 返回仍相容的候选、缺失的激励/精度或初始化信息。`out_of_family` 要求接口阳性对照通过，并有覆盖各候选子族的排除依据。若仅有五个拟合器均超出误差门槛，报告全部拟合失败并保留 `inconclusive`。可复现的分时段/分通道混合须带位置和干预证据，记录此情形为 `mixed`。单纯平局归入 `inconclusive`。缺数据、运行崩溃和泄漏均属执行失败。
+- **输出契约。** `validate_id_metrics` 校验每个候选的逐轨迹预测引用、`in_family_rollout_nrmse`、`identified_structure`、`efficiency_gain` 及操作/字节基线。`parameter_recovery_err` 只对预声明可识别参数按指定规范计算，否则记 `null` 并给出等价见证或未知原因。可复现的记录至少含 `schema_version`、`run_id`、`seed`、数据划分摘要及协议哈希。评估器在封存后附上来源 `branch_id`。负控分开记录 `mismatch`（预测劣化）、`nonidentifiability`（同观测、不同参数）、`protocol_failure`（泄漏/流程破坏）。每项记录预期、实测和断言。schema 禁止将不可识别参数填 0、将未知写为 NaN 或用一项负控均值替代整组断言。仲裁总表另存逐格分数、配对区间、相容集合、判词、证据、下一项干预和成本。
 
-**前置依赖**：一期 `P0`–`P6` 全过（当前 `main` 已满足）。
+若 B1 与 B5 已有成对等价见证，第三族仍相容但未获证明，仲裁表分别记录已证等价的成员、其余未决成员及已排除成员。等价断言只覆盖有见证的集合。只有其余族全部排除时，才可声称已确定完整等价类。
 
-#### 1. 需要执行的操作
-- **Step P7.1 — 补齐 B1 固定维容量瓶颈推论**（`proof/ReSymbol/Branches/B1ContinuousFlow.lean`）
-  - 新增必证定理 `b1_fixed_dim_capacity_obstruction`：若 `d < N`，则不存在任何单射线性映射 `encode : (Fin N → ℝ) →ₗ[ℝ] (Fin d → ℝ)`（或不存在满足左逆的线性编码解码对），并附具体实例化 `example`（`d = 2, N = 3`）及 `#print axioms`。
-- **Step P7.2 — 升级 B1 / B3 / B4 玩具网络（消除 D5/D6 外部接口短路）**
-  - 修改 `proof/branches/B1_continuous_flow/toy_sim.py`、`B3_sparse_rewrite/toy_sim.py`、`B4_hybrid_switched/toy_sim.py`：
-    - 将网络前向改造为**同时接收当前状态特征与历史通道输入**的双通道拟合网络（与 B2 `SlotNet` / B5 `HistoryAttention` 同口径），在训练中通过真实历史与当前态联合样本拟合权重，**彻底移除 `if checkpoint is None` 的外部短路逻辑**，再执行 D6 历史截断与冲突干预测试；
-    - 在 B4 的 `toy_sim.py` 中额外增加一个**高斜率平滑门控对照**（如 `sigmoid(β · (x - θ))`，不破坏原有硬阈值主模型），将平滑对照的 D2 峰速比记入 `measurements.smooth_gate_jump_ratio`；
-    - 重跑并刷新 `B1/B3/B4` 的 `metrics.json`（并同步核对 `summary.md` 与 `predictions_matrix.md` 中若发生微小变化的实测数值），确保原有 `verify_gate.py --all` 与 `verify_separability.py`（10/10 对）继续 100% 通过！
-- **Step P7.3 — 冻结二期共享接口诊断库**（`proof/core/interface_diagnostics.py`）
-  实现并自测以下统一探针函数（供 `P8`、`P9` 及未来 `experiment/` Phase 1 共用）：
-  - `detect_transition_boundaries(traj, threshold_ratio=0.25)`：沿底层步序列计算相邻状态位移，输出跃迁边界索引与滑行段占比 `stuttering_ratio`；
-  - `eval_pseudo_b5_check(token_order_errors, causal_order_errors)`：比较按裸输出序切片与按因果跃迁边界切片的 D1 增长率，返回 `is_pseudo_b5`（输出序发散但因果序闭合）与压缩比 `error_reduction_ratio`；
-  - `eval_factor_separation(raw_mixed_spillover, factored_spillover, cross_pos_intervention_acc)`：评估 2×2 因子拆分前后的溢出改善与非连续空白中段跨位写回准确率；
-  - `validate_interface_metrics(metrics_dict)`：严格校验 `P8` / `P9` 的 `metrics.json` schema 与有限性。
-- **Step P7.4 — 冻结二期方程反演统一协议**（`proof/core/inverse_id_schema.py`）
-  定义供 `P11`–`P15` 和 `P16` 共同遵守的数据接口与 schema：
-  - 统一轨迹数据集结构 `TrajectoryDataset(train_x, train_u, train_y, test_x, test_u, test_y, meta)`（标准 NumPy 数组格式，维度可按分支包装为 2D/3D 张量并带元信息）；
-  - 统一反演结果字典 `validate_id_metrics(metrics_dict)`：强制包含 `branch_id`（`B1`–`B5`）、`seed`、`in_family_rollout_nrmse`（归一化多步滚动误差）、`parameter_recovery_err`（规范不变误差）、`negative_control_err`（至少一组不可识别或错配负对照误差，须显著高于同族误差）、`efficiency_gain`、`identified_structure`；
-  - 规定每个 `proof/equations/Bx_*/inverse_id.py` 必须导出统一入口函数：
-    - `generate_benchmark_dataset(seed=42)` → 返回标准留出轨迹字典；
-    - `fit_and_rollout(dataset)` → 仅使用训练集拟合该分支的控制方程，返回在给定测试集上的归一化多步滚动误差 `nrmse` 及残差诊断（供 `P16` 做 5×5 交叉反演！）。
-- **Step P7.5 — 编写二期自动门控脚本**（`proof/core/verify_gate_v2.py`）
-  - 复用 `verify_gate.py` 的注释剥离、零 `sorry`/`admit`/`axiom`/`opaque` 扫描与 `lake env lean --stdin` 独立公理审计逻辑；
-  - 维护二期 `REQUIRED_V2` 定理清单（覆盖 `P7`–`P15` 全部必证 Lean 定理名），支持 `--task P7|...|P16`、`--all`、`--self-test`；
-  - 对 `P11`–`P15` 自动检查 `inverse_id.py` 是否导出了 `generate_benchmark_dataset` 与 `fit_and_rollout` 并校验 `id_metrics.json` 新鲜度与 schema。
+### 3. P7 交付与自测
 
-#### 2. P7 硬验收条件
+1. 在原 B1 文件新增 `b1_fixed_dim_capacity_obstruction`。当 `d<N` 时，从 `ℝᴺ` 到 `ℝᵈ` 的线性编码无单射，附 `d=2,N=3` 实例、公理审计及维数相等可逆的边界对照。结论限定线性编码及精确恢复。
+2. 用 `0b57d1b` 的一期脚本和 [矩阵](predictions_matrix.md) 作冻结基准。保留原脚本默认入口及其指标。当前工作树上运行一期 `--all`，并核对冻结版 Python 实验与阈值的版本。双通道实验另存 `calibration_v2/B{1,3,4}/`，每个目录交付 `toy_sim.py`、`metrics.json`、`summary.md`，汇总升级版 D1–D6、效率及全部十对的实际分离数。允许新报告写出分离消失的轴、原因及复核实验。严禁为维持旧矩阵而调门槛或覆盖一期基准。
+3. 升级实验用同一个已训练前向函数接收状态、历史、操作/修订事件。在相同前向上做有历史/截断、固定状态换历史、固定历史换状态、前瞻修订继续/重启及追溯修订。阳性包含“只改历史答案就翻转”和“只改状态答案就翻转”的分叉，双方均须在校准容差内恢复应变与应保留的量。假交换及打乱目标作负对照。记录 D5 两臂准确率/状态漂移、D6 截断下降/冲突随状态率。B4 对固定陡度的 sigmoid 和真实硬阈值并行测 `smooth_gate_jump_ratio` 及多级缩半间距响应。粗网格支持两者时输出相容集合。
+4. `interface_diagnostics.py` 提供边界检测 `detect_transition_boundaries`、对齐比较 `eval_pseudo_b5_check`、因子诊断 `eval_factor_separation` 和 `validate_interface_metrics`。按盲协议返回位置与定位误差、边界精确率/召回率、滑行率、等终点误差比、四格交互及空白位干预成绩。评估真边界只传给评分函数。`verify_gate_v2.py` 分任务执行脚本、schema、真实阈值/反例及 Lean 独立审计。P7 自测使用小型测试生成器和候选，无须等待 P8–P15。
+5. `--self-test` 必须能抓到以下错误实现：拟合器索取 `test_y` 或私有元数据。给前端换未来就改写过去输出。候选直接返回自报分数。接受陈旧 JSON、占位证明或全报未知。固定训练集、模型和公共请求，私下置换测试答案，必须得到相同预测字节，并在挑选的非退化样本上得到不同重算分数。`diag(a,b)` 只读第一维时，多种 `b` 预测同样准确，评分器须保留不可识别结论。P7 通过后，交接协议文件、样例输入输出、候选资源预算和 P16 挑战清单。
+
+接口诊断保留原计划的字段名 `stuttering_ratio`、`is_pseudo_b5`、`error_reduction_ratio`、`raw_mixed_spillover`、`factored_spillover` 和 `cross_pos_intervention_acc`。每项须声明分母、比较窗口及适用条件。对齐误差为零时同时记录两项原误差，以“原误差 ≥ 5 × 对齐误差且原误差超过已登记噪声地板”检验改善。比值未定义时记 `null` 并注明原因。
+
+## P16　跨分支盲测与集成验收
+
+入口 `core/verify_equation_mismatch.py` 调度公共评估器。行是私有生成世界，列是五种候选拟合器。每个单元独立训练并用相同公开前缀开环预测。先封存所有候选的预测，再由评估器解封目标、统一打分。判词只能用这些分数、公开实验设计和可检验的等价见证。私有生成标签在判词封存后用于对照。输出原始 **5×5** NRMSE、逐行配对区间、另计复杂度、参数可行范围和判词。每个预登记挑战均列出兼容族、可操作的区分干预、预期结果、反向错误实现。以下四组均须实际运行。
+
+| 盲测组 | 实验与正确答案 | 会导致门控失败的情况 |
+| --- | --- | --- |
+| 可分正例 | 五行都要有同族充分信息低噪对照。对宣称能唯一判别的行，在冻结的候选子族、等容量适配和同一观测预算下，提前给出能排除竞争族的干预。至少设置一组可唯一判别的阳性，按 P7 的绝对精度、配对裕量与干预响应评分。没有子族排除依据时只公布预测胜者。可能包含同族的竞争模型要列入相容集。 | 漏格、偷看来源、只按微小舍入差/参数量选真标签，或对已证实可分的阳性一概弃判。 |
+| 观测等价 | 必测 `x[t+1]=0.8x[t]−0.15x[t−1]`。在相同标量读出、相同两点前缀、相同公开输入、初始对联合分布及整段噪声机制下，B5 的滞后递推与 B1 的二维伴随矩阵 `[[0.8,−0.15],[1,0]]` 生成相同的标量序列。用同一初值对、同一潜在轨迹对应及相同测量核耦合噪声，生成不同来源标签的双生样本，证明对所有允许后续步等价并检查输出分布。正确结果必须同时包含 B1、B5。其他成员按证据纳入或排除。 | 调换私有生成标签改变判词、用 BIC 强制选一、仅因分差不显著就声称等价，或无依据收进已被干预排除的候选。 |
+| 信息不足与错配 | 加入隐藏初值、未覆盖触发、不可分辨的平滑/跳变，以及时间打乱或错误动作配对。前者报告相容区间或 `inconclusive` 并给出补测。在指定的非交换强激励错配组检出超出裕量的残差。对配有干预证据的混合及库外测试按 P7 定义判分。 | 用高预测误差当作所有不可识别性的必要条件。未检出错误动作对照。以软件异常代替科学判词。 |
+| 原始外壳 → 前端 → 方程 | 同一底层实例生成正常/逆向播报、变长滑行、稀疏显影、因子叠加以及组合外壳，按世界整组留出。使用 P8/P9 学得的前端逐前缀处理原始观测，再对五列运行盲测，同时记录原始、前端校正、仅供离线评分的真对齐三条基线。预测须还原到共同的公开查询坐标。若需学习读出，也须仅靠训练数据拟合、冻结，并计入预算。 | 仅在真对齐下通过。真实 B5 被前端删点“治愈”。同语义换壳后在信息充分时判词翻转。缺规划证据、遮挡或强交互时自信单选。 |
+
+集成门控检查可分组的命中和错误排除、等价组的成员覆盖与错误单选、信息不足组的弃判、真 B5 阳性召回及各外壳相对真对齐的性能损失。按世界分组报告分子、分母和区间。P7 先在小型开发件上登记容差和最低覆盖率，任何一组缺样本均视为未执行。给所有样本同一判词的实现须在 P7 自测和 P16 中失败。这里的真 B5 阳性指同一指定读出和后续操作下仍存在历史分叉，含隐藏状态的其他实现可以与其观测等价。对条件满足的可分/真 B5 合成件，去壳后须保留对应的判决和有效干预响应。在保留信息不足的壳上，`inconclusive` 是可验收的正确答案。工程指南限三页，给出实际矩阵与相容集、假设与反例、最值得增加的观测、P10 两套成本基线，以及进入真实模型因果写回实验所需的条件。
+
+## P8–P15　逐项执行与反证
+
+### P8　异步边界、滑行与顺序错配
+
+交付 `ReSymbol/Interface/StutteringAndOrder.lean` 与 `interface/stuttering_and_order/` 下的 `symbolic_check.py`、`toy_sim.py`、`metrics.json`、`summary.md`。向 P16 导出 `fit_frontend(train_data)`、`transform_prefix(frontend, public_prefix)`。
+
+- **定理与反例。** `stuttering_semiconj_compose` 的前提是给定有限分段、逐段的事件交换律及段内滑行保持读出。证明任意拼接在事件边界上满足折叠交换律。对偏序事件，证明交换相邻、互不依赖且算子可交换的事件保持终态。以“加一”与“倍增”检验撤去可交换条件后的差异。`order_mismatch_pseudo_b5` 用反向播报的两条星图路径作见证。两个选叶历史在中心 token 读出相同，相同播报操作随后揭示不同叶子。给出正向闭合算子和反向碰撞历史，固定每种观测协议的输入及读出。符号脚本比较下一读出在给定当前读出和操作时的条件熵。另用同一完整序列的可逆重排核对联合熵保持。
+- **对照与验收。** 用 4 个 loop 和 6 个滑行 token 的可分基准。冻结前端后逐前缀发布边界与顺序，逆向播报所需的规划证据须在公共前缀内可见。真边界与完整排序仅供评估。按预登记容差一对一匹配边界，记录精确率、召回率及定位误差，阳性要求前两项均 ≥0.90、滑行占比 ≥0.5。在相同逻辑终点、操作串和预测预算下，要求裸序 D1 发散、对齐后有界，误差降幅比 ≥5，并优于等量随机删点。固定前缀、置换未来须得到相同前端输出。加入弱小真实跃迁、全报滑行及真 B5 碰撞对照。真 B5 的同前缀相反后继 ±1 使任一共同预测的最坏绝对误差 ≥1，该组须拒绝“伪 B5”。缺少可见规划线索的壳允许返回未定。
+
+真 B5 阳性使用两条完整历史：早期公开事件不同，但在截取的公共前缀内观测一致，后续操作也相同。扩大观察窗口纳入该早期事件后，应能区分两个后继。以此核验闭合误差确实来自指定读出丢失的历史信息。
+
+### P9　独立因子、交互与稀疏显影
+
+交付 `ReSymbol/Interface/FactorizedReadout.lean` 与 `interface/factorized_readout/` 下的 `symbolic_check.py`、`toy_sim.py`、`metrics.json`、`summary.md`。以前述两个前端接口向 P16 提供带位置、因子响应及交互诊断的公共表示。
+
+- **定理与反例。** `factorized_product_semiconj` 假设动态独立、各因子半共轭，门控在非显影位对第二因子恒定，在显影位按约定解码该因子。`unfactored_aliasing_obstruction` 给出具体混合读出，如平移量和翻转位叠加于同一坐标，明确写入方向、目标掩膜和跨离散阈值的剂量路径，证明非目标响应及跨界跳跃。`factorial_2x2_recovery` 在可加输出空间与匹配四格干预上证明，若交叉差 $I=Y_{11}-Y_{10}-Y_{01}+Y_{00}=0$，每个因子的差分在另一因子两水平间相同。结论限于四个操纵点和输出效应，潜态恢复另需读出单射。乘积 $Y(a,b)=ab$ 的 $I=1$，必须检出交互并保留条件效应。
+- **对照与验收。** 分别开关位置门与通道叠加，覆盖四种组合。用训练集拟合前端，以校准噪声冻结交互容差。零交互阳性且原始混叠溢出可测时，要求分解后溢出低于原值的 1/4。第 2 位交换后台状态，第 2–3 位输出维持在校准容差内、第 4 位约束翻转，两者同时成立的准确率 ≥0.95。报告假交换、无关通道写入、匹配位置但随机目标的对照。乘积负例在容差小于交互幅度时须报告交互，噪声足以掩盖交互时保留未定。
+
+### P10　因果光锥裁剪、逐路径早停与净成本
+
+交付 `ReSymbol/Branches/B5CausalPruning.lean` 与 `branches/B5_non_markov_history/causal_pruning/` 下的 `symbolic_check.py`、`pruning_sim.py`、`metrics.json`、`summary.md`。
+
+- **定理与反例。** 在有限固定 DAG 上，节点为自身外部输入及全部已声明父值的确定函数，旧缓存等于旧环境全图结果，单次仅改节点 e 的外部输入。`causal_cone_intersection_exact` 按拓扑序证明只重算含端点的前后向锥交集即可精确回答 q。`early_cutoff_exactness` 仅在所有受影响的父值齐备后比较新旧值，相等时停止经该节点传播，其他脏父边仍须处理。菱形图取 u 恒为 0、v 复制 e、q=u+v，修改 e 后 u 未变而 q 改变。全局早停必须被测出。缺边或旧缓存过期时，用版本校验触发重建或展示错误查询反例。
+- **成本与验收。** `selector_net_speedup_iff` 从实际访问计数导出条件。等价节点价为 c、基准评估 T 个节点时，严格节省当且仅当索引与选择总开销小于 (T−m)c。全链 m=T 可无收益。当 c_sel ≥ Tc 时净节省也至多为零。线性扫描是否亏损应根据单位代价计算。分别与全图重算、仅查询祖先重算比较，计入建索引摊销、枚举节点及边、比较、缓存写入，报告单次冷启动与重复修订成本。T 取 32、128、512，所有正例与菱形逐查询严格相等，`exact_match_rate=1`。另记录 `cone_fraction`、`early_cutoff_extra_savings`、两套净节省及最差查询。70% 仅考核预登记的 T=512 稀疏样本族相对全图的净节省。含全依赖链与昂贵选择器的压力组应如实报告零收益或亏损。
+
+### P11　B1 仿射流、生成元与采样别名
+
+交付 `ReSymbol/Equations/B1Generator.lean` 与 `equations/B1_generator/`。每段控制恒定，有限维实状态满足 $x'=L_u x+c_u$，用齐次坐标处理偏移。辨认连续控制的双线性参数时另需 $L_u=L_0+\sum_i u_iL_i$ 且控制设计满秩。
+
+- **定理前提与结论**　`b1_gauge_conjugacy_invariance` 对所有动作使用同一可逆 $P$，同时变换初态、偏移及读出，证明任意动作串的观测相等，线性部及其乘积的迹和特征多项式保持。它只给出前向不变性。`b1_euler_discretization_bound` 在次乘范数、$h\ge0,\ \|L_u\|\le M,\ hM\le1$ 下证明单步算子误差至多 $e h^2M^2/2$。给出推论：对 $n$ 个等长步、$nh=T$，用乘积展开把累计算子误差界为 $(e/2)ThM^2e^{TM}$。
+- **反例与负对照**　当采样间隔为 1，零生成元与 $2\pi$ 倍的平面旋转生成元产生相同的离散转移 $I$。放宽频带时应给出两个相容解。对 $A=\mathrm{diag}(a,b)$ 只读首坐标，改变 $b$ 不影响公开预测，应报告 $b$ 未识别。另在训练轨迹内随机打乱动作标签，保持留出操作顺序与语义固定，检测其留出误差差异。
+- **执行与验收**　`symbolic_check.py` 核验二维或三维 BCH 二阶项、共同规范和周期别名。`inverse_id.py` 在带噪四维正例中以可观察的满秩状态坐标、各动作充分激励的样本拟合离散仿射算子。连续反演限于已知正采样间隔、转移矩阵可逆且无负实谱、无对数分支混叠的频带（生成器与候选均约束谱虚部在 $(-\pi/h,\pi/h)$）。评估器核验留出滚动 NRMSE 和匹配后的生成元特征值误差均 < 0.05，并检验未见混合动作串及其乘积迹。单动作谱相同但混合乘积迹不同的两族须被对照识破。
+
+### P12　B2 活跃基支撑、Galerkin 迭代与带标签 Gram 矩阵
+
+交付 `ReSymbol/Equations/B2OperatorField.lean` 与 `equations/B2_operator_field/`。在有限支撑实系数空间中记 $V_S$ 为支撑限于 $S$ 的子空间。
+
+- **定理前提与结论**　`b2_galerkin_projection_exact` 要求初态在 $V_{S_0}$ 内，且各步满足 $K_t V_{S_t}\subseteq V_{S_{t+1}}$，证明把限制矩阵的乘积嵌回全空间即得完整迭代。常值 $S$ 为特例。对正交坐标投影与有界 $K_t$ 给出截断推论：令 $\eta_t=\|(I-P_{S_{t+1}})K_t x_t\|$ 为真轨迹的遗漏量，则 $e_{t+1}\le\|K_t\|e_t+\eta_t$。`b2_gram_spectrum_gauge_invariant` 在同一查询度量与同一标签顺序下证明等距变换逐项保持 Gram 矩阵，从而保持其谱。
+- **反例与负对照**　令 $K e_1=e_2$，固守 $S=\{1\}$ 会漏掉全部下一步信号。检验扩大至 $\{1,2\}$ 后误差消失。用 $\mathrm{diag}(1,4)$ 与 $\mathrm{diag}(4,1)$ 检验同谱、异标签 Gram 能被逐项指标区分。对覆盖 12 个独立方向的样本另加固定四维**线性**瓶颈，在独立查询上验出误差上升。
+- **执行与验收**　`symbolic_check.py` 检查基变换、带标签 Gram 和支撑遗漏量。`inverse_id.py` 处理 $N=4,8,12$ 的带噪紧支撑场，用训练集拟合支撑与局部算子，在独立轨迹检验支撑扩张和收缩。锁定公共查询索引、测度及可观测系数子空间，报告采样算子的秩。评估器对覆盖充分的正例核验滚动 NRMSE < 0.05，带标签 Gram 相对 Frobenius 误差 < 0.05。加入对全部允许操作都保持不变、且落在全部公开查询核内的子空间。只相差该空间中一个分量的两个初态应归入同一可观测等价类。
+
+### P13　B3 势阱收缩、语义读写集与有限样本覆盖
+
+交付 `ReSymbol/Equations/B3AttractorRewrite.lean` 与 `equations/B3_attractor_rewrite/`。有限实体与有限非空属性构成完整乘积状态域。固定操作 $u$ 后，黑盒更新 $T_u$ 为确定函数。
+
+- **定理前提与结论**　`b3_potential_well_contraction` 对 $V(x)=(x^2-1)^2/4$ 的梯度步给出收缩界。若 $|x-s|\le1/4,\ s\in\{-1,1\},\ 0<\eta\le1/4$，则留在同一吸引盆，到码点的距离至多乘以 $1-21\eta/16$。`b3_minimal_write_set_identifiable` 定义 $W_*=\{j\mid\exists x,\ T_u(x)_j\ne x_j\}$，证明每个精确实现的写集均包含 $W_*$，并构造以 $W_*$ 为写集的实现。定义写入坐标 $j\in W_*$ 的语义读边 $i\to j$，其见证为只在 $i$ 处不同且 $j$ 的更新输出不同的一对输入。对全域逐坐标替换，证明这些边足以确定写入值。有限样本给出两种支撑的下界，恢复等号须覆盖各边见证及排除其他边的干预组合。
+- **反例与负对照**　在所有已见状态上令 $x_1=0$。恒等操作与“仅当 $x_1=1$ 时翻转 $x_2$”同轨，稀有写入及读边 $1\to2$ 都可能遗漏。要求缺少覆盖时返回未知，加入成对干预后检出。用 $x=0$ 检查盆外驻点，用稠密混洗检验受限局部规则的错配残差。
+- **执行与验收**　`symbolic_check.py` 核验驻点、Hessian、步长与收缩因子。`inverse_id.py` 从带噪八实体轨迹聚类码字并拟合局部规则表。在覆盖充分的二元小基准上，对每个动作枚举受控输入（已知候选邻域上界时可枚举该邻域的完整组合），读写标签仅由评估器持有。冻结码字排列对齐及噪声容差后，在新轨迹报告滚动 NRMSE < 0.05，语义读边和写集的 F1 分别等于 1，同时报告覆盖率与未知边。稀有触发留出组另行判为覆盖不足。
+
+### P14　混合自动机轨迹与守卫定位
+
+**交付**　`ReSymbol/Equations/B4HybridAutomaton.lean`、`equations/B4_hybrid_automaton/`。
+
+- **定理前提与结论。** `b4_hybrid_trajectory_unique` 证明采样时刻上的唯一性。给定初态和有限控制串，固定修订优先级、采样间隔及边界归属，C、D 互斥覆盖，流步 F 和重置 G 在各自定义域上均为确定的总步映射，故逐步递推唯一。F 保持模态，G 按守卫或修订规则触发。若另行主张连续时间唯一性，须补流解的存在唯一性、首次命中及同时事件规则，并排除有限时间内无限次跳变。
+- **守卫定理与反例。** `b4_guard_threshold_identifiable` 限定同一控制、单一阈值的一维分段仿射族。两输入位置已知，间距 δ，每一侧斜率绝对值至多 L，每次输出观测误差至多 σ。若实测落差大于 Lδ+2σ，则每个满足这些约束且与数据相容的候选必须在两点之间切换，候选阈值区间宽度至多 δ。若移除斜率界，一条穿过两点的陡直线也能拟合数据，再把跳点设到远处。分别在 Lean 给出可满足实例和该反例。
+- **对照与门控。** `symbolic_check.py` 核对分段导数、离散流步与重置的复合敏感度。若计算 Saltation 矩阵，另给出横截命中守卫和事件时刻敏感项的条件。`inverse_id.py` 在带修订轨迹上拟合模态参数与守卫。对有界噪声、足够激励及窄夹逼区间的阳性基准，私有评估器核验区间覆盖真阈值、中点绝对误差 < 0.05、滚动 NRMSE < 0.05。错配单模态的误差差距须达到 P7 冻结裕量。增加高斜率 sigmoid，逐次将跨界间距减半。记录跨界落差、间距和噪声界，在粗网格上两种解释均相容时必须保留二者。写入 `id_metrics.json` 与 `summary.md`，运行 `python proof/core/verify_gate_v2.py --task P14`。
+
+### P15　离散 Mori–Zwanzig 记忆核、残差与初始化
+
+**交付**　`ReSymbol/Equations/B5MoriZwanzig.lean`、`equations/B5_mori_zwanzig/`。
+
+- **定理前提与结论。** `b5_discrete_mori_zwanzig_identity` 对线性 T、幂等 P、Q=I−P、任意初态 h₀ 及 n≥0，令 xₙ=PTⁿh₀，证明 $x_{n+1}=PTP\,x_n+\sum_{j=0}^{n-1}K_j x_{n-1-j}+r_n$，其中 $K_j=PT(QT)^j QTP$，$r_n=PT(QT)^nQh_0$。n=0 时和为空。称 Q 为正交投影还需内积及 P 自伴。`b5_finite_rank_markov_embedding` 假设有限维实现 Kⱼ=CAʲB（包括有限个几何模态之和）。对从起点求和的卷积取 m₀=0，证明 mₙ₊₁=Amₙ+Bxₙ，卷积等于 Cmₙ。rₙ 恒零时得到闭合增广系统。rₙ 由已初始化的有限维递推产生时须并入该递推的状态。给定外部 rₙ 时声明为受控系统。拟合时所有初始化只用 P7 规定的同一公开前缀。
+- **反例与负对照。** 取 xₜ₊₁=yₜ、yₜ₊₁=λyₜ，只观察 x。此时 QTP=0，Kⱼ 全零，但相同 x₀ 配 y₀=±1 得到不同 x₁。用 Lean 二维实例及符号脚本验证。在只公开 x₀ 的挑战上，门控检查保留两种可能后继及最坏绝对误差下界 1。另测 PTQ=0 时核和残差同时消失，并在有可辨记忆效应时用无记忆拟合作错配对照。
+- **验收。** `symbolic_check.py` 用三阶块矩阵对 n=0…6 逐项核对含残差的恒等式。`inverse_id.py` 从带噪投影轨迹拟合滞后核或低秩实现。在隐态复位、滞后设计满列秩、尾项为零或有冻结截断界的阳性基准，按 P7 固定的滞后窗比较核序列，归一化核误差与留出滚动 NRMSE 均 < 0.05。记录公开前缀长度、初始化策略、残差与核误差。缺乏激励时报告可行参数或证据不足。写入 `id_metrics.json` 与 `summary.md`，运行 `python proof/core/verify_gate_v2.py --task P15`。
+
+## 门控顺序与验收记录
+
+以下是实现各门控后的复验命令。PowerShell 中先将 elan 加入 PATH，在本工作树运行。
+
 ```powershell
 $env:Path += ";$env:USERPROFILE\.elan\bin"
-python d:\Projects\resymbol\proof\core\verify_gate.py --all
-python d:\Projects\resymbol\proof\core\verify_gate_v2.py --self-test
-python d:\Projects\resymbol\proof\core\verify_gate_v2.py --task P7
+Push-Location proof
+lake build
+Pop-Location
+python proof/core/verify_gate.py --all
+python proof/core/verify_gate_v2.py --self-test
+python proof/core/verify_gate_v2.py --task P7
 ```
-- 三条命令均退出码 `0`；B1/B3/B4 源码中不再存在历史短路 `if checkpoint is None`。
 
----
+P8–P15 各自执行 `python proof/core/verify_gate_v2.py --task Pn`，将 `Pn` 替换为本任务编号。每个分支门控重做本节具名定理和推论的公理审计、符号计算、阳性与负对照，校验本次生成的指标、配置及摘要。P16 在八项结果齐备后执行以下命令。
 
-### Task P8（Module A1+A2）：异步/滑行弱半共轭与顺序错配致伪 B5
-
-**前置依赖**：`P7` 验收通过。
-**独占路径**：`proof/ReSymbol/Interface/StutteringAndOrder.lean`、`proof/interface/stuttering_and_order/`。
-
-#### 1. 需要执行的操作
-- **Step P8.1 — Lean 形式化**（`proof/ReSymbol/Interface/StutteringAndOrder.lean`）
-  1. 定义带变长步数与滑行段（Stuttering）的异步系统：每个逻辑操作 `u` 对应一段微步轨迹（`Δτ ≥ 1`），纯读出滑行步满足 `π(h') = π(h)`。
-  2. **必证定理 1（`stuttering_semiconj_compose`）**：证明只要每个概念跃迁段满足事件边界半共轭、且其间插入任意有限步滑行读出保持 `π` 不变，则复合后的任意长度混合微步序列在事件边界上仍严格满足抽象运动 `ops.foldl Φ (π h)`。
-  3. **必证定理 2（`order_mismatch_pseudo_b5`）**：构造具体可满足的 Star-Graph / 反向规划微世界（底层为严格闭合的有限状态转移），证明：① 按真实因果序观测时存在精确零误差闭合算子 `Φ`；② 按语言线性输出序逐 token 切片时，直接满足 `ReSymbol.B5.b5_no_markov_closure` 的前提，**不存在任何**无记忆转移函数能闭合（严格证明“顺序错配诱发伪 B5”）。
-  4. 在 `proof/ReSymbol.lean` 追加 `import ReSymbol.Interface.StutteringAndOrder`，附非空 `example` 与 `#print axioms`。
-- **Step P8.2 — 符号与数值验证**（`proof/interface/stuttering_and_order/`）
-  - `symbolic_check.py`：验证变长步数（多步进 1 token + 1 步跨多 token 滑行）的事件边界投影不变性，以及 Star-Graph 反向因果序与输出序的互信息/熵差。
-  - `toy_sim.py`：构造一个“Star-Graph 首步前瞻（在瓶颈 token 内跑 `r = 4` 次共享权重 Loop）+ 后续 6 个滑行读出 token”的合成 Loop 网络，调用 `core/interface_diagnostics.py` 实测：① 跃迁边界检测能精准分离出瓶颈 loop 步与滑行 token（`stuttering_ratio ≥ 0.5`）；② 按裸输出 token 序跑 D1 触发发散/伪 B5，按跃迁边界对齐后 D1 恢复有界闭合（`is_pseudo_b5 == True` 且 `error_reduction_ratio ≥ 5.0`）；③ 负对照：对真 B5（追溯修改）轨迹即使做边界对齐仍无法消除闭合误差。输出 `metrics.json` 与精简 `summary.md`。
-
-#### 2. P8 硬验收条件
 ```powershell
-python d:\Projects\resymbol\proof\core\verify_gate_v2.py --task P8
-```
-- 退出码 `0`；两项必证 Lean 定理通过公理审计；`metrics.json` 通过 `validate_interface_metrics` 且满足 `is_pseudo_b5 == True`、`error_reduction_ratio ≥ 5.0`。
-
----
-
-### Task P9（Module A3）：多因子并发通道与位置门控非连续显影
-
-**前置依赖**：`P7` 验收通过。
-**独占路径**：`proof/ReSymbol/Interface/FactorizedReadout.lean`、`proof/interface/factorized_readout/`。
-
-#### 1. 需要执行的操作
-- **Step P9.1 — Lean 形式化**（`proof/ReSymbol/Interface/FactorizedReadout.lean`）
-  1. 定义二因子（或 `m` 因子）并行演化系统 `Z = S₁ × S₂`（通道 1 高频更新，通道 2 为非连续约束/后台持久态），以及受结构位置 `p : Pos` 控制的门控读出 `gatedReadout (p : Pos) (z : S₁ × S₂)`。
-  2. **必证定理 1（`factorized_product_semiconj`）**：证明并行独立演化的乘积系统在两通道分别半共轭时构成联合半共轭，且在非显影位置 `p ∉ activePos` 改变通道 2 不影响当前输出，但到达目标位置 `p ∈ activePos` 时精确决定输出（形式化押韵/藏头后台常驻与非连续显影）。
-  3. **必证定理 2（`unfactored_aliasing_obstruction`）**：构造具体实例（通道 1 为连续平移 B1、通道 2 为离散位翻转 B3，叠加进同一读出向量），证明若不先拆分通道，单通道探针测得的非目标溢出严格大于 `0`（破坏 B3 零溢出）且剂量响应破坏单调线性（破坏 B1 平滑性）。
-  4. **必证定理 3（`factorial_2x2_recovery`）**：证明在 2×2 正交因子操纵下，沿固定另一因子的差分算子精确消去混叠项，分别无损恢复通道 1 与通道 2 的纯更新效应。
-  5. 在 `proof/ReSymbol.lean` 追加 `import ReSymbol.Interface.FactorizedReadout`，附非空 `example` 与 `#print axioms`。
-- **Step P9.2 — 符号与数值验证**（`proof/interface/factorized_readout/`）
-  - `symbolic_check.py`：用 SymPy 验证多因子线性/非线性叠加投影在 2×2 差分下的正交分离与残差消去（含强非线性耦合作为负对照）。
-  - `toy_sim.py`：构建一个同时运行“周期性非连续约束（每第 4 个 token 显影的离散槽位/押韵目标）× 连续语义漂移”的合成双因子网络；调用 `interface_diagnostics.py` 与 `diagnostics.py` 实测：① 未拆分前单 token 激活呈现混叠溢出；② 经 2×2 差分拆分后，两通道分别准确恢复各自对应的 B3 / B1 特征；③ **空白中段跨位因果写回**：在第 2 个 token（非显影位）仅替换后台约束通道状态，第 2–3 个 token 语义输出保持不变、第 4 个 token 精确按新约束翻转（`cross_pos_intervention_acc ≥ 0.95`）。输出 `metrics.json` 与 `summary.md`。
-
-#### 2. P9 硬验收条件
-```powershell
-python d:\Projects\resymbol\proof\core\verify_gate_v2.py --task P9
-```
-- 退出码 `0`；三项 Lean 定理通过公理审计；`metrics.json` 满足 `factored_spillover < 0.25 * raw_mixed_spillover` 且 `cross_pos_intervention_acc ≥ 0.95`。
-
----
-
-### Task P10（Module C）：B5 因果光锥交集裁剪、Early Cutoff 与选择器代价界
-
-**前置依赖**：`P7` 验收通过。
-**独占路径**：`proof/ReSymbol/Branches/B5CausalPruning.lean`、`proof/branches/B5_non_markov_history/causal_pruning/`。
-
-#### 1. 需要执行的操作
-- **Step P10.1 — Lean 形式化**（`proof/ReSymbol/Branches/B5CausalPruning.lean`）
-  1. 定义有限拓扑序依赖图（DAG，节点为 `Fin n`，每个节点 `v` 仅依赖更小编号的父节点集合 `deps v` 与外部事件输入 `env v`，通过良基/强归纳定义全图求值 `evalDAG env v`）。
-  2. **必证定理 1（`causal_cone_intersection_exact`）**：定义受修改节点 `e` 影响的前向锥 `Fwd e` 与查询 `q` 依赖的后向锥 `Bwd q`；定义局部增量重算函数 `incrementalEval`（仅在 `v ∈ Fwd e ∩ Bwd q` 上重新求值，其余节点直接读取旧缓存 `oldCache v`）。证明在 `q` 处增量求值结果与从头全图重算 `evalDAG env' q` **逐位严格相等**。
-  3. **必证定理 2（`early_cutoff_exactness`）**：若在重算节点 `u` 时发现新值等于旧缓存 `evalDAG env' u = evalDAG env u`，则将 `u` 从继续传播的脏集合中移除（早停截断）后，下游任意查询 `q` 的求值结果仍与全图重算严格相等。
-  4. **必证定理 3（`selector_net_speedup_iff`）**：给定全图节点数 `T`、实际重算集大小 `m`、单节点计算价 `c_node > 0` 与选择器/索引开销 `c_sel ≥ 0`，证明增量引擎严格省算力当且仅当 `c_sel + m * c_node < T * c_node`；并附两条反例推论：`m = T`（全依赖查询）或 `c_sel ≥ T * c_node`（选择器退化为全扫描）时净节省 `≤ 0`。
-  5. 在 `proof/ReSymbol.lean` 追加 `import ReSymbol.Branches.B5CausalPruning`，附非空具体 DAG `example` 与 `#print axioms`。
-- **Step P10.2 — 符号与数值验证**（`proof/branches/B5_non_markov_history/causal_pruning/`）
-  - `symbolic_check.py`：用 SymPy 推导不同图稀疏度与选择器复杂度（$O(1)$ 哈希索引 vs $O(\log T)$ 树索引 vs $O(T)$ 线性扫描）下的净加速相变临界曲线，含 $O(T)$ 选择器无收益的负对照。
-  - `pruning_sim.py`：在随机稀疏依赖 DAG（`T ∈ {32, 128, 512}`，含单点追溯修改与 Early Cutoff 阈值门节点）上运行增量引擎 vs 全量重算，硬断言查询结果 100% 精确一致（`exact_match_rate == 1.0`），记录 `cone_fraction`、`early_cutoff_extra_savings` 及带选择器开销的净加速比，输出 `metrics.json` 与 `summary.md`。
-
-#### 2. P10 硬验收条件
-```powershell
-python d:\Projects\resymbol\proof\core\verify_gate_v2.py --task P10
-```
-- 退出码 `0`；三项 Lean 定理通过公理审计；`exact_match_rate == 1.0` 且稀疏图（`T = 512`）上带 $O(1)$ 选择器的净计算节省 `≥ 70%`。
-
----
-
-### Task P11（Module B-B1）：B1 受控双线性 ODE / 李生成元与反演可识别性
-
-**前置依赖**：`P7` 验收通过。
-**独占路径**：`proof/ReSymbol/Equations/B1Generator.lean`、`proof/equations/B1_generator/`。
-
-#### 1. 需要执行的操作
-- **Step P11.1 — Lean 形式化**（`proof/ReSymbol/Equations/B1Generator.lean`）
-  1. **必证定理 1（`b1_gauge_conjugacy_invariance`）**：给定有限维可逆线性变换（规范变换）`P : X ≃ₗ[ℝ] X`，证明对任意仿射/线性算子族 `A_u`，共轭系统 `P ∘ A_u ∘ P⁻¹` 在观测映射共轭后产生完全相同的任意多步轨迹与特征多项式/迹（即矩阵元素本身只可识别到相似群规范等价，不可把坐标当唯一物理量）。
-  2. **必证定理 2（`b1_euler_discretization_bound`）**：证明离散残差步 `I + Δτ · L` 与指数流 `NormedSpace.exp ℝ (Δτ • L)`（或截断泰勒二阶界）之间的单步误差受 $C \cdot (\Delta\tau)^2 \|L\|^2$ 控制（在 `Δτ · ‖L‖ ≤ 1` 条件下给出显式常数 `C`），建立 Loop Transformer 离散步到连续 ODE 的严格极限桥梁。
-  3. 追加 `import ReSymbol.Equations.B1Generator` 到 `proof/ReSymbol.lean`，附 `example` 与 `#print axioms`。
-- **Step P11.2 — 符号与反演脚本**（`proof/equations/B1_generator/`）
-  - `symbolic_check.py`：SymPy 验证 2D/3D 非交换生成元 $[L_a, L_b] \neq 0$ 的 BCH 二阶项与相似变换下迹/特征值不变性。
-  - `inverse_id.py`：实现 `generate_benchmark_dataset(seed=42)`（带噪 4D 连续仿射/指数流轨迹）与 `fit_and_rollout(dataset)`（通过正则化最小二乘反演各动作矩阵 $A_u, b_u$ 及矩阵对数近似生成元 $L_u$）；检验规范不变特征值误差 `< 0.05`、同族多步滚动 `in_family_rollout_nrmse < 0.05`；**负对照**：隐藏不可观测子空间或打乱操作标签后反演误差暴增。输出 `id_metrics.json` 与 `summary.md`。
-
-#### 2. P11 硬验收条件
-```powershell
-python d:\Projects\resymbol\proof\core\verify_gate_v2.py --task P11
+python proof/core/verify_equation_mismatch.py
+python proof/core/verify_gate_v2.py --task P16
+python proof/core/verify_gate_v2.py --all
+python proof/core/verify_gate.py --all
 ```
 
----
-
-### Task P12（Module B-B2）：B2 动态 Galerkin 算子方程与核谱可识别性
-
-**前置依赖**：`P7` 验收通过。
-**独占路径**：`proof/ReSymbol/Equations/B2OperatorField.lean`、`proof/equations/B2_operator_field/`。
-
-#### 1. 需要执行的操作
-- **Step P12.1 — Lean 形式化**（`proof/ReSymbol/Equations/B2OperatorField.lean`）
-  1. **必证定理 1（`b2_galerkin_projection_exact`）**：若抽象算子 `K : (ι →₀ ℝ) →ₗ[ℝ] (ι →₀ ℝ)` 保持有限活跃子集 `S : Finset ι` 对应的有限支撑子空间不变，则全空间上的多步算子迭代严格等于限制在 `S → ℝ` 上的有限维 Galerkin 矩阵方程迭代。
-  2. **必证定理 2（`b2_gram_spectrum_gauge_invariant`）**：对任意线性等距同构 `U : H₁ ≃ₗᵢ[ℝ] H₂`，有限状态集合 `{x_i}` 经 `U` 变换后的内积 Gram 矩阵 `⟨U x_i, U x_j⟩ = ⟨x_i, x_j⟩` 逐项严格相等，证明响应核 Gram 谱是跨载体唯一可识别的不变量。
-  3. 追加 `import ReSymbol.Equations.B2OperatorField` 到 `proof/ReSymbol.lean`，附 `example` 与 `#print axioms`。
-- **Step P12.2 — 符号与反演脚本**（`proof/equations/B2_operator_field/`）
-  - `symbolic_check.py`：SymPy 验证正交基底变换下的 Galerkin 协变性与 Gram 矩阵不变性。
-  - `inverse_id.py`：实现 `generate_benchmark_dataset(seed=42)`（变实体数 $N \in \{4, 8, 12\}$ 带噪局部帽函数/核场演化轨迹）与 `fit_and_rollout(dataset)`（自适应提取活跃基支撑并拟合稀疏 Galerkin 转移算子）；验证 Gram 矩阵重构误差 `< 0.05`、同族 `in_family_rollout_nrmse < 0.05`；**负对照**：强行压到固定 4 维瓶颈拟合 $N=12$ 场时误差剧增。输出 `id_metrics.json` 与 `summary.md`。
-
-#### 2. P12 硬验收条件
-```powershell
-python d:\Projects\resymbol\proof\core\verify_gate_v2.py --task P12
-```
-
----
-
-### Task P13（Module B-B3）：B3 多势阱吸引子松弛方程与因果读写集反演
-
-**前置依赖**：`P7` 验收通过。
-**独占路径**：`proof/ReSymbol/Equations/B3AttractorRewrite.lean`、`proof/equations/B3_attractor_rewrite/`。
-
-#### 1. 需要执行的操作
-- **Step P13.1 — Lean 形式化**（`proof/ReSymbol/Equations/B3AttractorRewrite.lean`）
-  1. **必证定理 1（`b3_potential_well_contraction`）**：对二值/正交码点附近的一维或二维双势阱梯度松弛迭代（如带步长 `η` 的三次势阱 $x_{n+1} = x_n - \eta \nabla V(x_n)$，其中 $V(x) = \frac{1}{4}(x^2 - 1)^2$），证明存在显式吸引盆半径与步长区间，使盆内任意扰动点经迭代严格向码点 `±1` 单调收缩（从连续动力学解释离散吸引子形成）。
-  2. **必证定理 2（`b3_minimal_write_set_identifiable`）**：给定黑盒状态转移 `T : (E → V) → (E → V)`，定义由观测轨迹诱导的经验变化集 `W_obs = {e | ∃ s, T s e ≠ s e}`，证明 `W_obs` 是任何精确实现 `T` 的 `LocalRewriteOp` 写集 `W` 的最小下界（`W_obs ⊆ W`），从而写集具有唯一可识别的最小支撑。
-  3. 追加 `import ReSymbol.Equations.B3AttractorRewrite` 到 `proof/ReSymbol.lean`，附 `example` 与 `#print axioms`。
-- **Step P13.2 — 符号与反演脚本**（`proof/equations/B3_attractor_rewrite/`）
-  - `symbolic_check.py`：SymPy 验证双势阱 $V(x) = \frac{1}{4}(x^2 - 1)^2$ 的驻点、Hessian 稳定性（`±1` 稳定、`0` 不稳定）及迭代步长稳定域。
-  - `inverse_id.py`：实现 `generate_benchmark_dataset(seed=42)`（带噪多势阱嵌入 + 8 实体局部重写轨迹）与 `fit_and_rollout(dataset)`（自动从轨迹聚类码字、识别最小写集/读集并反演局部查表重写规则）；验证写集精确 F1 `= 1.0`、同族 `in_family_rollout_nrmse < 0.05`；**负对照**：对非局部稠密混洗转移尝试稀疏重写反演时残差暴增。输出 `id_metrics.json` 与 `summary.md`。
-
-#### 2. P13 硬验收条件
-```powershell
-python d:\Projects\resymbol\proof\core\verify_gate_v2.py --task P13
-```
-
----
-
-### Task P14（Module B-B4）：B4 混合自动机 $(C,F,D,G)$ 方程与守卫面反演
-
-**前置依赖**：`P7` 验收通过。
-**独占路径**：`proof/ReSymbol/Equations/B4HybridAutomaton.lean`、`proof/equations/B4_hybrid_automaton/`。
-
-#### 1. 需要执行的操作
-- **Step P14.1 — Lean 形式化**（`proof/ReSymbol/Equations/B4HybridAutomaton.lean`）
-  1. 形式化确定性混合自动机四元组结构 `HybridAutomaton M X U`（流集合 `C`、连续流 `F`、跳变守卫集 `D`、跳变映射 `G`，要求 `C` 与 `D` 互斥覆盖）。
-  2. **必证定理 1（`b4_hybrid_trajectory_unique`）**：在 `C` 与 `D` 互斥覆盖的良定条件下，证明从任意初始混合态 `(m₀, x₀)` 出发的任意长度控制序列存在唯一混合轨迹，且流步保持模态不变、跳变步仅在进入守卫集 `D` 或显式规则修订时触发。
-  3. **必证定理 2（`b4_guard_threshold_identifiable`）**：对分段仿射带跳变 `J ≠ 0` 的一维守卫系统，证明只要两条轨迹在阈值 `θ` 左右以间距 `δ` 夹逼且呈现不连续跳变，任何全局唯一精确拟合该系统的阈值 `θ'` 必须满足 `|θ' - θ| ≤ δ`（证明守卫面边界随采样加密唯一可识别）。
-  4. 追加 `import ReSymbol.Equations.B4HybridAutomaton` 到 `proof/ReSymbol.lean`，附 `example` 与 `#print axioms`。
-- **Step P14.2 — 符号与反演脚本**（`proof/equations/B4_hybrid_automaton/`）
-  - `symbolic_check.py`：SymPy 验证分段仿射混合系统在流步与跳变步交替时的敏感度矩阵（Saltation Matrix 概念简化版）与边界局部可识别性。
-  - `inverse_id.py`：实现 `generate_benchmark_dataset(seed=42)`（带噪双模态分段仿射 + 守卫跳变 + 规则修订轨迹）与 `fit_and_rollout(dataset)`（从带噪轨迹自动拟合守卫阈值 `θ` 与各模态仿射流参数）；验证阈值恢复误差 `< 0.05`、同族 `in_family_rollout_nrmse < 0.05`；**负对照**：用单模态全局仿射模型拟合该混合轨迹时留出误差显著恶化。输出 `id_metrics.json` 与 `summary.md`。
-
-#### 2. P14 硬验收条件
-```powershell
-python d:\Projects\resymbol\proof\core\verify_gate_v2.py --task P14
-```
-
----
-
-### Task P15（Module B-B5）：B5 离散 Mori-Zwanzig / Volterra 记忆核与马尔可夫嵌入
-
-**前置依赖**：`P7` 验收通过。
-**独占路径**：`proof/ReSymbol/Equations/B5MoriZwanzig.lean`、`proof/equations/B5_mori_zwanzig/`。
-
-#### 1. 需要执行的操作
-- **Step P15.1 — Lean 形式化**（`proof/ReSymbol/Equations/B5MoriZwanzig.lean`）
-  1. **必证定理 1（`b5_discrete_mori_zwanzig_identity`）**：对任意向量空间/环上的线性算子 `T` 与幂等投影 `P`（补投影 `Q = 1 - P`），严格证明离散 Dyson / Mori-Zwanzig 投影恒等式（对任意 `n : ℕ`）：
-     $$P T^{n+1} = (P T P)(P T^n) + \sum_{k=0}^{n-1} \big(P T (Q T)^k Q T P\big)(P T^{n-1-k}) + P T (Q T)^n Q$$
-     （精确对应：当前步演化 = 马尔可夫项 + 离散 Volterra 记忆核卷积 + 正交初始残差项！）。
-  2. **必证定理 2（`b5_finite_rank_markov_embedding`）**：证明当记忆核具有有限秩几何衰减形态 $K(j) = c \cdot \lambda^j$（或有限个模态之和）时，通过引入有限维辅助变量 `m_t`，原非马尔可夫 Volterra 递推方程严格等价于增广状态 `(s_t, m_t)` 上的**闭合一阶马尔可夫递推方程组**（与一期 `b5_minimal_memory_restoration` 遥相呼应）。
-  3. 追加 `import ReSymbol.Equations.B5MoriZwanzig` 到 `proof/ReSymbol.lean`，附具体 `2×2` 块矩阵实例化 `example` 与 `#print axioms`。
-- **Step P15.2 — 符号与反演脚本**（`proof/equations/B5_mori_zwanzig/`）
-  - `symbolic_check.py`：SymPy 在具体 `3×3` 块矩阵上直接展开验证离散 Mori-Zwanzig 恒等式到 `n = 6`，并验证 `P T Q = 0` 时记忆核自动归零（退化回马尔可夫闭合，负对照）。
-  - `inverse_id.py`：实现 `generate_benchmark_dataset(seed=42)`（带隐变量投影生成的带噪非马尔可夫 Volterra 记忆轨迹）与 `fit_and_rollout(dataset)`（拟合马尔可夫项 + 有限滞后/低秩 Volterra 记忆核）；验证记忆核权重恢复误差 `< 0.05`、同族 `in_family_rollout_nrmse < 0.05`；**负对照**：截断记忆核仅留 1 步马尔可夫项时多步滚动误差暴增。输出 `id_metrics.json` 与 `summary.md`。
-
-#### 2. P15 硬验收条件
-```powershell
-python d:\Projects\resymbol\proof\core\verify_gate_v2.py --task P15
-```
-
----
-
-### Task P16：5×5 跨方程错配反演仲裁、全量回归验收与工程对接指南
-
-**前置依赖**：`P7`–`P15` 全部标记 `[x]` 且通过各自门控。
-**独占路径**：`proof/core/verify_equation_mismatch.py`、`proof/equations_and_interface_guide.md`。
-
-#### 1. 需要执行的操作
-1. **编写并运行 `proof/core/verify_equation_mismatch.py`**：
-   - 自动导入 `P11`–`P15` 各自的 `generate_benchmark_dataset` 与 `fit_and_rollout`；
-   - 运行完整的 **5×5 交叉反演矩阵**（行 = 真实轨迹来源 `B1`–`B5`，列 = 反演使用的候选控制方程 `B1`–`B5`），记录每个 `(true_branch, model_branch)` 的留出多步滚动 `nrmse`；
-   - **硬断言**：
-     - 对角线（真方程拟合真轨迹）全部满足 `nrmse < 0.05`；
-     - 对每一行 `i`，真方程 `i` 的误差**严格小于**任意非对角错配方程（或对可包含特例如 B2 包含 B1、B5 包含无记忆情形，必须满足**奥卡姆复杂度惩罚后的 BIC/AIC 或专用结构残差判据严格胜出**，并在脚本中明确写出统一的、不依赖分支 ID 的选择判据！）；
-     - 内置负对照：打乱轨迹时间顺序或注入错误标签时，反演匹配失败。
-2. **撰写精简工程对接指南 `proof/equations_and_interface_guide.md`（≤ 3 页）**：
-   - 汇总 **Phase 1 接口去混叠操作规程**（跃迁边界检测 → 伪 B5 排雷 → 2×2 多因子拆分）；
-   - 汇总 **5 套标准动力学方程族对照表 + 5×5 实测错配反演矩阵**；
-   - 汇总 **B5 因果光锥省略与 Selector 盈亏阈值查表**，直接交给 `experiment/` Phase 1–3 调用。
-3. **执行一二期全量回归验收**，更新本文档状态总账。
-
-#### 2. P16 硬验收条件
-```powershell
-$env:Path += ";$env:USERPROFILE\.elan\bin"
-python d:\Projects\resymbol\proof\core\verify_gate.py --all
-python d:\Projects\resymbol\proof\core\verify_gate_v2.py --all
-python d:\Projects\resymbol\proof\core\verify_equation_mismatch.py
-```
-- 三条命令均退出码 `0`；
-- 整个 `proof/ReSymbol/` 下零 `sorry`、零 `admit`、零自定义 `axiom`、零 `opaque`；
-- 5×5 跨方程反演仲裁 5/5 行正确锁定真控制方程。
-
----
-
-## 四、跨会话派发二期 Agent 的标准指令模板
-
-在新会话中派发 `P7`–`P16` 任意子任务时，直接复制以下指令（替换 `<TaskID>`）：
-
-```text
-请先完整阅读 d:\Projects\resymbol\proof\EXECUTION_PLAN_V2.md，严格按照全局铁律与验收条件执行 Task <TaskID>。
-要求：
-1. 严禁跳过任何必证 Lean 定理、非空 example、负对照检验或 schema 校验；严禁使用 sorry/admit/自定义 axiom/opaque；严禁运行 lake update。
-2. Python 仿真严禁使用外部 if/else 绕过历史输入短路，方程反演严禁透传真值参数。
-3. 仅修改 Task <TaskID> 规定的独占路径（以及在 proof/ReSymbol.lean 追加单行 import），不得破坏一期门控。
-4. 完成后必须亲自运行 verify_gate_v2.py --task <TaskID>（P7/P16 还需同时跑一期 verify_gate.py --all），在回复中贴出真实退出码、#print axioms 审计输出与关键实测指标，全过后再将 EXECUTION_PLAN_V2.md 状态总账中 Task <TaskID> 改为 [x]。
-```
+`--task P16` 检查八项先决验收及完整集成挑战。`--all` 从冻结的输入配置重建一二期全部所需证据。实现时避免两个入口互相递归。仅在本项全部命令成功后，把总账的对应标记改为 `[x]`，附运行标识、真实退出码、公理清单、指标文件位置及科学判词。对照未按预期工作、泄漏、缺少证据或未完成集成均须保留待验状态。

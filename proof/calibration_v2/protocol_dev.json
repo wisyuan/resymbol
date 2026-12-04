@@ -1,0 +1,638 @@
+{
+  "schema_version": "2.0.0",
+  "protocol_hash": "ab1f006b2e354eceb52d727836a05594d628c47ceb03c64ff90681210c9b73b3",
+  "run_id": "f45d99a012c04249be8e8fdd179bb0db",
+  "split": "calibration only; disjoint draws for development fitting and probes",
+  "unit": "one independent world, keeping all factorial arms together",
+  "rate_acceptance": "frozen point rates; Wilson intervals report sampling uncertainty",
+  "sensor_bound": 0.0001,
+  "settings": {
+    "absolute_nrmse": 0.05,
+    "separation": 0.02,
+    "equivalence": 0.01,
+    "confidence": 0.95,
+    "bootstrap_replicates": 4096,
+    "bootstrap_seed": 60493,
+    "unit": "paired world; resample all trajectories of a drawn world jointly, recompute root after averaging",
+    "multiplicity": "Bonferroni within row over all ten candidate pairs using two-sided percentile intervals. Report ordinary paired 95% intervals as well.",
+    "basis": "Synthetic low-noise controls use bounded sensor error of 0.0001 in unit-scale coordinates. Margins fixed before test, checked by P7 deterministic development fixtures."
+  },
+  "acceptance": {
+    "matrix_cells": 25,
+    "min_worlds_per_test_seed": 32,
+    "min_positive_identification_rate": 0.95,
+    "min_equivalent_member_coverage": 1,
+    "max_equivalent_false_singletons": 0,
+    "min_inconclusive_rate_insufficient": 0.95,
+    "min_true_history_collision_recall": 0.95,
+    "max_false_exclusions_certified": 0,
+    "must_run_all_groups": true,
+    "order": [
+      "seal all predictions",
+      "score with held-out targets",
+      "seal decisions and witnesses",
+      "open private origin labels"
+    ],
+    "verdicts": [
+      "identified",
+      "observationally_equivalent",
+      "inconclusive",
+      "mixed",
+      "out_of_family"
+    ],
+    "tie_policy": "A confidence interval crossing zero alone is inconclusive. A fitted winner cannot exclude a family. Report witnessed equivalence blocks, unresolved competitors and certified exclusions separately."
+  },
+  "seeds": {
+    "42": {
+      "parity": {
+        "b3_nrmse": 5.779492001322292e-05,
+        "n_worlds": 64,
+        "arms_per_world": 8,
+        "horizon": 8,
+        "coordinates": 8,
+        "family_nrmse_lower_bound": 0.06248783142078577,
+        "family_lower_bound_minus_b3": {
+          "ordinary": [
+            0.0624293282239298,
+            0.06243078004233167
+          ],
+          "adjusted_10_pairs": [
+            0.06242905661462323,
+            0.062431113602101504
+          ]
+        }
+      },
+      "twins": {
+        "shared_noise_max_response_gap": 1.6653345369377348e-16,
+        "nrmse_lag": 0.00013628462191771126,
+        "nrmse_companion": 0.00013628462191771215,
+        "gap": {
+          "ordinary": [
+            -8.565197162635485e-18,
+            9.964495591499589e-18
+          ],
+          "adjusted_10_pairs": [
+            -1.273429332902115e-17,
+            1.378495299679543e-17
+          ]
+        },
+        "identity": {
+          "kind": "state_transform",
+          "domain": "all scalar initial pairs, no forcing, common additive sensor law",
+          "statement": "The initialization intertwines transitions and preserves the scalar output; induction couples every noiseless step and then every common-noise observation."
+        },
+        "source_swap_nrmse": 0.00013628462191771635,
+        "decision": {
+          "verdict": "observationally_equivalent",
+          "benchmark_winner": null,
+          "compatible": [
+            "B1",
+            "B5"
+          ],
+          "equivalence_blocks": [
+            {
+              "members": [
+                "B1",
+                "B5"
+              ],
+              "evidence": {
+                "kind": "state_transform",
+                "domain": "all scalar initial pairs, no forcing, common additive sensor law",
+                "statement": "The initialization intertwines transitions and preserves the scalar output; induction couples every noiseless step and then every common-noise observation."
+              }
+            }
+          ],
+          "unresolved": [],
+          "excluded": {},
+          "segments": null
+        },
+        "both_members_precise_by_world": {
+          "count": 64,
+          "worlds": 64,
+          "rate": 1.0,
+          "wilson95": [
+            0.9433759402071946,
+            1.0
+          ]
+        },
+        "perturbed_coefficient_rejected": true
+      },
+      "wrong_controls": {
+        "correct_nrmse": 0.00010666906077124075,
+        "mismatched_nrmse": 1.146518639940698,
+        "paired_gap": {
+          "ordinary": [
+            0.9223799215412706,
+            1.3668346931825903
+          ],
+          "adjusted_10_pairs": [
+            0.8384869201430613,
+            1.4963469363240518
+          ]
+        }
+      },
+      "coverage": {
+        "separable": {
+          "count": 64,
+          "worlds": 64,
+          "rate": 1.0,
+          "wilson95": [
+            0.9433759402071946,
+            1.0
+          ]
+        },
+        "hidden_prefix_collision": {
+          "count": 64,
+          "worlds": 64,
+          "rate": 1.0,
+          "wilson95": [
+            0.9433759402071946,
+            1.0
+          ]
+        },
+        "visible_lag_resolves": {
+          "count": 64,
+          "worlds": 64,
+          "rate": 1.0,
+          "wilson95": [
+            0.9433759402071946,
+            1.0
+          ]
+        },
+        "rare_trigger_missing": {
+          "count": 64,
+          "worlds": 64,
+          "rate": 1.0,
+          "wilson95": [
+            0.9433759402071946,
+            1.0
+          ]
+        },
+        "smooth_guard_ambiguous": {
+          "count": 64,
+          "worlds": 64,
+          "rate": 1.0,
+          "wilson95": [
+            0.9433759402071946,
+            1.0
+          ]
+        },
+        "mixed_localized": {
+          "count": 64,
+          "worlds": 64,
+          "rate": 1.0,
+          "wilson95": [
+            0.9433759402071946,
+            1.0
+          ]
+        },
+        "outside_excluded": {
+          "count": 64,
+          "worlds": 64,
+          "rate": 1.0,
+          "wilson95": [
+            0.9433759402071946,
+            1.0
+          ]
+        }
+      },
+      "min_world_parity_contrast": 1.999897720762482,
+      "min_world_outside_writes": 8,
+      "mixed_segments": {
+        "0": [
+          "B3"
+        ],
+        "4": [
+          "B1",
+          "B4",
+          "B5"
+        ]
+      },
+      "dense_linear_positive_control": {
+        "0": [
+          "B3"
+        ],
+        "4": [
+          "B1",
+          "B2",
+          "B4",
+          "B5"
+        ]
+      },
+      "smooth_gap_sequence": [
+        0.5,
+        0.25,
+        0.125,
+        0.0625
+      ],
+      "smooth_ideal_discrepancy": [
+        2.0611536181902037e-09,
+        4.5397868702434395e-05,
+        0.0066928509242848554,
+        0.07585818002124355
+      ],
+      "mutations_rejected": [
+        "missing arm",
+        "unmatched lags",
+        "unmatched actions",
+        "absent segment",
+        "identity substituted for dense segment",
+        "identity substituted for square response"
+      ]
+    },
+    "1729": {
+      "parity": {
+        "b3_nrmse": 5.7585869573351685e-05,
+        "n_worlds": 64,
+        "arms_per_world": 8,
+        "horizon": 8,
+        "coordinates": 8,
+        "family_nrmse_lower_bound": 0.06248750863473513,
+        "family_lower_bound_minus_b3": {
+          "ordinary": [
+            0.06242922347498694,
+            0.06243062698156918
+          ],
+          "adjusted_10_pairs": [
+            0.06242900267649517,
+            0.06243097435184948
+          ]
+        }
+      },
+      "twins": {
+        "shared_noise_max_response_gap": 2.220446049250313e-16,
+        "nrmse_lag": 0.00013418367559938225,
+        "nrmse_companion": 0.00013418367559938155,
+        "gap": {
+          "ordinary": [
+            -1.870248747537495e-17,
+            1.876347384757726e-17
+          ],
+          "adjusted_10_pairs": [
+            -2.587550128590326e-17,
+            2.845658008277664e-17
+          ]
+        },
+        "identity": {
+          "kind": "state_transform",
+          "domain": "all scalar initial pairs, no forcing, common additive sensor law",
+          "statement": "The initialization intertwines transitions and preserves the scalar output; induction couples every noiseless step and then every common-noise observation."
+        },
+        "source_swap_nrmse": 0.00013418367559938106,
+        "decision": {
+          "verdict": "observationally_equivalent",
+          "benchmark_winner": null,
+          "compatible": [
+            "B1",
+            "B5"
+          ],
+          "equivalence_blocks": [
+            {
+              "members": [
+                "B1",
+                "B5"
+              ],
+              "evidence": {
+                "kind": "state_transform",
+                "domain": "all scalar initial pairs, no forcing, common additive sensor law",
+                "statement": "The initialization intertwines transitions and preserves the scalar output; induction couples every noiseless step and then every common-noise observation."
+              }
+            }
+          ],
+          "unresolved": [],
+          "excluded": {},
+          "segments": null
+        },
+        "both_members_precise_by_world": {
+          "count": 64,
+          "worlds": 64,
+          "rate": 1.0,
+          "wilson95": [
+            0.9433759402071946,
+            1.0
+          ]
+        },
+        "perturbed_coefficient_rejected": true
+      },
+      "wrong_controls": {
+        "correct_nrmse": 0.00010049332766509941,
+        "mismatched_nrmse": 1.1293085543753623,
+        "paired_gap": {
+          "ordinary": [
+            0.8125419707317408,
+            1.483180589082587
+          ],
+          "adjusted_10_pairs": [
+            0.7376237293568347,
+            1.6371338928758172
+          ]
+        }
+      },
+      "coverage": {
+        "separable": {
+          "count": 64,
+          "worlds": 64,
+          "rate": 1.0,
+          "wilson95": [
+            0.9433759402071946,
+            1.0
+          ]
+        },
+        "hidden_prefix_collision": {
+          "count": 64,
+          "worlds": 64,
+          "rate": 1.0,
+          "wilson95": [
+            0.9433759402071946,
+            1.0
+          ]
+        },
+        "visible_lag_resolves": {
+          "count": 64,
+          "worlds": 64,
+          "rate": 1.0,
+          "wilson95": [
+            0.9433759402071946,
+            1.0
+          ]
+        },
+        "rare_trigger_missing": {
+          "count": 64,
+          "worlds": 64,
+          "rate": 1.0,
+          "wilson95": [
+            0.9433759402071946,
+            1.0
+          ]
+        },
+        "smooth_guard_ambiguous": {
+          "count": 64,
+          "worlds": 64,
+          "rate": 1.0,
+          "wilson95": [
+            0.9433759402071946,
+            1.0
+          ]
+        },
+        "mixed_localized": {
+          "count": 64,
+          "worlds": 64,
+          "rate": 1.0,
+          "wilson95": [
+            0.9433759402071946,
+            1.0
+          ]
+        },
+        "outside_excluded": {
+          "count": 64,
+          "worlds": 64,
+          "rate": 1.0,
+          "wilson95": [
+            0.9433759402071946,
+            1.0
+          ]
+        }
+      },
+      "min_world_parity_contrast": 1.9998895743151175,
+      "min_world_outside_writes": 8,
+      "mixed_segments": {
+        "0": [
+          "B3"
+        ],
+        "4": [
+          "B1",
+          "B4",
+          "B5"
+        ]
+      },
+      "dense_linear_positive_control": {
+        "0": [
+          "B3"
+        ],
+        "4": [
+          "B1",
+          "B2",
+          "B4",
+          "B5"
+        ]
+      },
+      "smooth_gap_sequence": [
+        0.5,
+        0.25,
+        0.125,
+        0.0625
+      ],
+      "smooth_ideal_discrepancy": [
+        2.0611536181902037e-09,
+        4.5397868702434395e-05,
+        0.0066928509242848554,
+        0.07585818002124355
+      ],
+      "mutations_rejected": [
+        "missing arm",
+        "unmatched lags",
+        "unmatched actions",
+        "absent segment",
+        "identity substituted for dense segment",
+        "identity substituted for square response"
+      ]
+    },
+    "65537": {
+      "parity": {
+        "b3_nrmse": 5.7860038856527464e-05,
+        "n_worlds": 64,
+        "arms_per_world": 8,
+        "horizon": 8,
+        "coordinates": 8,
+        "family_nrmse_lower_bound": 0.06248695156786343,
+        "family_lower_bound_minus_b3": {
+          "ordinary": [
+            0.06242848409784979,
+            0.062429710956363856
+          ],
+          "adjusted_10_pairs": [
+            0.062428242287553636,
+            0.06242997979359225
+          ]
+        }
+      },
+      "twins": {
+        "shared_noise_max_response_gap": 2.220446049250313e-16,
+        "nrmse_lag": 0.00013853078511857057,
+        "nrmse_companion": 0.00013853078511856653,
+        "gap": {
+          "ordinary": [
+            -1.9566461081574332e-17,
+            1.1329912702473521e-17
+          ],
+          "adjusted_10_pairs": [
+            -2.6916674184668253e-17,
+            1.8466334689680475e-17
+          ]
+        },
+        "identity": {
+          "kind": "state_transform",
+          "domain": "all scalar initial pairs, no forcing, common additive sensor law",
+          "statement": "The initialization intertwines transitions and preserves the scalar output; induction couples every noiseless step and then every common-noise observation."
+        },
+        "source_swap_nrmse": 0.00013853078511857653,
+        "decision": {
+          "verdict": "observationally_equivalent",
+          "benchmark_winner": null,
+          "compatible": [
+            "B1",
+            "B5"
+          ],
+          "equivalence_blocks": [
+            {
+              "members": [
+                "B1",
+                "B5"
+              ],
+              "evidence": {
+                "kind": "state_transform",
+                "domain": "all scalar initial pairs, no forcing, common additive sensor law",
+                "statement": "The initialization intertwines transitions and preserves the scalar output; induction couples every noiseless step and then every common-noise observation."
+              }
+            }
+          ],
+          "unresolved": [],
+          "excluded": {},
+          "segments": null
+        },
+        "both_members_precise_by_world": {
+          "count": 64,
+          "worlds": 64,
+          "rate": 1.0,
+          "wilson95": [
+            0.9433759402071946,
+            1.0
+          ]
+        },
+        "perturbed_coefficient_rejected": true
+      },
+      "wrong_controls": {
+        "correct_nrmse": 9.885250161584692e-05,
+        "mismatched_nrmse": 0.9137532604549867,
+        "paired_gap": {
+          "ordinary": [
+            0.6900397927110734,
+            1.1291050311477706
+          ],
+          "adjusted_10_pairs": [
+            0.6038524522282711,
+            1.2275875089902848
+          ]
+        }
+      },
+      "coverage": {
+        "separable": {
+          "count": 64,
+          "worlds": 64,
+          "rate": 1.0,
+          "wilson95": [
+            0.9433759402071946,
+            1.0
+          ]
+        },
+        "hidden_prefix_collision": {
+          "count": 64,
+          "worlds": 64,
+          "rate": 1.0,
+          "wilson95": [
+            0.9433759402071946,
+            1.0
+          ]
+        },
+        "visible_lag_resolves": {
+          "count": 64,
+          "worlds": 64,
+          "rate": 1.0,
+          "wilson95": [
+            0.9433759402071946,
+            1.0
+          ]
+        },
+        "rare_trigger_missing": {
+          "count": 64,
+          "worlds": 64,
+          "rate": 1.0,
+          "wilson95": [
+            0.9433759402071946,
+            1.0
+          ]
+        },
+        "smooth_guard_ambiguous": {
+          "count": 64,
+          "worlds": 64,
+          "rate": 1.0,
+          "wilson95": [
+            0.9433759402071946,
+            1.0
+          ]
+        },
+        "mixed_localized": {
+          "count": 64,
+          "worlds": 64,
+          "rate": 1.0,
+          "wilson95": [
+            0.9433759402071946,
+            1.0
+          ]
+        },
+        "outside_excluded": {
+          "count": 64,
+          "worlds": 64,
+          "rate": 1.0,
+          "wilson95": [
+            0.9433759402071946,
+            1.0
+          ]
+        }
+      },
+      "min_world_parity_contrast": 1.9998783414524621,
+      "min_world_outside_writes": 8,
+      "mixed_segments": {
+        "0": [
+          "B3"
+        ],
+        "4": [
+          "B1",
+          "B4",
+          "B5"
+        ]
+      },
+      "dense_linear_positive_control": {
+        "0": [
+          "B3"
+        ],
+        "4": [
+          "B1",
+          "B2",
+          "B4",
+          "B5"
+        ]
+      },
+      "smooth_gap_sequence": [
+        0.5,
+        0.25,
+        0.125,
+        0.0625
+      ],
+      "smooth_ideal_discrepancy": [
+        2.0611536181902037e-09,
+        4.5397868702434395e-05,
+        0.0066928509242848554,
+        0.07585818002124355
+      ],
+      "mutations_rejected": [
+        "missing arm",
+        "unmatched lags",
+        "unmatched actions",
+        "absent segment",
+        "identity substituted for dense segment",
+        "identity substituted for square response"
+      ]
+    }
+  }
+}

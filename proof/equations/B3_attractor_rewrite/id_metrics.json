@@ -1,0 +1,1087 @@
+{
+  "parameter_recovery_err": 2.459543410049392e-06,
+  "parameter_identifiable": true,
+  "write_f1": 1.0,
+  "semantic_read_f1": 1.0,
+  "input_coverage": {
+    "0": 1.0,
+    "1": 1.0
+  },
+  "unknown_edges_at_full_coverage": [],
+  "efficiency_gain": 0.6666666666666667,
+  "efficiency": {
+    "baseline_ops": 24,
+    "model_ops": 8,
+    "baseline_bytes": 4096,
+    "model_bytes": 140
+  },
+  "negative_controls": {
+    "nonidentifiability": [
+      {
+        "expected": "missing-trigger leaves the write/edge unresolved; a paired trigger reveals both",
+        "measured": {
+          "partial": {
+            "writes": [],
+            "joint_reads": [],
+            "read_edges": [],
+            "covered_inputs": 128,
+            "possible_binary_inputs": 256,
+            "table_observations": [
+              128
+            ],
+            "training_bit_errors": 0,
+            "support_status": "lower_bound"
+          },
+          "after_intervention": {
+            "writes": [
+              1
+            ],
+            "joint_reads": [
+              0,
+              1
+            ],
+            "read_edges": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "covered_inputs": 256,
+            "possible_binary_inputs": 256,
+            "table_observations": [
+              64,
+              64,
+              64,
+              64
+            ],
+            "training_bit_errors": 0,
+            "support_status": "identified"
+          }
+        },
+        "passed": true
+      },
+      {
+        "expected": "correlated proxies give no single-coordinate witness",
+        "measured": {
+          "writes": [
+            3
+          ],
+          "joint_reads": [
+            0
+          ],
+          "read_edges": [],
+          "covered_inputs": 128,
+          "possible_binary_inputs": 256,
+          "table_observations": [
+            64,
+            64
+          ],
+          "training_bit_errors": 0,
+          "support_status": "lower_bound"
+        },
+        "passed": true
+      }
+    ],
+    "mismatch": [
+      {
+        "expected": "two-write model misses at least six dense complements",
+        "measured": 0.8660254037844386,
+        "passed": true
+      }
+    ],
+    "protocol_failure": [
+      {
+        "expected": "public request rejects test_y",
+        "measured": "ValueError",
+        "passed": true
+      }
+    ]
+  },
+  "schema_version": "2.0.0",
+  "run_id": "03f356e195a042dd830b9ca321efbf93",
+  "protocol_hash": "ab1f006b2e354eceb52d727836a05594d628c47ceb03c64ff90681210c9b73b3",
+  "seed": 42,
+  "branch_id": "B3",
+  "prediction_ref": "predictions.npz",
+  "split_summary": {
+    "train": {
+      "worlds": 256,
+      "trajectories": 512,
+      "world_keys_sha256": "d6ae361dda63ceb26db976bbe6d48ecabb355bff53075d369a112030d0d0adfa"
+    },
+    "calibration": {
+      "worlds": 64,
+      "trajectories": 64,
+      "world_keys_sha256": "67f6d5ee19ef4e07c5552dec4db4bc35faa847ff3f6ee46372cee108c4a8df09"
+    },
+    "test": {
+      "worlds": 32,
+      "trajectories": 32,
+      "world_keys_sha256": "4da7c1260ba7a0a1500d77d406abd920ef078f8b0cf42f075ec920639436f584"
+    }
+  },
+  "in_family_rollout_nrmse": 7.729547916471684e-05,
+  "scores": {
+    "nrmse": 7.607277234919968e-05,
+    "trajectory_mse": [
+      4.40051589199877e-09,
+      5.845418812051034e-09,
+      4.964028914744394e-09,
+      6.231824241758568e-09,
+      7.483105277498542e-09,
+      6.395588602779588e-09,
+      6.8569381841821775e-09,
+      6.295204776890153e-09,
+      5.64783652394574e-09,
+      5.283922734164421e-09,
+      4.747785641558879e-09,
+      4.33253911904432e-09,
+      4.603644972182747e-09,
+      5.943373667800202e-09,
+      6.1773868168973e-09,
+      5.80962627345347e-09,
+      5.680066545459224e-09,
+      5.6962878428576256e-09,
+      5.606890499745586e-09,
+      6.692990036136278e-09,
+      6.2819484605847195e-09,
+      6.287606080254264e-09,
+      7.624045851305013e-09,
+      6.8962997761535995e-09,
+      6.09776729501366e-09,
+      5.17568737710382e-09,
+      4.959899892159126e-09,
+      5.565809455818653e-09,
+      5.250067485335432e-09,
+      5.686444117389214e-09,
+      5.9714931476993644e-09,
+      4.694089858615222e-09
+    ],
+    "step_rmse": [
+      8.044372419561934e-05,
+      7.596514744228539e-05,
+      7.033603727452206e-05,
+      7.97231312684421e-05,
+      7.738753484965146e-05,
+      7.376738688634174e-05,
+      7.707517903869248e-05,
+      7.335298367507823e-05
+    ],
+    "missing_fraction": 0.0,
+    "uncovered_trajectories": 0,
+    "world_rows": 32,
+    "prediction_sha256": "a5243ee0ac81c1e201fae6d0face3aa6f4440acd7f783a156a78f20ec31ad716"
+  },
+  "identified_structure": {
+    "rules": {
+      "0": {
+        "writes": [
+          3
+        ],
+        "joint_reads": [
+          0,
+          1,
+          2
+        ],
+        "read_edges": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "covered_inputs": 256,
+        "possible_binary_inputs": 256,
+        "table_observations": [
+          282,
+          294,
+          271,
+          287,
+          292,
+          287,
+          295,
+          275
+        ],
+        "training_bit_errors": 0,
+        "support_status": "identified"
+      },
+      "1": {
+        "writes": [
+          5
+        ],
+        "joint_reads": [
+          4,
+          5
+        ],
+        "read_edges": [
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        "covered_inputs": 256,
+        "possible_binary_inputs": 256,
+        "table_observations": [
+          612,
+          578,
+          562,
+          573
+        ],
+        "training_bit_errors": 0,
+        "support_status": "identified"
+      }
+    },
+    "code_low": [
+      -0.9999995427343626,
+      -0.9999995144700193,
+      -0.9999998926949762,
+      -0.9999996672886915,
+      -1.0000002892368778,
+      -0.9999992271328849,
+      -0.9999984412517201,
+      -1.00000245954341
+    ],
+    "code_high": [
+      0.9999995188837855,
+      0.9999993841925596,
+      1.000001040445996,
+      0.999999362212669,
+      0.999998505653184,
+      1.0000003946828282,
+      1.0000006244524535,
+      1.0000016177578872
+    ]
+  },
+  "seeds": [
+    42,
+    1729,
+    65537
+  ],
+  "seed_results": [
+    {
+      "parameter_recovery_err": 2.459543410049392e-06,
+      "parameter_identifiable": true,
+      "write_f1": 1.0,
+      "semantic_read_f1": 1.0,
+      "input_coverage": {
+        "0": 1.0,
+        "1": 1.0
+      },
+      "unknown_edges_at_full_coverage": [],
+      "efficiency_gain": 0.6666666666666667,
+      "efficiency": {
+        "baseline_ops": 24,
+        "model_ops": 8,
+        "baseline_bytes": 4096,
+        "model_bytes": 140
+      },
+      "negative_controls": {
+        "nonidentifiability": [
+          {
+            "expected": "missing-trigger leaves the write/edge unresolved; a paired trigger reveals both",
+            "measured": {
+              "partial": {
+                "writes": [],
+                "joint_reads": [],
+                "read_edges": [],
+                "covered_inputs": 128,
+                "possible_binary_inputs": 256,
+                "table_observations": [
+                  128
+                ],
+                "training_bit_errors": 0,
+                "support_status": "lower_bound"
+              },
+              "after_intervention": {
+                "writes": [
+                  1
+                ],
+                "joint_reads": [
+                  0,
+                  1
+                ],
+                "read_edges": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "covered_inputs": 256,
+                "possible_binary_inputs": 256,
+                "table_observations": [
+                  64,
+                  64,
+                  64,
+                  64
+                ],
+                "training_bit_errors": 0,
+                "support_status": "identified"
+              }
+            },
+            "passed": true
+          },
+          {
+            "expected": "correlated proxies give no single-coordinate witness",
+            "measured": {
+              "writes": [
+                3
+              ],
+              "joint_reads": [
+                0
+              ],
+              "read_edges": [],
+              "covered_inputs": 128,
+              "possible_binary_inputs": 256,
+              "table_observations": [
+                64,
+                64
+              ],
+              "training_bit_errors": 0,
+              "support_status": "lower_bound"
+            },
+            "passed": true
+          }
+        ],
+        "mismatch": [
+          {
+            "expected": "two-write model misses at least six dense complements",
+            "measured": 0.8660254037844386,
+            "passed": true
+          }
+        ],
+        "protocol_failure": [
+          {
+            "expected": "public request rejects test_y",
+            "measured": "ValueError",
+            "passed": true
+          }
+        ]
+      },
+      "schema_version": "2.0.0",
+      "run_id": "03f356e195a042dd830b9ca321efbf93",
+      "protocol_hash": "ab1f006b2e354eceb52d727836a05594d628c47ceb03c64ff90681210c9b73b3",
+      "seed": 42,
+      "branch_id": "B3",
+      "prediction_ref": "predictions.npz#seed_42",
+      "split_summary": {
+        "train": {
+          "worlds": 256,
+          "trajectories": 512,
+          "world_keys_sha256": "d6ae361dda63ceb26db976bbe6d48ecabb355bff53075d369a112030d0d0adfa"
+        },
+        "calibration": {
+          "worlds": 64,
+          "trajectories": 64,
+          "world_keys_sha256": "67f6d5ee19ef4e07c5552dec4db4bc35faa847ff3f6ee46372cee108c4a8df09"
+        },
+        "test": {
+          "worlds": 32,
+          "trajectories": 32,
+          "world_keys_sha256": "4da7c1260ba7a0a1500d77d406abd920ef078f8b0cf42f075ec920639436f584"
+        }
+      },
+      "in_family_rollout_nrmse": 7.607277234919968e-05,
+      "scores": {
+        "nrmse": 7.607277234919968e-05,
+        "trajectory_mse": [
+          4.40051589199877e-09,
+          5.845418812051034e-09,
+          4.964028914744394e-09,
+          6.231824241758568e-09,
+          7.483105277498542e-09,
+          6.395588602779588e-09,
+          6.8569381841821775e-09,
+          6.295204776890153e-09,
+          5.64783652394574e-09,
+          5.283922734164421e-09,
+          4.747785641558879e-09,
+          4.33253911904432e-09,
+          4.603644972182747e-09,
+          5.943373667800202e-09,
+          6.1773868168973e-09,
+          5.80962627345347e-09,
+          5.680066545459224e-09,
+          5.6962878428576256e-09,
+          5.606890499745586e-09,
+          6.692990036136278e-09,
+          6.2819484605847195e-09,
+          6.287606080254264e-09,
+          7.624045851305013e-09,
+          6.8962997761535995e-09,
+          6.09776729501366e-09,
+          5.17568737710382e-09,
+          4.959899892159126e-09,
+          5.565809455818653e-09,
+          5.250067485335432e-09,
+          5.686444117389214e-09,
+          5.9714931476993644e-09,
+          4.694089858615222e-09
+        ],
+        "step_rmse": [
+          8.044372419561934e-05,
+          7.596514744228539e-05,
+          7.033603727452206e-05,
+          7.97231312684421e-05,
+          7.738753484965146e-05,
+          7.376738688634174e-05,
+          7.707517903869248e-05,
+          7.335298367507823e-05
+        ],
+        "missing_fraction": 0.0,
+        "uncovered_trajectories": 0,
+        "world_rows": 32,
+        "prediction_sha256": "a5243ee0ac81c1e201fae6d0face3aa6f4440acd7f783a156a78f20ec31ad716"
+      },
+      "identified_structure": {
+        "rules": {
+          "0": {
+            "writes": [
+              3
+            ],
+            "joint_reads": [
+              0,
+              1,
+              2
+            ],
+            "read_edges": [
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            "covered_inputs": 256,
+            "possible_binary_inputs": 256,
+            "table_observations": [
+              282,
+              294,
+              271,
+              287,
+              292,
+              287,
+              295,
+              275
+            ],
+            "training_bit_errors": 0,
+            "support_status": "identified"
+          },
+          "1": {
+            "writes": [
+              5
+            ],
+            "joint_reads": [
+              4,
+              5
+            ],
+            "read_edges": [
+              [
+                4,
+                5
+              ],
+              [
+                5,
+                5
+              ]
+            ],
+            "covered_inputs": 256,
+            "possible_binary_inputs": 256,
+            "table_observations": [
+              612,
+              578,
+              562,
+              573
+            ],
+            "training_bit_errors": 0,
+            "support_status": "identified"
+          }
+        },
+        "code_low": [
+          -0.9999995427343626,
+          -0.9999995144700193,
+          -0.9999998926949762,
+          -0.9999996672886915,
+          -1.0000002892368778,
+          -0.9999992271328849,
+          -0.9999984412517201,
+          -1.00000245954341
+        ],
+        "code_high": [
+          0.9999995188837855,
+          0.9999993841925596,
+          1.000001040445996,
+          0.999999362212669,
+          0.999998505653184,
+          1.0000003946828282,
+          1.0000006244524535,
+          1.0000016177578872
+        ]
+      }
+    },
+    {
+      "parameter_recovery_err": 2.2165378196215e-06,
+      "parameter_identifiable": true,
+      "write_f1": 1.0,
+      "semantic_read_f1": 1.0,
+      "input_coverage": {
+        "0": 1.0,
+        "1": 1.0
+      },
+      "unknown_edges_at_full_coverage": [],
+      "efficiency_gain": 0.6666666666666667,
+      "efficiency": {
+        "baseline_ops": 24,
+        "model_ops": 8,
+        "baseline_bytes": 4096,
+        "model_bytes": 140
+      },
+      "negative_controls": {
+        "nonidentifiability": [
+          {
+            "expected": "missing-trigger leaves the write/edge unresolved; a paired trigger reveals both",
+            "measured": {
+              "partial": {
+                "writes": [],
+                "joint_reads": [],
+                "read_edges": [],
+                "covered_inputs": 128,
+                "possible_binary_inputs": 256,
+                "table_observations": [
+                  128
+                ],
+                "training_bit_errors": 0,
+                "support_status": "lower_bound"
+              },
+              "after_intervention": {
+                "writes": [
+                  1
+                ],
+                "joint_reads": [
+                  0,
+                  1
+                ],
+                "read_edges": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "covered_inputs": 256,
+                "possible_binary_inputs": 256,
+                "table_observations": [
+                  64,
+                  64,
+                  64,
+                  64
+                ],
+                "training_bit_errors": 0,
+                "support_status": "identified"
+              }
+            },
+            "passed": true
+          },
+          {
+            "expected": "correlated proxies give no single-coordinate witness",
+            "measured": {
+              "writes": [
+                3
+              ],
+              "joint_reads": [
+                0
+              ],
+              "read_edges": [],
+              "covered_inputs": 128,
+              "possible_binary_inputs": 256,
+              "table_observations": [
+                64,
+                64
+              ],
+              "training_bit_errors": 0,
+              "support_status": "lower_bound"
+            },
+            "passed": true
+          }
+        ],
+        "mismatch": [
+          {
+            "expected": "two-write model misses at least six dense complements",
+            "measured": 0.8660254037844386,
+            "passed": true
+          }
+        ],
+        "protocol_failure": [
+          {
+            "expected": "public request rejects test_y",
+            "measured": "ValueError",
+            "passed": true
+          }
+        ]
+      },
+      "schema_version": "2.0.0",
+      "run_id": "03f356e195a042dd830b9ca321efbf93",
+      "protocol_hash": "ab1f006b2e354eceb52d727836a05594d628c47ceb03c64ff90681210c9b73b3",
+      "seed": 1729,
+      "branch_id": "B3",
+      "prediction_ref": "predictions.npz#seed_1729",
+      "split_summary": {
+        "train": {
+          "worlds": 256,
+          "trajectories": 512,
+          "world_keys_sha256": "afab05b88a2571d88f4d8f79a6052e3d13a131d3cde54d2b224a8184ae7508e8"
+        },
+        "calibration": {
+          "worlds": 64,
+          "trajectories": 64,
+          "world_keys_sha256": "b9dc2a3fb43b650f5431811e358c14cbb5c5435a137517b0224fe248f53a0bb6"
+        },
+        "test": {
+          "worlds": 32,
+          "trajectories": 32,
+          "world_keys_sha256": "116abb62268f3f7f351a23ad98caf8e39b3f0f9d6c5bfe2e7d5c81a428b9f18d"
+        }
+      },
+      "in_family_rollout_nrmse": 7.815196584449175e-05,
+      "scores": {
+        "nrmse": 7.815196584449175e-05,
+        "trajectory_mse": [
+          4.974854280335433e-09,
+          7.713937621581551e-09,
+          5.188926218207395e-09,
+          3.6935149800923848e-09,
+          5.4743238430281146e-09,
+          6.690963037592186e-09,
+          6.9099885905879204e-09,
+          5.294656655443483e-09,
+          6.862861781227848e-09,
+          5.332774503236693e-09,
+          7.1966049284878534e-09,
+          4.017969574704605e-09,
+          7.463609862644432e-09,
+          5.252833427196246e-09,
+          7.35260384088833e-09,
+          7.4066385875825685e-09,
+          7.54528793515129e-09,
+          5.565069870655642e-09,
+          6.0648400076997465e-09,
+          7.506500878804442e-09,
+          6.543891332204915e-09,
+          5.400525029414183e-09,
+          7.436245087271143e-09,
+          6.4188028947432675e-09,
+          4.201610671505893e-09,
+          5.441094515725466e-09,
+          5.6771318229685945e-09,
+          4.301062767061278e-09,
+          5.360688052974926e-09,
+          7.184050350845394e-09,
+          6.470943268027693e-09,
+          7.502546273584456e-09
+        ],
+        "step_rmse": [
+          8.106353000294704e-05,
+          7.977452663234018e-05,
+          7.603105276548498e-05,
+          7.710630157753e-05,
+          7.724793740100747e-05,
+          7.837795702358245e-05,
+          7.769677671286785e-05,
+          7.780313173551227e-05
+        ],
+        "missing_fraction": 0.0,
+        "uncovered_trajectories": 0,
+        "world_rows": 32,
+        "prediction_sha256": "a7302b889bff210930f1c79331817e74a677702f533ff657846245ffd3a96054"
+      },
+      "identified_structure": {
+        "rules": {
+          "0": {
+            "writes": [
+              3
+            ],
+            "joint_reads": [
+              0,
+              1,
+              2
+            ],
+            "read_edges": [
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            "covered_inputs": 256,
+            "possible_binary_inputs": 256,
+            "table_observations": [
+              289,
+              278,
+              289,
+              303,
+              301,
+              292,
+              285,
+              279
+            ],
+            "training_bit_errors": 0,
+            "support_status": "identified"
+          },
+          "1": {
+            "writes": [
+              5
+            ],
+            "joint_reads": [
+              4,
+              5
+            ],
+            "read_edges": [
+              [
+                4,
+                5
+              ],
+              [
+                5,
+                5
+              ]
+            ],
+            "covered_inputs": 256,
+            "possible_binary_inputs": 256,
+            "table_observations": [
+              576,
+              549,
+              618,
+              549
+            ],
+            "training_bit_errors": 0,
+            "support_status": "identified"
+          }
+        },
+        "code_low": [
+          -1.0000007801552422,
+          -0.999999746191421,
+          -0.9999990621157215,
+          -0.9999990079627895,
+          -1.000000348143093,
+          -1.0000009456822538,
+          -0.9999983319207989,
+          -1.0000002827231826
+        ],
+        "code_high": [
+          0.9999989519169935,
+          1.000001243882137,
+          0.9999990041075565,
+          0.999999938200354,
+          1.0000018284872068,
+          0.9999992893210503,
+          0.9999977834621804,
+          0.9999989664811694
+        ]
+      }
+    },
+    {
+      "parameter_recovery_err": 2.0573810093349465e-06,
+      "parameter_identifiable": true,
+      "write_f1": 1.0,
+      "semantic_read_f1": 1.0,
+      "input_coverage": {
+        "0": 1.0,
+        "1": 1.0
+      },
+      "unknown_edges_at_full_coverage": [],
+      "efficiency_gain": 0.6666666666666667,
+      "efficiency": {
+        "baseline_ops": 24,
+        "model_ops": 8,
+        "baseline_bytes": 4096,
+        "model_bytes": 140
+      },
+      "negative_controls": {
+        "nonidentifiability": [
+          {
+            "expected": "missing-trigger leaves the write/edge unresolved; a paired trigger reveals both",
+            "measured": {
+              "partial": {
+                "writes": [],
+                "joint_reads": [],
+                "read_edges": [],
+                "covered_inputs": 128,
+                "possible_binary_inputs": 256,
+                "table_observations": [
+                  128
+                ],
+                "training_bit_errors": 0,
+                "support_status": "lower_bound"
+              },
+              "after_intervention": {
+                "writes": [
+                  1
+                ],
+                "joint_reads": [
+                  0,
+                  1
+                ],
+                "read_edges": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "covered_inputs": 256,
+                "possible_binary_inputs": 256,
+                "table_observations": [
+                  64,
+                  64,
+                  64,
+                  64
+                ],
+                "training_bit_errors": 0,
+                "support_status": "identified"
+              }
+            },
+            "passed": true
+          },
+          {
+            "expected": "correlated proxies give no single-coordinate witness",
+            "measured": {
+              "writes": [
+                3
+              ],
+              "joint_reads": [
+                0
+              ],
+              "read_edges": [],
+              "covered_inputs": 128,
+              "possible_binary_inputs": 256,
+              "table_observations": [
+                64,
+                64
+              ],
+              "training_bit_errors": 0,
+              "support_status": "lower_bound"
+            },
+            "passed": true
+          }
+        ],
+        "mismatch": [
+          {
+            "expected": "two-write model misses at least six dense complements",
+            "measured": 0.8660254037844386,
+            "passed": true
+          }
+        ],
+        "protocol_failure": [
+          {
+            "expected": "public request rejects test_y",
+            "measured": "ValueError",
+            "passed": true
+          }
+        ]
+      },
+      "schema_version": "2.0.0",
+      "run_id": "03f356e195a042dd830b9ca321efbf93",
+      "protocol_hash": "ab1f006b2e354eceb52d727836a05594d628c47ceb03c64ff90681210c9b73b3",
+      "seed": 65537,
+      "branch_id": "B3",
+      "prediction_ref": "predictions.npz#seed_65537",
+      "split_summary": {
+        "train": {
+          "worlds": 256,
+          "trajectories": 512,
+          "world_keys_sha256": "a6c5484bb5f0f1a674e52b3a1fae7d57e79d431990566df2529a3eb2cf3bdbce"
+        },
+        "calibration": {
+          "worlds": 64,
+          "trajectories": 64,
+          "world_keys_sha256": "c1c521fb68ad54b27b3ea63fde76298155fd30b2230f818a1285181880d9a244"
+        },
+        "test": {
+          "worlds": 32,
+          "trajectories": 32,
+          "world_keys_sha256": "d2cddea3ae43b0436e992c5203758bb43a400594298913fddc182e0311732552"
+        }
+      },
+      "in_family_rollout_nrmse": 7.764648633169285e-05,
+      "scores": {
+        "nrmse": 7.764648633169285e-05,
+        "trajectory_mse": [
+          5.546920210900607e-09,
+          6.545051866396002e-09,
+          4.0083008626171614e-09,
+          5.338472285352747e-09,
+          5.082898941090632e-09,
+          7.576153372376276e-09,
+          7.002591677190094e-09,
+          4.7693487423301405e-09,
+          4.098874740964694e-09,
+          5.005538864679472e-09,
+          6.701458461505182e-09,
+          3.729946456519475e-09,
+          6.558918393077528e-09,
+          6.127789873410838e-09,
+          7.24347577553908e-09,
+          5.970342194489779e-09,
+          5.301828610550227e-09,
+          8.726178849977722e-09,
+          4.2028679989043825e-09,
+          8.520625472995073e-09,
+          6.404979169639118e-09,
+          6.530922692589194e-09,
+          6.714881193212925e-09,
+          3.249826795083793e-09,
+          7.8059845452476e-09,
+          6.004004021463052e-09,
+          7.1226286860375406e-09,
+          7.270003497816067e-09,
+          4.797015804304522e-09,
+          6.0948996387383955e-09,
+          8.063187808107882e-09,
+          4.811341365941284e-09
+        ],
+        "step_rmse": [
+          7.396518424750744e-05,
+          8.256006651252629e-05,
+          7.53171986431518e-05,
+          7.586832050464233e-05,
+          7.657574738959114e-05,
+          8.017064481909696e-05,
+          7.833622932013419e-05,
+          7.802805254018322e-05
+        ],
+        "missing_fraction": 0.0,
+        "uncovered_trajectories": 0,
+        "world_rows": 32,
+        "prediction_sha256": "82a0e39738006114fc1b1e52bb1d9b4df83a991e9ddf9146644f5650e75a9203"
+      },
+      "identified_structure": {
+        "rules": {
+          "0": {
+            "writes": [
+              3
+            ],
+            "joint_reads": [
+              0,
+              1,
+              2
+            ],
+            "read_edges": [
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            "covered_inputs": 256,
+            "possible_binary_inputs": 256,
+            "table_observations": [
+              314,
+              291,
+              300,
+              267,
+              309,
+              309,
+              282,
+              282
+            ],
+            "training_bit_errors": 0,
+            "support_status": "identified"
+          },
+          "1": {
+            "writes": [
+              5
+            ],
+            "joint_reads": [
+              4,
+              5
+            ],
+            "read_edges": [
+              [
+                4,
+                5
+              ],
+              [
+                5,
+                5
+              ]
+            ],
+            "covered_inputs": 256,
+            "possible_binary_inputs": 256,
+            "table_observations": [
+              561,
+              566,
+              575,
+              552
+            ],
+            "training_bit_errors": 0,
+            "support_status": "identified"
+          }
+        },
+        "code_low": [
+          -1.0000009540532508,
+          -1.000001797276798,
+          -0.9999994284849608,
+          -1.0000016342615523,
+          -0.9999981718300506,
+          -1.0000006948179623,
+          -0.9999982338549559,
+          -1.0000013295711776
+        ],
+        "code_high": [
+          0.9999990077053305,
+          0.9999996691528968,
+          0.9999996107630061,
+          1.0000009816743678,
+          0.9999994520229308,
+          0.9999979426189907,
+          1.0000010334897929,
+          0.9999994911607052
+        ]
+      }
+    }
+  ]
+}

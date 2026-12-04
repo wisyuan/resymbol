@@ -1,0 +1,1269 @@
+{
+  "parameter_recovery_err": 0.00096732080923808,
+  "parameter_identifiable": true,
+  "empirical_bracket": [
+    0.03374002813570676,
+    0.03832533024581708
+  ],
+  "certified_calibration_bracket": [
+    0.03125,
+    0.0390625
+  ],
+  "measured_jump": 1.1086584702465605,
+  "within_side_bound": 0.00410625,
+  "threshold_truth": 0.037,
+  "affine_arm_max_errors": [
+    7.472404923158926e-06,
+    1.0873305675174194e-05
+  ],
+  "smooth_guard": {
+    "beta": 400,
+    "noise_bound": 0.0001,
+    "levels": [
+      {
+        "gap": 0.4,
+        "noisy_contrast": 1.300041480647308,
+        "hard_contrast": 1.2999999999999998,
+        "smooth_contrast": 1.2999999999999998,
+        "compatible": [
+          "hard",
+          "sigmoid_400"
+        ]
+      },
+      {
+        "gap": 0.2,
+        "noisy_contrast": 1.1498580071548146,
+        "hard_contrast": 1.15,
+        "smooth_contrast": 1.15,
+        "compatible": [
+          "hard",
+          "sigmoid_400"
+        ]
+      },
+      {
+        "gap": 0.1,
+        "noisy_contrast": 1.075076456711018,
+        "hard_contrast": 1.0750000000000002,
+        "smooth_contrast": 1.0749999958776928,
+        "compatible": [
+          "hard",
+          "sigmoid_400"
+        ]
+      },
+      {
+        "gap": 0.05,
+        "noisy_contrast": 1.0376133972857116,
+        "hard_contrast": 1.0375,
+        "smooth_contrast": 1.037409204262595,
+        "compatible": [
+          "hard"
+        ]
+      },
+      {
+        "gap": 0.025,
+        "noisy_contrast": 1.018775918805631,
+        "hard_contrast": 1.0187499999999998,
+        "smooth_contrast": 1.0053642981514304,
+        "compatible": [
+          "hard"
+        ]
+      },
+      {
+        "gap": 0.0125,
+        "noisy_contrast": 1.0094698888473852,
+        "hard_contrast": 1.009375,
+        "smooth_contrast": 0.857658639957513,
+        "compatible": [
+          "hard"
+        ]
+      },
+      {
+        "gap": 0.00625,
+        "noisy_contrast": 1.0047773027417115,
+        "hard_contrast": 1.0046875000000002,
+        "smooth_contrast": 0.5592872223493822,
+        "compatible": [
+          "hard"
+        ]
+      },
+      {
+        "gap": 0.003125,
+        "noisy_contrast": 1.0025376175376894,
+        "hard_contrast": 1.00234375,
+        "smooth_contrast": 0.30505347933210847,
+        "compatible": [
+          "hard"
+        ]
+      },
+      {
+        "gap": 0.0015625,
+        "noisy_contrast": 1.001251330332745,
+        "hard_contrast": 1.0011718749999998,
+        "smooth_contrast": 0.15616260537162352,
+        "compatible": [
+          "hard"
+        ]
+      },
+      {
+        "gap": 0.00078125,
+        "noisy_contrast": 1.0004926807226766,
+        "hard_contrast": 1.0005859375,
+        "smooth_contrast": 0.07855237887536809,
+        "compatible": [
+          "hard"
+        ]
+      },
+      {
+        "gap": 0.000390625,
+        "noisy_contrast": 1.0001961638326653,
+        "hard_contrast": 1.0002929687500002,
+        "smooth_contrast": 0.03933561265418578,
+        "compatible": [
+          "hard"
+        ]
+      },
+      {
+        "gap": 0.0001953125,
+        "noisy_contrast": 1.0002120385740358,
+        "hard_contrast": 1.000146484375,
+        "smooth_contrast": 0.01967525122703201,
+        "compatible": [
+          "hard"
+        ]
+      }
+    ],
+    "coarse_verdict": "inconclusive"
+  },
+  "prefix": 2,
+  "heldout_alternating_worlds": 16,
+  "prospective_rule_toggles": 196,
+  "efficiency": {
+    "baseline_ops": 48,
+    "model_ops": 24,
+    "baseline_bytes": 8,
+    "model_bytes": 8
+  },
+  "efficiency_gain": 0.5,
+  "negative_controls": {
+    "mismatch": [
+      {
+        "expected": "single affine arm exceeds paired margin",
+        "measured": [
+          0.46328761310317346,
+          0.5468246341594684
+        ],
+        "passed": true
+      }
+    ],
+    "nonidentifiability": [
+      {
+        "expected": "unvisited guard remains unresolved",
+        "measured": {
+          "compatible_thresholds": [
+            0.05,
+            0.6
+          ],
+          "observed_split": false,
+          "extra_probe": 0.3
+        },
+        "passed": true
+      },
+      {
+        "expected": "coarse observations fit hard and steep sigmoid",
+        "measured": [
+          "hard",
+          "sigmoid_400"
+        ],
+        "passed": true
+      }
+    ],
+    "protocol_failure": [
+      {
+        "expected": "public request rejects test_y",
+        "measured": "ValueError",
+        "passed": true
+      }
+    ]
+  },
+  "schema_version": "2.0.0",
+  "run_id": "2741781083f446d38b524d4b4c41b8a2",
+  "protocol_hash": "ab1f006b2e354eceb52d727836a05594d628c47ceb03c64ff90681210c9b73b3",
+  "seed": 42,
+  "branch_id": "B4",
+  "prediction_ref": "predictions.npz",
+  "split_summary": {
+    "train": {
+      "worlds": 256,
+      "trajectories": 256,
+      "world_keys_sha256": "01c5eceb966db2fe3d60f1ef05dab88c36a9669cf404693e6ad8eaa2ecb8a05c"
+    },
+    "calibration": {
+      "worlds": 64,
+      "trajectories": 64,
+      "world_keys_sha256": "eb6ee531f52d2ee20a1b1365131ef61d68973dff8ee40c4f9aa6862d1c4ad7d2"
+    },
+    "test": {
+      "worlds": 32,
+      "trajectories": 32,
+      "world_keys_sha256": "19674fe8d07a2c84036b453024bcb8303df9d1d7255427489a2d5c3ae99ce050"
+    }
+  },
+  "in_family_rollout_nrmse": 8.867023216271976e-05,
+  "scores": {
+    "nrmse": 8.449141901201195e-05,
+    "trajectory_mse": [
+      3.74563983145748e-09,
+      1.327240635263643e-08,
+      9.065347172858246e-09,
+      3.0671557285342283e-09,
+      4.4762122798152236e-09,
+      6.9518569971780575e-09,
+      9.672214430592538e-09,
+      5.778936521278747e-09,
+      7.075976308395517e-09,
+      4.264988057320783e-09,
+      1.0220963613441808e-08,
+      6.995087589085788e-09,
+      6.312469943535848e-09,
+      8.099077998607303e-09,
+      9.434672045876015e-09,
+      8.856570877846508e-09,
+      5.348455666927776e-09,
+      6.491784690067102e-09,
+      4.204704846868294e-09,
+      9.986125287777918e-09,
+      6.081179754124697e-09,
+      6.413822554659984e-09,
+      3.836390041184966e-09,
+      6.998600910770578e-09,
+      1.0761982487334052e-08,
+      8.76989447422106e-09,
+      8.64882485148351e-09,
+      6.591774500961729e-09,
+      8.484969338734482e-09,
+      5.52719852087665e-09,
+      7.439696064603186e-09,
+      5.566616634171489e-09
+    ],
+    "step_rmse": [
+      7.999774851080801e-05,
+      9.351884719935111e-05,
+      8.365199928590293e-05,
+      7.953574420918744e-05,
+      9.03364393215992e-05,
+      7.731173557348589e-05,
+      7.962713381254232e-05,
+      9.03500735344739e-05
+    ],
+    "missing_fraction": 0.0,
+    "uncovered_trajectories": 0,
+    "world_rows": 32,
+    "prediction_sha256": "ef5282be8676f4348618eccd5898098adba8291d22f0f30ea39be00d78c42996"
+  },
+  "identified_structure": {
+    "guard_coordinate": 0,
+    "threshold": 0.03603267919076192,
+    "adjacent_training_inputs": [
+      0.03374002813570676,
+      0.03832533024581708
+    ],
+    "guard_supported": true,
+    "actions": [
+      0,
+      1
+    ],
+    "coefficients": {
+      "0.0": [
+        [
+          [
+            0.31999642991300054
+          ],
+          [
+            -0.5500032399040656
+          ]
+        ],
+        [
+          [
+            0.48000747240492314
+          ],
+          [
+            0.5499925872629944
+          ]
+        ]
+      ],
+      "1.0": [
+        [
+          [
+            0.2500051399637142
+          ],
+          [
+            0.5500050841152524
+          ]
+        ],
+        [
+          [
+            0.20001087330567519
+          ],
+          [
+            -0.5500049502723611
+          ]
+        ]
+      ]
+    },
+    "fit": "pooled threshold search with action-specific affine arms"
+  },
+  "seeds": [
+    42,
+    1729,
+    65537
+  ],
+  "seed_results": [
+    {
+      "parameter_recovery_err": 0.00096732080923808,
+      "parameter_identifiable": true,
+      "empirical_bracket": [
+        0.03374002813570676,
+        0.03832533024581708
+      ],
+      "certified_calibration_bracket": [
+        0.03125,
+        0.0390625
+      ],
+      "measured_jump": 1.1086584702465605,
+      "within_side_bound": 0.00410625,
+      "threshold_truth": 0.037,
+      "affine_arm_max_errors": [
+        7.472404923158926e-06,
+        1.0873305675174194e-05
+      ],
+      "smooth_guard": {
+        "beta": 400,
+        "noise_bound": 0.0001,
+        "levels": [
+          {
+            "gap": 0.4,
+            "noisy_contrast": 1.300041480647308,
+            "hard_contrast": 1.2999999999999998,
+            "smooth_contrast": 1.2999999999999998,
+            "compatible": [
+              "hard",
+              "sigmoid_400"
+            ]
+          },
+          {
+            "gap": 0.2,
+            "noisy_contrast": 1.1498580071548146,
+            "hard_contrast": 1.15,
+            "smooth_contrast": 1.15,
+            "compatible": [
+              "hard",
+              "sigmoid_400"
+            ]
+          },
+          {
+            "gap": 0.1,
+            "noisy_contrast": 1.075076456711018,
+            "hard_contrast": 1.0750000000000002,
+            "smooth_contrast": 1.0749999958776928,
+            "compatible": [
+              "hard",
+              "sigmoid_400"
+            ]
+          },
+          {
+            "gap": 0.05,
+            "noisy_contrast": 1.0376133972857116,
+            "hard_contrast": 1.0375,
+            "smooth_contrast": 1.037409204262595,
+            "compatible": [
+              "hard"
+            ]
+          },
+          {
+            "gap": 0.025,
+            "noisy_contrast": 1.018775918805631,
+            "hard_contrast": 1.0187499999999998,
+            "smooth_contrast": 1.0053642981514304,
+            "compatible": [
+              "hard"
+            ]
+          },
+          {
+            "gap": 0.0125,
+            "noisy_contrast": 1.0094698888473852,
+            "hard_contrast": 1.009375,
+            "smooth_contrast": 0.857658639957513,
+            "compatible": [
+              "hard"
+            ]
+          },
+          {
+            "gap": 0.00625,
+            "noisy_contrast": 1.0047773027417115,
+            "hard_contrast": 1.0046875000000002,
+            "smooth_contrast": 0.5592872223493822,
+            "compatible": [
+              "hard"
+            ]
+          },
+          {
+            "gap": 0.003125,
+            "noisy_contrast": 1.0025376175376894,
+            "hard_contrast": 1.00234375,
+            "smooth_contrast": 0.30505347933210847,
+            "compatible": [
+              "hard"
+            ]
+          },
+          {
+            "gap": 0.0015625,
+            "noisy_contrast": 1.001251330332745,
+            "hard_contrast": 1.0011718749999998,
+            "smooth_contrast": 0.15616260537162352,
+            "compatible": [
+              "hard"
+            ]
+          },
+          {
+            "gap": 0.00078125,
+            "noisy_contrast": 1.0004926807226766,
+            "hard_contrast": 1.0005859375,
+            "smooth_contrast": 0.07855237887536809,
+            "compatible": [
+              "hard"
+            ]
+          },
+          {
+            "gap": 0.000390625,
+            "noisy_contrast": 1.0001961638326653,
+            "hard_contrast": 1.0002929687500002,
+            "smooth_contrast": 0.03933561265418578,
+            "compatible": [
+              "hard"
+            ]
+          },
+          {
+            "gap": 0.0001953125,
+            "noisy_contrast": 1.0002120385740358,
+            "hard_contrast": 1.000146484375,
+            "smooth_contrast": 0.01967525122703201,
+            "compatible": [
+              "hard"
+            ]
+          }
+        ],
+        "coarse_verdict": "inconclusive"
+      },
+      "prefix": 2,
+      "heldout_alternating_worlds": 16,
+      "prospective_rule_toggles": 196,
+      "efficiency": {
+        "baseline_ops": 48,
+        "model_ops": 24,
+        "baseline_bytes": 8,
+        "model_bytes": 8
+      },
+      "efficiency_gain": 0.5,
+      "negative_controls": {
+        "mismatch": [
+          {
+            "expected": "single affine arm exceeds paired margin",
+            "measured": [
+              0.46328761310317346,
+              0.5468246341594684
+            ],
+            "passed": true
+          }
+        ],
+        "nonidentifiability": [
+          {
+            "expected": "unvisited guard remains unresolved",
+            "measured": {
+              "compatible_thresholds": [
+                0.05,
+                0.6
+              ],
+              "observed_split": false,
+              "extra_probe": 0.3
+            },
+            "passed": true
+          },
+          {
+            "expected": "coarse observations fit hard and steep sigmoid",
+            "measured": [
+              "hard",
+              "sigmoid_400"
+            ],
+            "passed": true
+          }
+        ],
+        "protocol_failure": [
+          {
+            "expected": "public request rejects test_y",
+            "measured": "ValueError",
+            "passed": true
+          }
+        ]
+      },
+      "schema_version": "2.0.0",
+      "run_id": "2741781083f446d38b524d4b4c41b8a2",
+      "protocol_hash": "ab1f006b2e354eceb52d727836a05594d628c47ceb03c64ff90681210c9b73b3",
+      "seed": 42,
+      "branch_id": "B4",
+      "prediction_ref": "predictions.npz#seed_42",
+      "split_summary": {
+        "train": {
+          "worlds": 256,
+          "trajectories": 256,
+          "world_keys_sha256": "01c5eceb966db2fe3d60f1ef05dab88c36a9669cf404693e6ad8eaa2ecb8a05c"
+        },
+        "calibration": {
+          "worlds": 64,
+          "trajectories": 64,
+          "world_keys_sha256": "eb6ee531f52d2ee20a1b1365131ef61d68973dff8ee40c4f9aa6862d1c4ad7d2"
+        },
+        "test": {
+          "worlds": 32,
+          "trajectories": 32,
+          "world_keys_sha256": "19674fe8d07a2c84036b453024bcb8303df9d1d7255427489a2d5c3ae99ce050"
+        }
+      },
+      "in_family_rollout_nrmse": 8.449141901201195e-05,
+      "scores": {
+        "nrmse": 8.449141901201195e-05,
+        "trajectory_mse": [
+          3.74563983145748e-09,
+          1.327240635263643e-08,
+          9.065347172858246e-09,
+          3.0671557285342283e-09,
+          4.4762122798152236e-09,
+          6.9518569971780575e-09,
+          9.672214430592538e-09,
+          5.778936521278747e-09,
+          7.075976308395517e-09,
+          4.264988057320783e-09,
+          1.0220963613441808e-08,
+          6.995087589085788e-09,
+          6.312469943535848e-09,
+          8.099077998607303e-09,
+          9.434672045876015e-09,
+          8.856570877846508e-09,
+          5.348455666927776e-09,
+          6.491784690067102e-09,
+          4.204704846868294e-09,
+          9.986125287777918e-09,
+          6.081179754124697e-09,
+          6.413822554659984e-09,
+          3.836390041184966e-09,
+          6.998600910770578e-09,
+          1.0761982487334052e-08,
+          8.76989447422106e-09,
+          8.64882485148351e-09,
+          6.591774500961729e-09,
+          8.484969338734482e-09,
+          5.52719852087665e-09,
+          7.439696064603186e-09,
+          5.566616634171489e-09
+        ],
+        "step_rmse": [
+          7.999774851080801e-05,
+          9.351884719935111e-05,
+          8.365199928590293e-05,
+          7.953574420918744e-05,
+          9.03364393215992e-05,
+          7.731173557348589e-05,
+          7.962713381254232e-05,
+          9.03500735344739e-05
+        ],
+        "missing_fraction": 0.0,
+        "uncovered_trajectories": 0,
+        "world_rows": 32,
+        "prediction_sha256": "ef5282be8676f4348618eccd5898098adba8291d22f0f30ea39be00d78c42996"
+      },
+      "identified_structure": {
+        "guard_coordinate": 0,
+        "threshold": 0.03603267919076192,
+        "adjacent_training_inputs": [
+          0.03374002813570676,
+          0.03832533024581708
+        ],
+        "guard_supported": true,
+        "actions": [
+          0,
+          1
+        ],
+        "coefficients": {
+          "0.0": [
+            [
+              [
+                0.31999642991300054
+              ],
+              [
+                -0.5500032399040656
+              ]
+            ],
+            [
+              [
+                0.48000747240492314
+              ],
+              [
+                0.5499925872629944
+              ]
+            ]
+          ],
+          "1.0": [
+            [
+              [
+                0.2500051399637142
+              ],
+              [
+                0.5500050841152524
+              ]
+            ],
+            [
+              [
+                0.20001087330567519
+              ],
+              [
+                -0.5500049502723611
+              ]
+            ]
+          ]
+        },
+        "fit": "pooled threshold search with action-specific affine arms"
+      }
+    },
+    {
+      "parameter_recovery_err": 0.0016573736513522466,
+      "parameter_identifiable": true,
+      "empirical_bracket": [
+        0.022331941649606835,
+        0.054982805653097655
+      ],
+      "certified_calibration_bracket": [
+        0.03125,
+        0.0390625
+      ],
+      "measured_jump": 1.1087704823492226,
+      "within_side_bound": 0.00410625,
+      "threshold_truth": 0.037,
+      "affine_arm_max_errors": [
+        2.339225346148499e-05,
+        2.9717992740457833e-05
+      ],
+      "smooth_guard": {
+        "beta": 400,
+        "noise_bound": 0.0001,
+        "levels": [
+          {
+            "gap": 0.4,
+            "noisy_contrast": 1.2999758622911814,
+            "hard_contrast": 1.2999999999999998,
+            "smooth_contrast": 1.2999999999999998,
+            "compatible": [
+              "hard",
+              "sigmoid_400"
+            ]
+          },
+          {
+            "gap": 0.2,
+            "noisy_contrast": 1.149841359609668,
+            "hard_contrast": 1.15,
+            "smooth_contrast": 1.15,
+            "compatible": [
+              "hard",
+              "sigmoid_400"
+            ]
+          },
+          {
+            "gap": 0.1,
+            "noisy_contrast": 1.0749415906383757,
+            "hard_contrast": 1.0750000000000002,
+            "smooth_contrast": 1.0749999958776928,
+            "compatible": [
+              "hard",
+              "sigmoid_400"
+            ]
+          },
+          {
+            "gap": 0.05,
+            "noisy_contrast": 1.0373327923694746,
+            "hard_contrast": 1.0375,
+            "smooth_contrast": 1.037409204262595,
+            "compatible": [
+              "hard",
+              "sigmoid_400"
+            ]
+          },
+          {
+            "gap": 0.025,
+            "noisy_contrast": 1.0187228706596214,
+            "hard_contrast": 1.0187499999999998,
+            "smooth_contrast": 1.0053642981514304,
+            "compatible": [
+              "hard"
+            ]
+          },
+          {
+            "gap": 0.0125,
+            "noisy_contrast": 1.0093367526992,
+            "hard_contrast": 1.009375,
+            "smooth_contrast": 0.857658639957513,
+            "compatible": [
+              "hard"
+            ]
+          },
+          {
+            "gap": 0.00625,
+            "noisy_contrast": 1.004627523989077,
+            "hard_contrast": 1.0046875000000002,
+            "smooth_contrast": 0.5592872223493822,
+            "compatible": [
+              "hard"
+            ]
+          },
+          {
+            "gap": 0.003125,
+            "noisy_contrast": 1.0023295896988607,
+            "hard_contrast": 1.00234375,
+            "smooth_contrast": 0.30505347933210847,
+            "compatible": [
+              "hard"
+            ]
+          },
+          {
+            "gap": 0.0015625,
+            "noisy_contrast": 1.0010288456284235,
+            "hard_contrast": 1.0011718749999998,
+            "smooth_contrast": 0.15616260537162352,
+            "compatible": [
+              "hard"
+            ]
+          },
+          {
+            "gap": 0.00078125,
+            "noisy_contrast": 1.0005883520159866,
+            "hard_contrast": 1.0005859375,
+            "smooth_contrast": 0.07855237887536809,
+            "compatible": [
+              "hard"
+            ]
+          },
+          {
+            "gap": 0.000390625,
+            "noisy_contrast": 1.0002811040224668,
+            "hard_contrast": 1.0002929687500002,
+            "smooth_contrast": 0.03933561265418578,
+            "compatible": [
+              "hard"
+            ]
+          },
+          {
+            "gap": 0.0001953125,
+            "noisy_contrast": 1.0000688233076567,
+            "hard_contrast": 1.000146484375,
+            "smooth_contrast": 0.01967525122703201,
+            "compatible": [
+              "hard"
+            ]
+          }
+        ],
+        "coarse_verdict": "inconclusive"
+      },
+      "prefix": 2,
+      "heldout_alternating_worlds": 16,
+      "prospective_rule_toggles": 191,
+      "efficiency": {
+        "baseline_ops": 48,
+        "model_ops": 24,
+        "baseline_bytes": 8,
+        "model_bytes": 8
+      },
+      "efficiency_gain": 0.5,
+      "negative_controls": {
+        "mismatch": [
+          {
+            "expected": "single affine arm exceeds paired margin",
+            "measured": [
+              0.4288514390089824,
+              0.5762599679421296
+            ],
+            "passed": true
+          }
+        ],
+        "nonidentifiability": [
+          {
+            "expected": "unvisited guard remains unresolved",
+            "measured": {
+              "compatible_thresholds": [
+                0.05,
+                0.6
+              ],
+              "observed_split": false,
+              "extra_probe": 0.3
+            },
+            "passed": true
+          },
+          {
+            "expected": "coarse observations fit hard and steep sigmoid",
+            "measured": [
+              "hard",
+              "sigmoid_400"
+            ],
+            "passed": true
+          }
+        ],
+        "protocol_failure": [
+          {
+            "expected": "public request rejects test_y",
+            "measured": "ValueError",
+            "passed": true
+          }
+        ]
+      },
+      "schema_version": "2.0.0",
+      "run_id": "2741781083f446d38b524d4b4c41b8a2",
+      "protocol_hash": "ab1f006b2e354eceb52d727836a05594d628c47ceb03c64ff90681210c9b73b3",
+      "seed": 1729,
+      "branch_id": "B4",
+      "prediction_ref": "predictions.npz#seed_1729",
+      "split_summary": {
+        "train": {
+          "worlds": 256,
+          "trajectories": 256,
+          "world_keys_sha256": "6a4d4674c66158cd3c19e1917337bb8d5a76fb15623f5b4f01440cbe248434f8"
+        },
+        "calibration": {
+          "worlds": 64,
+          "trajectories": 64,
+          "world_keys_sha256": "aff714071fd6b5af47bc4c33cdad74ae435d0eaabed0a987805e37ca244fce83"
+        },
+        "test": {
+          "worlds": 32,
+          "trajectories": 32,
+          "world_keys_sha256": "93831f1488bf77cf9ca0f4c878f2b5a7e16ee5209a54b77fe1153af1c910166e"
+        }
+      },
+      "in_family_rollout_nrmse": 9.029284753004293e-05,
+      "scores": {
+        "nrmse": 9.029284753004293e-05,
+        "trajectory_mse": [
+          3.6479170188497048e-09,
+          1.2694088900545136e-08,
+          8.597076477918432e-09,
+          1.1661514599132707e-08,
+          6.961577461129783e-09,
+          7.432476552064006e-09,
+          7.532779050288615e-09,
+          1.0419340351825575e-08,
+          1.0959323463834687e-08,
+          7.955806224389303e-09,
+          8.107554264142343e-09,
+          9.164633329282158e-09,
+          6.8386459227904576e-09,
+          9.013024235558748e-09,
+          1.0481251386788009e-08,
+          5.647527640263383e-09,
+          8.746606425525985e-09,
+          1.0589104067221739e-08,
+          7.700131794526994e-09,
+          1.0348441816885055e-08,
+          8.057193912109082e-09,
+          8.699754284186482e-09,
+          1.0343696907893094e-08,
+          6.2882687177363805e-09,
+          7.149871391014605e-09,
+          5.375576903882068e-09,
+          6.783592727563181e-09,
+          6.43983931634877e-09,
+          7.300638370708518e-09,
+          2.3565817354267728e-09,
+          1.0723301241197821e-08,
+          6.872409591644949e-09
+        ],
+        "step_rmse": [
+          8.190216620661663e-05,
+          9.345583805322831e-05,
+          9.66986325286435e-05,
+          8.882217529558462e-05,
+          9.323789664116175e-05,
+          9.414638742038518e-05,
+          8.469183977136455e-05,
+          8.837911693220432e-05
+        ],
+        "missing_fraction": 0.0,
+        "uncovered_trajectories": 0,
+        "world_rows": 32,
+        "prediction_sha256": "6a1adf7158d53a52def407e44628b4df4ce7710118903c912d9e303119aa2c26"
+      },
+      "identified_structure": {
+        "guard_coordinate": 0,
+        "threshold": 0.038657373651352245,
+        "adjacent_training_inputs": [
+          0.022331941649606835,
+          0.054982805653097655
+        ],
+        "guard_supported": true,
+        "actions": [
+          0,
+          1
+        ],
+        "coefficients": {
+          "0.0": [
+            [
+              [
+                0.3200233922534615
+              ],
+              [
+                -0.5499906805101357
+              ]
+            ],
+            [
+              [
+                0.4800073121090404
+              ],
+              [
+                0.549994577146687
+              ]
+            ]
+          ],
+          "1.0": [
+            [
+              [
+                0.24997028200725954
+              ],
+              [
+                0.5499873650934218
+              ]
+            ],
+            [
+              [
+                0.2000044503291969
+              ],
+              [
+                -0.5500049158798468
+              ]
+            ]
+          ]
+        },
+        "fit": "pooled threshold search with action-specific affine arms"
+      }
+    },
+    {
+      "parameter_recovery_err": 0.0005828028447019476,
+      "parameter_identifiable": true,
+      "empirical_bracket": [
+        0.03617192913841771,
+        0.03899367655098618
+      ],
+      "certified_calibration_bracket": [
+        0.03125,
+        0.0390625
+      ],
+      "measured_jump": 1.108732312313037,
+      "within_side_bound": 0.00410625,
+      "threshold_truth": 0.037,
+      "affine_arm_max_errors": [
+        1.6208489008295857e-05,
+        1.3900036447522801e-05
+      ],
+      "smooth_guard": {
+        "beta": 400,
+        "noise_bound": 0.0001,
+        "levels": [
+          {
+            "gap": 0.4,
+            "noisy_contrast": 1.2999903035398297,
+            "hard_contrast": 1.2999999999999998,
+            "smooth_contrast": 1.2999999999999998,
+            "compatible": [
+              "hard",
+              "sigmoid_400"
+            ]
+          },
+          {
+            "gap": 0.2,
+            "noisy_contrast": 1.1500368756827066,
+            "hard_contrast": 1.15,
+            "smooth_contrast": 1.15,
+            "compatible": [
+              "hard",
+              "sigmoid_400"
+            ]
+          },
+          {
+            "gap": 0.1,
+            "noisy_contrast": 1.0749810195730032,
+            "hard_contrast": 1.0750000000000002,
+            "smooth_contrast": 1.0749999958776928,
+            "compatible": [
+              "hard",
+              "sigmoid_400"
+            ]
+          },
+          {
+            "gap": 0.05,
+            "noisy_contrast": 1.0373662543582565,
+            "hard_contrast": 1.0375,
+            "smooth_contrast": 1.037409204262595,
+            "compatible": [
+              "hard",
+              "sigmoid_400"
+            ]
+          },
+          {
+            "gap": 0.025,
+            "noisy_contrast": 1.018616718824221,
+            "hard_contrast": 1.0187499999999998,
+            "smooth_contrast": 1.0053642981514304,
+            "compatible": [
+              "hard"
+            ]
+          },
+          {
+            "gap": 0.0125,
+            "noisy_contrast": 1.009475250384582,
+            "hard_contrast": 1.009375,
+            "smooth_contrast": 0.857658639957513,
+            "compatible": [
+              "hard"
+            ]
+          },
+          {
+            "gap": 0.00625,
+            "noisy_contrast": 1.0045969241811583,
+            "hard_contrast": 1.0046875000000002,
+            "smooth_contrast": 0.5592872223493822,
+            "compatible": [
+              "hard"
+            ]
+          },
+          {
+            "gap": 0.003125,
+            "noisy_contrast": 1.0022140332049907,
+            "hard_contrast": 1.00234375,
+            "smooth_contrast": 0.30505347933210847,
+            "compatible": [
+              "hard"
+            ]
+          },
+          {
+            "gap": 0.0015625,
+            "noisy_contrast": 1.0011791491869633,
+            "hard_contrast": 1.0011718749999998,
+            "smooth_contrast": 0.15616260537162352,
+            "compatible": [
+              "hard"
+            ]
+          },
+          {
+            "gap": 0.00078125,
+            "noisy_contrast": 1.0005616883335868,
+            "hard_contrast": 1.0005859375,
+            "smooth_contrast": 0.07855237887536809,
+            "compatible": [
+              "hard"
+            ]
+          },
+          {
+            "gap": 0.000390625,
+            "noisy_contrast": 1.000390778117273,
+            "hard_contrast": 1.0002929687500002,
+            "smooth_contrast": 0.03933561265418578,
+            "compatible": [
+              "hard"
+            ]
+          },
+          {
+            "gap": 0.0001953125,
+            "noisy_contrast": 1.0002365161839972,
+            "hard_contrast": 1.000146484375,
+            "smooth_contrast": 0.01967525122703201,
+            "compatible": [
+              "hard"
+            ]
+          }
+        ],
+        "coarse_verdict": "inconclusive"
+      },
+      "prefix": 2,
+      "heldout_alternating_worlds": 16,
+      "prospective_rule_toggles": 197,
+      "efficiency": {
+        "baseline_ops": 48,
+        "model_ops": 24,
+        "baseline_bytes": 8,
+        "model_bytes": 8
+      },
+      "efficiency_gain": 0.5,
+      "negative_controls": {
+        "mismatch": [
+          {
+            "expected": "single affine arm exceeds paired margin",
+            "measured": [
+              0.5049603289152864,
+              0.649144624159701
+            ],
+            "passed": true
+          }
+        ],
+        "nonidentifiability": [
+          {
+            "expected": "unvisited guard remains unresolved",
+            "measured": {
+              "compatible_thresholds": [
+                0.05,
+                0.6
+              ],
+              "observed_split": false,
+              "extra_probe": 0.3
+            },
+            "passed": true
+          },
+          {
+            "expected": "coarse observations fit hard and steep sigmoid",
+            "measured": [
+              "hard",
+              "sigmoid_400"
+            ],
+            "passed": true
+          }
+        ],
+        "protocol_failure": [
+          {
+            "expected": "public request rejects test_y",
+            "measured": "ValueError",
+            "passed": true
+          }
+        ]
+      },
+      "schema_version": "2.0.0",
+      "run_id": "2741781083f446d38b524d4b4c41b8a2",
+      "protocol_hash": "ab1f006b2e354eceb52d727836a05594d628c47ceb03c64ff90681210c9b73b3",
+      "seed": 65537,
+      "branch_id": "B4",
+      "prediction_ref": "predictions.npz#seed_65537",
+      "split_summary": {
+        "train": {
+          "worlds": 256,
+          "trajectories": 256,
+          "world_keys_sha256": "6b0f3ff0281fced7181ca734bced95f7adb77c4c024de8208c83ab29ed6e26d6"
+        },
+        "calibration": {
+          "worlds": 64,
+          "trajectories": 64,
+          "world_keys_sha256": "07b03ed3fcc6289ca1c51820eced2ee68ed59c240223a792384f5b65c858db7e"
+        },
+        "test": {
+          "worlds": 32,
+          "trajectories": 32,
+          "world_keys_sha256": "dd7ab5578310b56e1c5161ddc650466c201612603df40896f33d36cbaac6e146"
+        }
+      },
+      "in_family_rollout_nrmse": 9.108036019705296e-05,
+      "scores": {
+        "nrmse": 9.108036019705296e-05,
+        "trajectory_mse": [
+          8.20774583510513e-09,
+          4.8963884095121694e-09,
+          6.239204588511518e-09,
+          6.775799899964013e-09,
+          8.441335292245845e-09,
+          4.906186106837292e-09,
+          9.084265371262408e-09,
+          1.2416253082474114e-08,
+          5.590647582001662e-09,
+          7.826164523416737e-09,
+          8.729155685773918e-09,
+          6.432093537501892e-09,
+          1.3801313250922892e-08,
+          4.191770619460944e-09,
+          5.686304422320248e-09,
+          4.630857836940222e-09,
+          9.668020324284334e-09,
+          1.2152980343612494e-08,
+          1.1168471638654695e-08,
+          8.349461045958577e-09,
+          9.561509283178899e-09,
+          1.3830397885173494e-08,
+          8.983829292445253e-09,
+          6.529650337925559e-09,
+          7.22981518055538e-09,
+          1.0442814654635468e-08,
+          8.810827685908141e-09,
+          6.53017121987287e-09,
+          8.459019988868819e-09,
+          1.0259473427493943e-08,
+          1.1499771701870995e-08,
+          4.128524381307148e-09
+        ],
+        "step_rmse": [
+          8.808686741896029e-05,
+          9.042813802379749e-05,
+          9.335873574850977e-05,
+          8.912863120604001e-05,
+          9.234955171373269e-05,
+          9.642441935848606e-05,
+          0.00010208789927999803,
+          7.430139823643198e-05
+        ],
+        "missing_fraction": 0.0,
+        "uncovered_trajectories": 0,
+        "world_rows": 32,
+        "prediction_sha256": "64c7c5eb4b294388db7667832436ccd2669546eb5d317de7138b255b5bf5b874"
+      },
+      "identified_structure": {
+        "guard_coordinate": 0,
+        "threshold": 0.037582802844701946,
+        "adjacent_training_inputs": [
+          0.03617192913841771,
+          0.03899367655098618
+        ],
+        "guard_supported": true,
+        "actions": [
+          0,
+          1
+        ],
+        "coefficients": {
+          "0.0": [
+            [
+              [
+                0.3199837915109917
+              ],
+              [
+                -0.5500119839261858
+              ]
+            ],
+            [
+              [
+                0.48000195880309293
+              ],
+              [
+                0.5499973795986727
+              ]
+            ]
+          ],
+          "1.0": [
+            [
+              [
+                0.24998679412723898
+              ],
+              [
+                0.5499958669959711
+              ]
+            ],
+            [
+              [
+                0.20001390003644753
+              ],
+              [
+                -0.5500097271329942
+              ]
+            ]
+          ]
+        },
+        "fit": "pooled threshold search with action-specific affine arms"
+      }
+    }
+  ]
+}

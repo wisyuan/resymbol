@@ -62,9 +62,25 @@ theorem b1_storage_fixed_dim {d : ℕ} (sys : ContinuousFlowSystem U (Fin d → 
   refine ⟨Module.finrank_fin_fun ℝ, List.ofFn (ops.foldl sys.advance x), by simp, ?_⟩
   simp
 
+/-- A fixed-width linear code cannot distinguish all independent real attributes
+when the number of attributes exceeds its width. -/
+theorem b1_fixed_dim_capacity_obstruction {N d : ℕ} (h : d < N) :
+    ¬ ∃ encode : (Fin N → ℝ) →ₗ[ℝ] (Fin d → ℝ), Function.Injective encode := by
+  rintro ⟨encode, hinj⟩
+  apply (Nat.not_le_of_lt h)
+  simpa using LinearMap.finrank_le_finrank_of_injective hinj
+
+example : ¬ ∃ encode : (Fin 3 → ℝ) →ₗ[ℝ] (Fin 2 → ℝ), Function.Injective encode :=
+  b1_fixed_dim_capacity_obstruction (by decide)
+
+example : ∃ encode : (Fin 2 → ℝ) ≃ₗ[ℝ] (Fin 2 → ℝ),
+    Function.LeftInverse encode.symm encode :=
+  ⟨LinearEquiv.refl ℝ _, fun _ => rfl⟩
+
 end ContinuousFlowSystem
 end ReSymbol
 
 #print axioms ReSymbol.ContinuousFlowSystem.b1_perturbation_lipschitz
 #print axioms ReSymbol.ContinuousFlowSystem.b1_noncomm_witness
 #print axioms ReSymbol.ContinuousFlowSystem.b1_storage_fixed_dim
+#print axioms ReSymbol.ContinuousFlowSystem.b1_fixed_dim_capacity_obstruction
