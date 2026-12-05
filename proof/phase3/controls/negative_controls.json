@@ -1,0 +1,17 @@
+{
+  "hook_replay_identical": true,
+  "future_field_rejected": true,
+  "private_permutation_prediction_identical": true,
+  "private_permutation_rescore_changes": true,
+  "train_watermark_accuracy": 1.0,
+  "unseen_watermark_accuracy": 0.5390625,
+  "metadata_only_unique_rule_forecasts": 1,
+  "shuffled_time_rmse": 0.5115845482420281,
+  "sham_no_change": true,
+  "matched_donor_agrees_with_public_reset": true,
+  "wrong_donor_mismatch": 0.5234375,
+  "invertible_gauge_exact": true,
+  "unused_tensor_prediction_identical": true,
+  "full_coverage": 256,
+  "finite_transcript_mass_per_rule": 16
+}

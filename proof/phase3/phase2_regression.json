@@ -1,0 +1,248 @@
+{
+  "phase2_revision": "bc6c0f846fd8d4250ebd75b7e87e1ee69e9c30ff",
+  "phase2_protocol_sha256_lf": "ab1f006b2e354eceb52d727836a05594d628c47ceb03c64ff90681210c9b73b3",
+  "P16": {
+    "run_id": "91b705073ea946fb996d8bccf8c7e763",
+    "archive_sha256": "b5fd4d89dfc2f13b4f7ee705d415f2131f24d761175dcd3ed340af99b92c5346",
+    "archive_members": 351,
+    "archive_bytes": 19479230,
+    "seeds": [
+      42,
+      1729,
+      65537
+    ],
+    "test_worlds_per_seed": 32,
+    "bootstrap_replicates": 4096,
+    "pooled_nrmse": {
+      "B1": {
+        "B1": 0.00022381355441978995,
+        "B2": 0.6008418785696215,
+        "B3": 1.2455123155067556,
+        "B4": 0.00022381355441978906,
+        "B5": 0.00022080146341615922
+      },
+      "B2": {
+        "B1": 0.000384442168427217,
+        "B2": 0.0003828816405072432,
+        "B3": 0.9479466996158169,
+        "B4": 0.00038444216842721687,
+        "B5": 0.0003882525523472475
+      },
+      "B3": {
+        "B1": 0.23193845477454214,
+        "B2": 0.22429019952581952,
+        "B3": 7.852134011943746e-05,
+        "B4": 0.23748038146186987,
+        "B5": 0.23438520137073718
+      },
+      "B4": {
+        "B1": 0.045473200698434336,
+        "B2": 0.5437954956605928,
+        "B3": 1.1706850522042227,
+        "B4": 0.0001681556185322295,
+        "B5": 0.045473200698434336
+      },
+      "B5": {
+        "B1": 0.0002949401457394626,
+        "B2": 0.7855596191202002,
+        "B3": 2.3529909368501434,
+        "B4": 0.7095017694681618,
+        "B5": 0.0002949401457394626
+      }
+    },
+    "matrix_verdicts": {
+      "B5": "inconclusive",
+      "B1": "inconclusive",
+      "B2": "inconclusive",
+      "B4": "inconclusive",
+      "B3": "inconclusive"
+    },
+    "registered_interventions": {
+      "parity": {
+        "accepted_worlds": 96,
+        "tested_worlds": 96
+      },
+      "twins": {
+        "accepted_worlds": 96,
+        "tested_worlds": 96
+      },
+      "hidden_initial": {
+        "accepted_worlds": 96,
+        "tested_worlds": 96
+      },
+      "rare_trigger": {
+        "accepted_worlds": 96,
+        "tested_worlds": 96
+      },
+      "smooth_guard": {
+        "accepted_worlds": 96,
+        "tested_worlds": 96
+      },
+      "hybrid": {
+        "accepted_worlds": 96,
+        "tested_worlds": 96
+      },
+      "outside": {
+        "accepted_worlds": 96,
+        "tested_worlds": 96
+      }
+    },
+    "wrong_schedule_adjusted_gap_by_seed": {
+      "42": [
+        0.5503050545144018,
+        1.3845339578102343
+      ],
+      "1729": [
+        0.6182252490701112,
+        1.5603681111976802
+      ],
+      "65537": [
+        0.6398906503088385,
+        1.6136296386598266
+      ]
+    },
+    "shells": [
+      "normal",
+      "reverse",
+      "stutter",
+      "sparse",
+      "additive",
+      "composed",
+      "unplanned",
+      "occluded",
+      "interacting"
+    ],
+    "shells_rescored": 54,
+    "scope": "Scores, per-world losses, paired intervals, categorical certificates and shell baselines rescored from the sealed archive."
+  },
+  "rerun": {
+    "P7_blind_controls": {
+      "ok": true,
+      "blind_controls": {
+        "nrmse": 7.046703954767456e-16,
+        "permuted_nrmse": 1.4543284990412673,
+        "wrong_actions_excess_ci": [
+          1.7442095477268018,
+          2.012412197127868
+        ],
+        "sealed_sha256": "c98b6eb043450a55d663609c3f264ca5551aed96376483126826c8c63b8ed06e"
+      },
+      "decisions": {
+        "identified": [
+          "lookup"
+        ],
+        "observationally_equivalent": [
+          "diag_a",
+          "diag_b"
+        ],
+        "unresolved": [
+          "other"
+        ]
+      }
+    },
+    "P7_development_seeds": [
+      42,
+      1729,
+      65537
+    ],
+    "D1_to_D6_regimes": {
+      "B1": [
+        "bounded",
+        "smooth",
+        "saturated",
+        "dense_global",
+        "operator_switch",
+        "state_closed"
+      ],
+      "B2": [
+        "bounded",
+        "smooth",
+        "scaling",
+        "dense_global",
+        "operator_switch",
+        "state_closed"
+      ],
+      "B3": [
+        "bounded",
+        "attractor_step",
+        "scaling",
+        "sparse_local",
+        "operator_switch",
+        "state_closed"
+      ],
+      "B4": [
+        "divergent",
+        "mode_switch",
+        "saturated",
+        "sparse_local",
+        "operator_switch",
+        "state_closed"
+      ],
+      "B5": [
+        "divergent",
+        "smooth",
+        "scaling",
+        "sparse_local",
+        "full_state_rewrite",
+        "history_dependent"
+      ]
+    },
+    "dual_channel_refits": [
+      "B1",
+      "B3",
+      "B4"
+    ],
+    "phase_one_profiles_reused": [
+      "B2",
+      "B5"
+    ],
+    "pairwise_separation_counts": {
+      "B1/B2": 2,
+      "B1/B3": 3,
+      "B1/B4": 3,
+      "B1/B5": 4,
+      "B2/B3": 2,
+      "B2/B4": 4,
+      "B2/B5": 3,
+      "B3/B4": 3,
+      "B3/B5": 3,
+      "B4/B5": 3
+    },
+    "P8": {
+      "symbolic": {
+        "forward_conditional_bits": 0.0,
+        "reverse_conditional_bits": 1.0,
+        "joint_bits_before_after": [
+          1.0,
+          1.0
+        ],
+        "noncommuting_endpoints": [
+          2,
+          1
+        ]
+      },
+      "replayed_seeds": [
+        42,
+        1729,
+        65537
+      ]
+    },
+    "P9": {
+      "symbolic": {
+        "additive_contrast": 0,
+        "product_contrast": 1,
+        "alias_coordinate": 1,
+        "fixed_bit_threshold_outputs": [
+          false,
+          true
+        ],
+        "finite_product_replays": 384
+      },
+      "replayed_seeds": [
+        42,
+        1729,
+        65537
+      ]
+    }
+  }
+}

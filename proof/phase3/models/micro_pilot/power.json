@@ -1,0 +1,97 @@
+{
+  "all_correct_exact_rate_bound": [
+    0.9883432328797707,
+    1.0
+  ],
+  "cells": [
+    {
+      "O_minus_F_gain_power": 1.0,
+      "V_state_F_equivalence": "pointwise identical projections for all inputs in this simulator",
+      "full_adequacy_power": 1.0,
+      "key": "pilot/B1/4101/n0",
+      "under_090": false
+    },
+    {
+      "O_minus_F_gain_power": 1.0,
+      "V_state_F_equivalence": "pointwise identical projections for all inputs in this simulator",
+      "full_adequacy_power": 1.0,
+      "key": "pilot/B1/4103/n0",
+      "under_090": false
+    },
+    {
+      "O_minus_F_gain_power": 1.0,
+      "V_state_F_equivalence": "pointwise identical projections for all inputs in this simulator",
+      "full_adequacy_power": 1.0,
+      "key": "pilot/B2/4101/n12",
+      "under_090": false
+    },
+    {
+      "O_minus_F_gain_power": 1.0,
+      "V_state_F_equivalence": "pointwise identical projections for all inputs in this simulator",
+      "full_adequacy_power": 1.0,
+      "key": "pilot/B2/4101/n16",
+      "under_090": false
+    },
+    {
+      "O_minus_F_gain_power": 1.0,
+      "V_state_F_equivalence": "pointwise identical projections for all inputs in this simulator",
+      "full_adequacy_power": 1.0,
+      "key": "pilot/B2/4103/n12",
+      "under_090": false
+    },
+    {
+      "O_minus_F_gain_power": 1.0,
+      "V_state_F_equivalence": "pointwise identical projections for all inputs in this simulator",
+      "full_adequacy_power": 1.0,
+      "key": "pilot/B2/4103/n16",
+      "under_090": false
+    },
+    {
+      "O_minus_F_gain_power": 1.0,
+      "V_state_F_equivalence": "pointwise identical projections for all inputs in this simulator",
+      "full_adequacy_power": 1.0,
+      "key": "pilot/B3/4101/n0",
+      "under_090": false
+    },
+    {
+      "O_minus_F_gain_power": 1.0,
+      "V_state_F_equivalence": "pointwise identical projections for all inputs in this simulator",
+      "full_adequacy_power": 1.0,
+      "key": "pilot/B3/4103/n0",
+      "under_090": false
+    },
+    {
+      "O_minus_F_gain_power": 1.0,
+      "V_state_F_equivalence": "pointwise identical projections for all inputs in this simulator",
+      "full_adequacy_power": 1.0,
+      "key": "pilot/B4/4101/n0",
+      "under_090": false
+    },
+    {
+      "O_minus_F_gain_power": 1.0,
+      "V_state_F_equivalence": "pointwise identical projections for all inputs in this simulator",
+      "full_adequacy_power": 1.0,
+      "key": "pilot/B4/4103/n0",
+      "under_090": false
+    },
+    {
+      "O_minus_F_gain_power": 1.0,
+      "V_state_F_equivalence": "pointwise identical projections for all inputs in this simulator",
+      "full_adequacy_power": 1.0,
+      "key": "pilot/B5/4101/n0",
+      "under_090": false
+    },
+    {
+      "O_minus_F_gain_power": 1.0,
+      "V_state_F_equivalence": "pointwise identical projections for all inputs in this simulator",
+      "full_adequacy_power": 1.0,
+      "key": "pilot/B5/4103/n0",
+      "under_090": false
+    }
+  ],
+  "pilot_count": 96,
+  "repetitions": 4096,
+  "scope": "Empirical pilot law; all confirmations retain exact threshold pass probability intervals.",
+  "unit": "one entirely paired simulated world, conditional on a fixed fit",
+  "worlds_per_frozen_checkpoint_size": 1024
+}

@@ -1,0 +1,13 @@
+{
+  "forecast_lock_sha256": "e34102105559d5ff3874dda463751b0c77d71c311e9a619a1b17867d4b20600b",
+  "files": {
+    "0_B1_2_answers.npz": "f40fdd680b9118abb3c783ebc068854e49f7822a9192384a9be7e094f84c57a4",
+    "1_B2_4_answers.npz": "154fbefc9d00729bc1bf086bd056e29caedbcd5b560d0a20fb9f7184c4554a7b",
+    "2_B2_8_answers.npz": "d7b4205e7f0f11db299aa59cb778081f5abf6c330061ff6c961d65c4dc35394a",
+    "3_B2_12_answers.npz": "f3eef008212f3b6ac4927ba42458adc3190399c66e189e98d16f5039178dec59",
+    "4_B2_16_answers.npz": "990c77e3c8c493f4bf590d75e0080b947c1ce87098265a0d91e55a05d3bd0f3e",
+    "5_B3_5_answers.npz": "504747ecfade956d772f6f8dd7d25900f8983c2686ebd15912d5f8b0bc527d3c",
+    "6_B4_1_answers.npz": "0d720b170b75cdb4de9eb030892e623caaf1c4dc7341587064418bff82c3715c",
+    "7_B5_2_answers.npz": "a222e5d2524d2692eff5c88fcc9bc2731fe4be255c0fe688cdc18cdd53de56aa"
+  }
+}

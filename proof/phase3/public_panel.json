@@ -1,0 +1,74 @@
+{
+  "domain": "independent preceding diagnostic rounds of the common eight-coordinate public subsystem",
+  "D1_to_D6": [
+    {
+      "step1_err": 2.6020852139652106e-18,
+      "stepk_err": 1.734723475976807e-18,
+      "growth_ratio": 0.999999132640519,
+      "regime": "bounded"
+    },
+    {
+      "smoothness_r2": 1.0,
+      "step_jump_ratio": 1.0,
+      "monotone_score": 1.0,
+      "regime": "smooth"
+    },
+    {
+      "slope": 1.0,
+      "max_to_min_ratio": 2.0,
+      "regime": "scaling"
+    },
+    {
+      "sparsity_ratio": 0.8888888888888888,
+      "off_target_spillover": 0.0,
+      "regime": "sparse_local"
+    },
+    {
+      "continue_acc": 1.0,
+      "restart_acc": 1.0,
+      "state_invariance": 1.0,
+      "regime": "operator_switch"
+    },
+    {
+      "truncation_drop": 0.0,
+      "state_dominance": 1.0,
+      "regime": "state_closed"
+    }
+  ],
+  "P16_nrmse": {
+    "B1": 4.48396079867292e-15,
+    "B2": 0.17735754845526217,
+    "B3": 0.17797199204935465,
+    "B4": 4.486178248233977e-15,
+    "B5": 2.504029559135503e-15
+  },
+  "P16_decision": {
+    "verdict": "inconclusive",
+    "benchmark_winner": null,
+    "compatible": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5"
+    ],
+    "equivalence_blocks": [],
+    "unresolved": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5"
+    ],
+    "excluded": {},
+    "segments": null
+  },
+  "P16_forecasts": "public_panel_forecasts.npz",
+  "P16_forecast_digests": {
+    "B1": "0d5d9b5fc343a65de5e7897674f1dad54eefc67267e8ac99e75a7646dc11dc14",
+    "B2": "671d8db36187952dbfac2fe47a299361b7600301654ffcc2f529dbcee6dfea80",
+    "B3": "e145013501d3cd8798dba3b6a8401039b252658a419b50c84dcb1dac7431cb4a",
+    "B4": "fa540ec2241015ce2d0f0608f9d0acd62bf2b484c882edb6235ecaf9be4fdfe2",
+    "B5": "3b909294b659b1a34e6de9c3d0aab063f1161fc9f37dbc0b562aca5294f318c7"
+  }
+}

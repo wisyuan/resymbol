@@ -1,0 +1,12 @@
+{
+  "original_release_sha256": "d2750319798867203c4fa5fa1718e72403c0a7b5a82dd366d9a78f8853e60257",
+  "original_model_spec_sha256": "a020f3881de43340fe5ea0130524c03fb22269d835f2d6a7c2d1b21d41ee9df6",
+  "active_model_spec_sha256": "bf70a19efdde133de1434404deb3215ec68f614464168d6c6ea1e1700a72063b",
+  "retired_section": "language_model",
+  "active_scopes": [
+    "synthetic_information_controls",
+    "five_synthetic_dynamics_families",
+    "NumPy_toy_systems_and_independent_transfer"
+  ],
+  "basis": "User clarified that the proof track runs simulations only. The original registration is retained solely as documentary evidence; all properties, data splits, budgets and thresholds of the retained tasks are identical."
+}

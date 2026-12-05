@@ -1,0 +1,13 @@
+{
+  "purpose": "supplemental engineering audit on calibration data; no confirmation measurements changed",
+  "independent_worlds": 256,
+  "donor_context_mismatches": 120,
+  "measured_changed_responses": 62,
+  "sham_changed_responses": 0,
+  "direct_context_reset_matches_both": true,
+  "isolated_forecasts_bit_identical": true,
+  "private_answer_original_then_permuted_mse": [
+    0.0,
+    0.189453125
+  ]
+}

@@ -1,0 +1,614 @@
+{
+  "case02-I0-S": {
+    "columns": [],
+    "constant": 0.490234375
+  },
+  "case02-I0-O": {
+    "columns": [],
+    "constant": 0.490234375
+  },
+  "case02-I0-V_a": {
+    "columns": [],
+    "constant": 0.490234375
+  },
+  "case02-I0-V_b": {
+    "columns": [],
+    "constant": 0.490234375
+  },
+  "case02-I0-V_c": {
+    "columns": [],
+    "constant": 0.490234375
+  },
+  "case02-I0-V_ab": {
+    "columns": [],
+    "constant": 0.490234375
+  },
+  "case02-I0-V_ac": {
+    "columns": [],
+    "constant": 0.490234375
+  },
+  "case02-I0-V_bc": {
+    "columns": [],
+    "constant": 0.490234375
+  },
+  "case02-I0-F": {
+    "columns": [
+      1,
+      2,
+      3
+    ],
+    "constant": null
+  },
+  "case02-I1-S": {
+    "columns": [],
+    "constant": 0.490234375
+  },
+  "case02-I1-O": {
+    "columns": [],
+    "constant": 0.490234375
+  },
+  "case02-I1-V_a": {
+    "columns": [],
+    "constant": 0.490234375
+  },
+  "case02-I1-V_b": {
+    "columns": [],
+    "constant": 0.490234375
+  },
+  "case02-I1-V_c": {
+    "columns": [],
+    "constant": 0.490234375
+  },
+  "case02-I1-V_ab": {
+    "columns": [],
+    "constant": 0.490234375
+  },
+  "case02-I1-V_ac": {
+    "columns": [],
+    "constant": 0.490234375
+  },
+  "case02-I1-V_bc": {
+    "columns": [],
+    "constant": 0.490234375
+  },
+  "case02-I1-F": {
+    "columns": [
+      1,
+      2,
+      3
+    ],
+    "constant": null
+  },
+  "case02-I2-S": {
+    "columns": [],
+    "constant": 0.490234375
+  },
+  "case02-I2-O": {
+    "columns": [],
+    "constant": 0.490234375
+  },
+  "case02-I2-V_a": {
+    "columns": [],
+    "constant": 0.490234375
+  },
+  "case02-I2-V_b": {
+    "columns": [],
+    "constant": 0.490234375
+  },
+  "case02-I2-V_c": {
+    "columns": [],
+    "constant": 0.490234375
+  },
+  "case02-I2-V_ab": {
+    "columns": [],
+    "constant": 0.490234375
+  },
+  "case02-I2-V_ac": {
+    "columns": [],
+    "constant": 0.490234375
+  },
+  "case02-I2-V_bc": {
+    "columns": [],
+    "constant": 0.490234375
+  },
+  "case02-I2-F": {
+    "columns": [
+      1,
+      2,
+      3
+    ],
+    "constant": null
+  },
+  "case01-I0-S": {
+    "columns": [],
+    "constant": 0.484375
+  },
+  "case01-I0-O": {
+    "columns": [],
+    "constant": 0.484375
+  },
+  "case01-I0-V_a": {
+    "columns": [
+      1
+    ],
+    "constant": null
+  },
+  "case01-I0-V_b": {
+    "columns": [],
+    "constant": 0.484375
+  },
+  "case01-I0-V_c": {
+    "columns": [],
+    "constant": 0.484375
+  },
+  "case01-I0-V_ab": {
+    "columns": [
+      1
+    ],
+    "constant": null
+  },
+  "case01-I0-V_ac": {
+    "columns": [
+      1
+    ],
+    "constant": null
+  },
+  "case01-I0-V_bc": {
+    "columns": [],
+    "constant": 0.484375
+  },
+  "case01-I0-F": {
+    "columns": [
+      1
+    ],
+    "constant": null
+  },
+  "case01-I1-S": {
+    "columns": [],
+    "constant": 0.484375
+  },
+  "case01-I1-O": {
+    "columns": [],
+    "constant": 0.484375
+  },
+  "case01-I1-V_a": {
+    "columns": [
+      1
+    ],
+    "constant": null
+  },
+  "case01-I1-V_b": {
+    "columns": [],
+    "constant": 0.484375
+  },
+  "case01-I1-V_c": {
+    "columns": [],
+    "constant": 0.484375
+  },
+  "case01-I1-V_ab": {
+    "columns": [
+      1
+    ],
+    "constant": null
+  },
+  "case01-I1-V_ac": {
+    "columns": [
+      1
+    ],
+    "constant": null
+  },
+  "case01-I1-V_bc": {
+    "columns": [],
+    "constant": 0.484375
+  },
+  "case01-I1-F": {
+    "columns": [
+      1
+    ],
+    "constant": null
+  },
+  "case01-I2-S": {
+    "columns": [],
+    "constant": 0.484375
+  },
+  "case01-I2-O": {
+    "columns": [],
+    "constant": 0.484375
+  },
+  "case01-I2-V_a": {
+    "columns": [
+      1
+    ],
+    "constant": null
+  },
+  "case01-I2-V_b": {
+    "columns": [],
+    "constant": 0.484375
+  },
+  "case01-I2-V_c": {
+    "columns": [],
+    "constant": 0.484375
+  },
+  "case01-I2-V_ab": {
+    "columns": [
+      1
+    ],
+    "constant": null
+  },
+  "case01-I2-V_ac": {
+    "columns": [
+      1
+    ],
+    "constant": null
+  },
+  "case01-I2-V_bc": {
+    "columns": [],
+    "constant": 0.484375
+  },
+  "case01-I2-F": {
+    "columns": [
+      1
+    ],
+    "constant": null
+  },
+  "case03-I0-S": {
+    "columns": [],
+    "constant": 0.53125
+  },
+  "case03-I0-O": {
+    "columns": [],
+    "constant": 0.53125
+  },
+  "case03-I0-V_a": {
+    "columns": [],
+    "constant": 0.53125
+  },
+  "case03-I0-V_b": {
+    "columns": [],
+    "constant": 0.53125
+  },
+  "case03-I0-V_c": {
+    "columns": [],
+    "constant": 0.53125
+  },
+  "case03-I0-V_ab": {
+    "columns": [],
+    "constant": 0.53125
+  },
+  "case03-I0-V_ac": {
+    "columns": [],
+    "constant": 0.53125
+  },
+  "case03-I0-V_bc": {
+    "columns": [],
+    "constant": 0.53125
+  },
+  "case03-I0-F": {
+    "columns": [],
+    "constant": 0.53125
+  },
+  "case03-I1-S": {
+    "columns": [],
+    "constant": 0.53125
+  },
+  "case03-I1-O": {
+    "columns": [
+      0
+    ],
+    "constant": null
+  },
+  "case03-I1-V_a": {
+    "columns": [
+      0
+    ],
+    "constant": null
+  },
+  "case03-I1-V_b": {
+    "columns": [
+      0
+    ],
+    "constant": null
+  },
+  "case03-I1-V_c": {
+    "columns": [
+      0
+    ],
+    "constant": null
+  },
+  "case03-I1-V_ab": {
+    "columns": [
+      0
+    ],
+    "constant": null
+  },
+  "case03-I1-V_ac": {
+    "columns": [
+      0
+    ],
+    "constant": null
+  },
+  "case03-I1-V_bc": {
+    "columns": [
+      0
+    ],
+    "constant": null
+  },
+  "case03-I1-F": {
+    "columns": [
+      0
+    ],
+    "constant": null
+  },
+  "case03-I2-S": {
+    "columns": [],
+    "constant": 0.53125
+  },
+  "case03-I2-O": {
+    "columns": [
+      0
+    ],
+    "constant": null
+  },
+  "case03-I2-V_a": {
+    "columns": [
+      0
+    ],
+    "constant": null
+  },
+  "case03-I2-V_b": {
+    "columns": [
+      0
+    ],
+    "constant": null
+  },
+  "case03-I2-V_c": {
+    "columns": [
+      0
+    ],
+    "constant": null
+  },
+  "case03-I2-V_ab": {
+    "columns": [
+      0
+    ],
+    "constant": null
+  },
+  "case03-I2-V_ac": {
+    "columns": [
+      0
+    ],
+    "constant": null
+  },
+  "case03-I2-V_bc": {
+    "columns": [
+      0
+    ],
+    "constant": null
+  },
+  "case03-I2-F": {
+    "columns": [
+      0
+    ],
+    "constant": null
+  },
+  "case00-I0-S": {
+    "columns": [],
+    "constant": 0.470703125
+  },
+  "case00-I0-O": {
+    "columns": [],
+    "constant": 0.470703125
+  },
+  "case00-I0-V_a": {
+    "columns": [],
+    "constant": 0.470703125
+  },
+  "case00-I0-V_b": {
+    "columns": [],
+    "constant": 0.470703125
+  },
+  "case00-I0-V_c": {
+    "columns": [],
+    "constant": 0.470703125
+  },
+  "case00-I0-V_ab": {
+    "columns": [],
+    "constant": 0.470703125
+  },
+  "case00-I0-V_ac": {
+    "columns": [],
+    "constant": 0.470703125
+  },
+  "case00-I0-V_bc": {
+    "columns": [],
+    "constant": 0.470703125
+  },
+  "case00-I0-F": {
+    "columns": [],
+    "constant": 0.470703125
+  },
+  "case00-I1-S": {
+    "columns": [],
+    "constant": 0.470703125
+  },
+  "case00-I1-O": {
+    "columns": [],
+    "constant": 0.470703125
+  },
+  "case00-I1-V_a": {
+    "columns": [],
+    "constant": 0.470703125
+  },
+  "case00-I1-V_b": {
+    "columns": [],
+    "constant": 0.470703125
+  },
+  "case00-I1-V_c": {
+    "columns": [],
+    "constant": 0.470703125
+  },
+  "case00-I1-V_ab": {
+    "columns": [],
+    "constant": 0.470703125
+  },
+  "case00-I1-V_ac": {
+    "columns": [],
+    "constant": 0.470703125
+  },
+  "case00-I1-V_bc": {
+    "columns": [],
+    "constant": 0.470703125
+  },
+  "case00-I1-F": {
+    "columns": [],
+    "constant": 0.470703125
+  },
+  "case00-I2-S": {
+    "columns": [],
+    "constant": 0.470703125
+  },
+  "case00-I2-O": {
+    "columns": [],
+    "constant": 0.470703125
+  },
+  "case00-I2-V_a": {
+    "columns": [],
+    "constant": 0.470703125
+  },
+  "case00-I2-V_b": {
+    "columns": [],
+    "constant": 0.470703125
+  },
+  "case00-I2-V_c": {
+    "columns": [],
+    "constant": 0.470703125
+  },
+  "case00-I2-V_ab": {
+    "columns": [],
+    "constant": 0.470703125
+  },
+  "case00-I2-V_ac": {
+    "columns": [],
+    "constant": 0.470703125
+  },
+  "case00-I2-V_bc": {
+    "columns": [],
+    "constant": 0.470703125
+  },
+  "case00-I2-F": {
+    "columns": [
+      1,
+      2,
+      3
+    ],
+    "constant": null
+  },
+  "case04-I0-S": {
+    "columns": [],
+    "constant": 0.484375
+  },
+  "case04-I0-O": {
+    "columns": [],
+    "constant": 0.484375
+  },
+  "case04-I0-V_a": {
+    "columns": [],
+    "constant": 0.484375
+  },
+  "case04-I0-V_b": {
+    "columns": [],
+    "constant": 0.484375
+  },
+  "case04-I0-V_c": {
+    "columns": [],
+    "constant": 0.484375
+  },
+  "case04-I0-V_ab": {
+    "columns": [],
+    "constant": 0.484375
+  },
+  "case04-I0-V_ac": {
+    "columns": [],
+    "constant": 0.484375
+  },
+  "case04-I0-V_bc": {
+    "columns": [],
+    "constant": 0.484375
+  },
+  "case04-I0-F": {
+    "columns": [],
+    "constant": 0.484375
+  },
+  "case04-I1-S": {
+    "columns": [],
+    "constant": 0.484375
+  },
+  "case04-I1-O": {
+    "columns": [],
+    "constant": 0.484375
+  },
+  "case04-I1-V_a": {
+    "columns": [],
+    "constant": 0.484375
+  },
+  "case04-I1-V_b": {
+    "columns": [],
+    "constant": 0.484375
+  },
+  "case04-I1-V_c": {
+    "columns": [],
+    "constant": 0.484375
+  },
+  "case04-I1-V_ab": {
+    "columns": [],
+    "constant": 0.484375
+  },
+  "case04-I1-V_ac": {
+    "columns": [],
+    "constant": 0.484375
+  },
+  "case04-I1-V_bc": {
+    "columns": [],
+    "constant": 0.484375
+  },
+  "case04-I1-F": {
+    "columns": [],
+    "constant": 0.484375
+  },
+  "case04-I2-S": {
+    "columns": [],
+    "constant": 0.484375
+  },
+  "case04-I2-O": {
+    "columns": [],
+    "constant": 0.484375
+  },
+  "case04-I2-V_a": {
+    "columns": [],
+    "constant": 0.484375
+  },
+  "case04-I2-V_b": {
+    "columns": [],
+    "constant": 0.484375
+  },
+  "case04-I2-V_c": {
+    "columns": [],
+    "constant": 0.484375
+  },
+  "case04-I2-V_ab": {
+    "columns": [],
+    "constant": 0.484375
+  },
+  "case04-I2-V_ac": {
+    "columns": [],
+    "constant": 0.484375
+  },
+  "case04-I2-V_bc": {
+    "columns": [],
+    "constant": 0.484375
+  },
+  "case04-I2-F": {
+    "columns": [],
+    "constant": 0.484375
+  }
+}

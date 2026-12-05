@@ -1,0 +1,326 @@
+{
+  "spec_sha256": "962decb96f24c087789d214976be68e319b03066f9b2fbfca0c3cbff4a2850fe",
+  "prediction_lock_sha256": "dc54d407ff50edceee3619352f2cea3be8202c2c7161e3b2f547083ee5de1eec",
+  "answer_lock_sha256": "67c7855ec8e7eb4ee464d7d836dc012c68378e1361907fc62748be190ff91748",
+  "inference": "paired independent worlds conditional on fixed fits",
+  "cases": [
+    {
+      "case": "0_B1_2",
+      "query": "affine_superposition_and_order_effect",
+      "status": "affine_superposition_and_order_effect",
+      "S_postfit_difference_prediction": true,
+      "O_absolute_and_difference_prediction": true,
+      "visibility_scope": "S deployment uses the public-data-trained candidate plus current public intervention schedule. This scores a restricted post-fit reader, not identification directly from legacy aggregate metrics.",
+      "smallest_registered_sufficient_view_for_both_paths": "O",
+      "S_and_O_identical_forecast_bytes": false,
+      "strict_minimality_proven": false,
+      "V_F": "O projections are admissible; branch trials estimate sufficiency of O only",
+      "intervention_availability": {
+        "I0": true,
+        "I1": true,
+        "I2": "matched semantic donor replay"
+      },
+      "I2_matched_replay_max": 0.0,
+      "witnesses": {
+        "superposition": true,
+        "basepoint_invariance": true,
+        "order_effect": true,
+        "wrong_basis": true
+      },
+      "excluded": [
+        "commuting sampled actions on this joint chart and observed pair of words"
+      ],
+      "equivalent": [],
+      "other_compatible_or_unresolved": [
+        "source family across unrestricted representations"
+      ],
+      "scheduled": 1536,
+      "scored": 1536
+    },
+    {
+      "case": "1_B2_4",
+      "query": "labelled_field_response",
+      "status": "labelled_field_response",
+      "S_postfit_difference_prediction": true,
+      "O_absolute_and_difference_prediction": true,
+      "visibility_scope": "S deployment uses the public-data-trained candidate plus current public intervention schedule. This scores a restricted post-fit reader, not identification directly from legacy aggregate metrics.",
+      "smallest_registered_sufficient_view_for_both_paths": "O",
+      "S_and_O_identical_forecast_bytes": false,
+      "strict_minimality_proven": false,
+      "V_F": "O projections are admissible; branch trials estimate sufficiency of O only",
+      "intervention_availability": {
+        "I0": true,
+        "I1": true,
+        "I2": "matched semantic donor replay"
+      },
+      "I2_matched_replay_max": 0.0,
+      "witnesses": {
+        "shared_pulse": true,
+        "support": true,
+        "label_permutation": true
+      },
+      "excluded": [],
+      "equivalent": [],
+      "other_compatible_or_unresolved": [
+        "finite-size unrestricted B1 linear map",
+        "B4 with identical arms",
+        "B5 with zero lag"
+      ],
+      "scheduled": 1536,
+      "scored": 1536
+    },
+    {
+      "case": "2_B2_8",
+      "query": "labelled_field_response",
+      "status": "labelled_field_response",
+      "S_postfit_difference_prediction": true,
+      "O_absolute_and_difference_prediction": true,
+      "visibility_scope": "S deployment uses the public-data-trained candidate plus current public intervention schedule. This scores a restricted post-fit reader, not identification directly from legacy aggregate metrics.",
+      "smallest_registered_sufficient_view_for_both_paths": "O",
+      "S_and_O_identical_forecast_bytes": false,
+      "strict_minimality_proven": false,
+      "V_F": "O projections are admissible; branch trials estimate sufficiency of O only",
+      "intervention_availability": {
+        "I0": true,
+        "I1": true,
+        "I2": "matched semantic donor replay"
+      },
+      "I2_matched_replay_max": 0.0,
+      "witnesses": {
+        "shared_pulse": true,
+        "support": true,
+        "label_permutation": true,
+        "rank": true
+      },
+      "excluded": [
+        "rank<=4 linear factorization of the measured first-action response in the registered chart"
+      ],
+      "equivalent": [],
+      "other_compatible_or_unresolved": [
+        "finite-size unrestricted B1 linear map",
+        "B4 with identical arms",
+        "B5 with zero lag"
+      ],
+      "scheduled": 1536,
+      "scored": 1536
+    },
+    {
+      "case": "3_B2_12",
+      "query": "labelled_field_response",
+      "status": "labelled_field_response",
+      "S_postfit_difference_prediction": true,
+      "O_absolute_and_difference_prediction": true,
+      "visibility_scope": "S deployment uses the public-data-trained candidate plus current public intervention schedule. This scores a restricted post-fit reader, not identification directly from legacy aggregate metrics.",
+      "smallest_registered_sufficient_view_for_both_paths": "O",
+      "S_and_O_identical_forecast_bytes": false,
+      "strict_minimality_proven": false,
+      "V_F": "O projections are admissible; branch trials estimate sufficiency of O only",
+      "intervention_availability": {
+        "I0": false,
+        "I1": true,
+        "I2": "matched semantic donor replay"
+      },
+      "I2_matched_replay_max": 0.0,
+      "witnesses": {
+        "shared_pulse": true,
+        "support": true,
+        "label_permutation": true,
+        "rank": true
+      },
+      "excluded": [
+        "rank<=4 linear factorization of the measured first-action response in the registered chart"
+      ],
+      "equivalent": [],
+      "other_compatible_or_unresolved": [
+        "finite-size unrestricted B1 linear map",
+        "B4 with identical arms",
+        "B5 with zero lag"
+      ],
+      "scheduled": 1536,
+      "scored": 1536
+    },
+    {
+      "case": "4_B2_16",
+      "query": "labelled_field_response",
+      "status": "labelled_field_response",
+      "S_postfit_difference_prediction": true,
+      "O_absolute_and_difference_prediction": true,
+      "visibility_scope": "S deployment uses the public-data-trained candidate plus current public intervention schedule. This scores a restricted post-fit reader, not identification directly from legacy aggregate metrics.",
+      "smallest_registered_sufficient_view_for_both_paths": "O",
+      "S_and_O_identical_forecast_bytes": false,
+      "strict_minimality_proven": false,
+      "V_F": "O projections are admissible; branch trials estimate sufficiency of O only",
+      "intervention_availability": {
+        "I0": false,
+        "I1": true,
+        "I2": "matched semantic donor replay"
+      },
+      "I2_matched_replay_max": 0.0,
+      "witnesses": {
+        "shared_pulse": true,
+        "support": true,
+        "label_permutation": true,
+        "rank": true
+      },
+      "excluded": [
+        "rank<=4 linear factorization of the measured first-action response in the registered chart"
+      ],
+      "equivalent": [],
+      "other_compatible_or_unresolved": [
+        "finite-size unrestricted B1 linear map",
+        "B4 with identical arms",
+        "B5 with zero lag"
+      ],
+      "scheduled": 1536,
+      "scored": 1536
+    },
+    {
+      "case": "5_B3_5",
+      "query": "unique_B3_within_P7_restricted_families",
+      "status": "unique_B3_within_P7_restricted_families",
+      "S_postfit_difference_prediction": false,
+      "O_absolute_and_difference_prediction": true,
+      "visibility_scope": "S deployment uses the public-data-trained candidate plus current public intervention schedule. This scores a restricted post-fit reader, not identification directly from legacy aggregate metrics.",
+      "smallest_registered_sufficient_view_for_both_paths": "O",
+      "S_and_O_identical_forecast_bytes": false,
+      "strict_minimality_proven": false,
+      "V_F": "O projections are admissible; branch trials estimate sufficiency of O only",
+      "intervention_availability": {
+        "I0": true,
+        "I1": true,
+        "I2": "matched semantic donor replay"
+      },
+      "I2_matched_replay_max": 0.0,
+      "witnesses": {
+        "exact": true,
+        "copy": true,
+        "full_cube": true,
+        "fixed_guard_interaction": true,
+        "missing_trigger": true,
+        "fixed_side_matched": true
+      },
+      "excluded": [
+        "B1",
+        "B2",
+        "B4",
+        "B5"
+      ],
+      "equivalent": [],
+      "other_compatible_or_unresolved": [
+        "unvisited read edge in separate rare-trigger control"
+      ],
+      "scheduled": 1536,
+      "scored": 1536
+    },
+    {
+      "case": "6_B4_1",
+      "query": "guard_jump_under_declared_bound_and_separate_kink_witness",
+      "status": "guard_jump_under_declared_bound_and_separate_kink_witness",
+      "S_postfit_difference_prediction": true,
+      "O_absolute_and_difference_prediction": true,
+      "visibility_scope": "S deployment uses the public-data-trained candidate plus current public intervention schedule. This scores a restricted post-fit reader, not identification directly from legacy aggregate metrics.",
+      "smallest_registered_sufficient_view_for_both_paths": "S",
+      "S_and_O_identical_forecast_bytes": true,
+      "strict_minimality_proven": false,
+      "V_F": "O projections are admissible; branch trials estimate sufficiency of O only",
+      "intervention_availability": {
+        "I0": false,
+        "I1": true,
+        "I2": "matched semantic donor replay"
+      },
+      "I2_matched_replay_max": 0.0,
+      "witnesses": {
+        "jump": true,
+        "location": true,
+        "continuous_kink": true,
+        "smooth_control": true,
+        "equal_arms": true,
+        "bounded_slope": true,
+        "single_side_ambiguity": true
+      },
+      "excluded": [
+        "global Lipschitz<=0.5 alternative"
+      ],
+      "equivalent": [],
+      "other_compatible_or_unresolved": [
+        "unbounded-slope smooth interpolants on finite queries",
+        "guard location on the one-sided control"
+      ],
+      "scheduled": 1536,
+      "scored": 1536
+    },
+    {
+      "case": "7_B5_2",
+      "query": "order_two_in_scalar_projection_and_B1_B5_equivalence",
+      "status": "order_two_in_scalar_projection_and_B1_B5_equivalence",
+      "S_postfit_difference_prediction": true,
+      "O_absolute_and_difference_prediction": true,
+      "visibility_scope": "S deployment uses the public-data-trained candidate plus current public intervention schedule. This scores a restricted post-fit reader, not identification directly from legacy aggregate metrics.",
+      "smallest_registered_sufficient_view_for_both_paths": "O",
+      "S_and_O_identical_forecast_bytes": false,
+      "strict_minimality_proven": false,
+      "V_F": "O projections are admissible; branch trials estimate sufficiency of O only",
+      "intervention_availability": {
+        "I0": true,
+        "I1": true,
+        "I2": "matched semantic donor replay"
+      },
+      "I2_matched_replay_max": 0.0,
+      "witnesses": {
+        "history_slope": true,
+        "memory_gain": true,
+        "kernel_error": true,
+        "companion": true,
+        "zero_lag": true,
+        "hidden_offset_control": true
+      },
+      "excluded": [
+        "memoryless scalar transition under the given matched reset"
+      ],
+      "equivalent": [
+        "B1 companion",
+        "B5 scalar AR(2)"
+      ],
+      "other_compatible_or_unresolved": [
+        "physical storage or implementation label under conjugate semantic interventions"
+      ],
+      "scheduled": 1536,
+      "scored": 1536
+    },
+    {
+      "case": "8_B2_20",
+      "query": "labelled_field_response",
+      "status": "labelled_field_response",
+      "S_postfit_difference_prediction": true,
+      "O_absolute_and_difference_prediction": true,
+      "visibility_scope": "S deployment uses the public-data-trained candidate plus current public intervention schedule. This scores a restricted post-fit reader, not identification directly from legacy aggregate metrics.",
+      "smallest_registered_sufficient_view_for_both_paths": "O",
+      "S_and_O_identical_forecast_bytes": false,
+      "strict_minimality_proven": false,
+      "V_F": "O projections are admissible; branch trials estimate sufficiency of O only",
+      "intervention_availability": {
+        "I0": false,
+        "I1": true,
+        "I2": "matched semantic donor replay"
+      },
+      "I2_matched_replay_max": 0.0,
+      "witnesses": {
+        "shared_pulse": true,
+        "support": true,
+        "label_permutation": true,
+        "rank": true
+      },
+      "excluded": [
+        "rank<=4 linear factorization of the measured first-action response in the registered chart"
+      ],
+      "equivalent": [],
+      "other_compatible_or_unresolved": [
+        "finite-size unrestricted B1 linear map",
+        "B4 with identical arms",
+        "B5 with zero lag"
+      ],
+      "scheduled": 1536,
+      "scored": 1536
+    }
+  ]
+}

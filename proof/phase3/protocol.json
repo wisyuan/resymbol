@@ -1,0 +1,30 @@
+{
+  "version": "3.0",
+  "design": "fitted dynamics under matched actions and causal cutoffs",
+  "global_familywise_alpha": 0.05,
+  "bonferroni_capacity": 4096,
+  "interval_allocation": {"information_controls": 1536, "branches": 1536, "fitted_models": 1024},
+  "thresholds": {"absolute_response_rmse": 0.05, "separation": 0.02, "equivalence": 0.01, "support_f1": 0.95, "nonwrite_rate": 0.01, "exact_rollout_rate": 0.95},
+  "blind_order": ["pilot_calibration", "release_protocol_and_component_specs", "freeze_predictors", "seal_forecasts", "execute_private_future", "rescore", "lock_decisions", "reveal_sources"],
+  "information_controls": {
+    "seeds": {"train": 319891, "calibration": 319901, "pilot": 319993, "test": 320009, "power": 320017},
+    "worlds": {"train": 512, "calibration": 256, "pilot": 256, "test": 2048},
+    "world_unit": "one independent hold-or-flip rule, paired over all views, sweeps, horizons and interventions; conditional on the development-trained adapter",
+    "challenges": ["shares", "local", "public_probe", "exchange_gate", "unexcited"],
+    "views": {"S": "frozen phase-II public diagnostic panel, future public query schedule only", "O": "S plus numeric causal public prefix of diagnostic trial", "blocks": ["a", "b", "c"], "F": "O and all three complete per-event registered state-share histories", "V": "all six nonempty proper subsets of the three blocks, including equal-byte singletons and all delete-one pairs"},
+    "interventions": {"I0": "known zero reset and ordinary diagnostic action", "I1": "I0 plus public read-probe action on its registered channel", "I2": "I1 plus reachable donor context exchange, using the same public semantic operation across views"},
+    "cutoff": "two diagnostic states (reset, after action); future query is an independent reset and score-only pair of branches under a public eight-action schedule",
+    "query": "paired control/treated semantic bit at each of eight steps. Four odd-parity steps are arranged randomly per world. Public output may be constant while the separately registered semantic response differs.",
+    "fit": "same exact-or-prior parity readout trained on diagnostic columns, 16 subsets at most, no training on confirmation worlds. The future bit trajectory follows the two registered candidate transitions. Masked channels are physically excluded before prediction.",
+    "primary": ["paired response NRMSE", "gap against full on same worlds", "whole-trajectory exact match"],
+    "statistics": "exact binomial simultaneous coverage for a fixed trained adapter on two-point conditional losses when verified by an exact finite support check; interval arithmetic for paired NRMSE gaps; Clopper-Pearson for exact match including all-success cases; paired world bootstrap standard errors as diagnostics. No inference over fitted weights from fixed-weight runs.",
+    "negative_controls": ["unreachable diagnostic trigger", "only metadata", "inactive label-correlated register on training shells decorrelated at confirmation", "oversized irrelevant noise", "shuffled diagnostic times", "equal-donor sham", "wrong donor", "future permutation", "invertible re-encoding"],
+    "strict_certificate": "all maximal proper projections of independent uniform 3-share parity encode the identical transcript law; a full-input parity decoder recovers the state, and fixed subset permissions apply through the entire diagnostic episode"
+  },
+  "branches_spec": "branches_spec.json",
+  "model_spec_directory": "models",
+  "transfer_spec": "transfer_spec.json",
+  "release_policy": "Freeze the common design and all component specifications before confirmation. Each component also seals its own calibrated weights, pilot and power assumptions before opening that component's independent confirmation worlds.",
+  "regression": {"phase2_commit": "bc6c0f846fd8d4250ebd75b7e87e1ee69e9c30ff", "phase2_protocol_lf_sha256": "ab1f006b2e354eceb52d727836a05594d628c47ceb03c64ff90681210c9b73b3"},
+  "stopping": "One confirmation per frozen release. Corrections affecting predictions or scoring require disclosed supersession. Inaccessible or underpowered cells stay explicitly unmeasured or inconclusive."
+}

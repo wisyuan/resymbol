@@ -1,0 +1,20 @@
+{
+  "split": "independent pilot, B2 uses size 12",
+  "resamples": 6000,
+  "prospective_n": 1536,
+  "paired_unit": "world, retaining all experiments within a fixed simulator",
+  "continuous_joint_power": 1.0,
+  "binary_alternatives": {
+    "success": {
+      "alternative_probability": 0.9999,
+      "joint_component_power": 1.0
+    },
+    "failure": {
+      "alternative_probability": 0.0001,
+      "joint_component_power": 0.989350237704875
+    }
+  },
+  "conservative_joint_lower": 0.9780858511263323,
+  "target": 0.9,
+  "extrapolation": "conditional on empirical pilot law for continuous endpoints and stated binary alternatives; size 20 has no pilot power estimate"
+}

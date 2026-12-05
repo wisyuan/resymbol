@@ -1,0 +1,170 @@
+{
+  "protocol_sha256": "962decb96f24c087789d214976be68e319b03066f9b2fbfca0c3cbff4a2850fe",
+  "pilot_forecast_lock_sha256": "e34102105559d5ff3874dda463751b0c77d71c311e9a619a1b17867d4b20600b",
+  "split": "pilot only; no size-20 worlds generated",
+  "models": "one fixed fitted reader per family",
+  "worlds_per_case": 1536,
+  "power_repetitions": 20000,
+  "tail_repetitions": 400000,
+  "conditional_joint_continuous_power": 1.0,
+  "power": {
+    "0_B1_2/public_absolute_gate": 1.0,
+    "0_B1_2/wrong_candidate_gap": 1.0,
+    "0_B1_2/summary_response_equivalence": 1.0,
+    "1_B2_4/public_absolute_gate": 1.0,
+    "1_B2_4/wrong_candidate_gap": 1.0,
+    "1_B2_4/summary_response_equivalence": 1.0,
+    "2_B2_8/public_absolute_gate": 1.0,
+    "2_B2_8/wrong_candidate_gap": 1.0,
+    "2_B2_8/summary_response_equivalence": 1.0,
+    "3_B2_12/public_absolute_gate": 1.0,
+    "3_B2_12/wrong_candidate_gap": 1.0,
+    "3_B2_12/summary_response_equivalence": 1.0,
+    "4_B2_16/public_absolute_gate": 1.0,
+    "4_B2_16/wrong_candidate_gap": 1.0,
+    "4_B2_16/summary_response_equivalence": 1.0,
+    "5_B3_5/public_absolute_gate": 1.0,
+    "5_B3_5/summary_gap": 1.0,
+    "6_B4_1/public_absolute_gate": 1.0,
+    "7_B5_2/public_absolute_gate": 1.0,
+    "7_B5_2/wrong_candidate_gap": 1.0,
+    "7_B5_2/summary_response_equivalence": 1.0,
+    "B1/order_mse": 1.0,
+    "3_B2_12/rank_margin": 1.0,
+    "4_B2_16/rank_margin": 1.0,
+    "B4/finest_guard_margin": 1.0,
+    "B4/kink_margin": 1.0,
+    "B5/negative_lag": 1.0,
+    "B5/zero_lag": 1.0
+  },
+  "binary_design": {
+    "simultaneous_slot_alpha": 1.220703125e-05,
+    "alternative_nonwrite_error": 0.0001,
+    "allowed_failure_count_at_error_gate": 1,
+    "power_exact": 0.989350237704875,
+    "binomial_interval_coverage_at_p": {
+      "0.0": 1.0,
+      "0.0001": 0.999999376788606,
+      "0.001": 0.9999950754831379,
+      "0.01": 0.999992407738767,
+      "0.5": 0.9999900672363182,
+      "0.99": 0.9999924077387665,
+      "0.9999": 0.999999376788606,
+      "1.0": 1.0
+    },
+    "interpretation": "Design alternatives, conditional on fixed model; 256 pilot worlds cannot establish a true error rate of 0.0001."
+  },
+  "conservative_joint_design_power_lower": 0.9787004754097499,
+  "paired_influence_tail_coverage": {
+    "0_B1_2/public_absolute_gate": {
+      "misses": 0,
+      "marginal_miss_probability_upper95": 7.489302638917941e-06
+    },
+    "0_B1_2/wrong_candidate_gap": {
+      "misses": 0,
+      "marginal_miss_probability_upper95": 7.489302638917941e-06
+    },
+    "0_B1_2/summary_response_equivalence": {
+      "misses": 0,
+      "marginal_miss_probability_upper95": 7.489302638917941e-06
+    },
+    "1_B2_4/public_absolute_gate": {
+      "misses": 0,
+      "marginal_miss_probability_upper95": 7.489302638917941e-06
+    },
+    "1_B2_4/wrong_candidate_gap": {
+      "misses": 0,
+      "marginal_miss_probability_upper95": 7.489302638917941e-06
+    },
+    "1_B2_4/summary_response_equivalence": {
+      "misses": 0,
+      "marginal_miss_probability_upper95": 7.489302638917941e-06
+    },
+    "2_B2_8/public_absolute_gate": {
+      "misses": 0,
+      "marginal_miss_probability_upper95": 7.489302638917941e-06
+    },
+    "2_B2_8/wrong_candidate_gap": {
+      "misses": 0,
+      "marginal_miss_probability_upper95": 7.489302638917941e-06
+    },
+    "2_B2_8/summary_response_equivalence": {
+      "misses": 0,
+      "marginal_miss_probability_upper95": 7.489302638917941e-06
+    },
+    "3_B2_12/public_absolute_gate": {
+      "misses": 0,
+      "marginal_miss_probability_upper95": 7.489302638917941e-06
+    },
+    "3_B2_12/wrong_candidate_gap": {
+      "misses": 0,
+      "marginal_miss_probability_upper95": 7.489302638917941e-06
+    },
+    "3_B2_12/summary_response_equivalence": {
+      "misses": 0,
+      "marginal_miss_probability_upper95": 7.489302638917941e-06
+    },
+    "4_B2_16/public_absolute_gate": {
+      "misses": 0,
+      "marginal_miss_probability_upper95": 7.489302638917941e-06
+    },
+    "4_B2_16/wrong_candidate_gap": {
+      "misses": 0,
+      "marginal_miss_probability_upper95": 7.489302638917941e-06
+    },
+    "4_B2_16/summary_response_equivalence": {
+      "misses": 0,
+      "marginal_miss_probability_upper95": 7.489302638917941e-06
+    },
+    "5_B3_5/summary_gap": {
+      "misses": 0,
+      "marginal_miss_probability_upper95": 7.489302638917941e-06
+    },
+    "6_B4_1/public_absolute_gate": {
+      "misses": 0,
+      "marginal_miss_probability_upper95": 7.489302638917941e-06
+    },
+    "7_B5_2/public_absolute_gate": {
+      "misses": 0,
+      "marginal_miss_probability_upper95": 7.489302638917941e-06
+    },
+    "7_B5_2/wrong_candidate_gap": {
+      "misses": 0,
+      "marginal_miss_probability_upper95": 7.489302638917941e-06
+    },
+    "7_B5_2/summary_response_equivalence": {
+      "misses": 0,
+      "marginal_miss_probability_upper95": 7.489302638917941e-06
+    },
+    "B1/order_mse": {
+      "misses": 0,
+      "marginal_miss_probability_upper95": 7.489302638917941e-06
+    },
+    "3_B2_12/rank_margin": {
+      "misses": 0,
+      "marginal_miss_probability_upper95": 7.489302638917941e-06
+    },
+    "4_B2_16/rank_margin": {
+      "misses": 0,
+      "marginal_miss_probability_upper95": 7.489302638917941e-06
+    },
+    "B4/finest_guard_margin": {
+      "misses": 0,
+      "marginal_miss_probability_upper95": 7.489302638917941e-06
+    },
+    "B4/kink_margin": {
+      "misses": 0,
+      "marginal_miss_probability_upper95": 7.489302638917941e-06
+    },
+    "B5/negative_lag": {
+      "misses": 0,
+      "marginal_miss_probability_upper95": 7.489302638917941e-06
+    },
+    "B5/zero_lag": {
+      "misses": 0,
+      "marginal_miss_probability_upper95": 7.489302638917941e-06
+    }
+  },
+  "coverage_scope": "Pilot empirical-law calibration for varying means and paired root influences, with per-endpoint Monte Carlo uncertainty. CP is exact independently of pilot. An untouched size has no empirical power estimate.",
+  "untouched_size20_power": "unmeasured; evaluate its prespecified CI or report inconclusive"
+}

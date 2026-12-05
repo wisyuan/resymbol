@@ -1,0 +1,41 @@
+{
+  "component": "finite information controls",
+  "paired_worlds": 2048,
+  "fixed_measurement_maps": 5,
+  "pilot_worlds_per_map": 256,
+  "population": "fixed learned adapter; independent worlds",
+  "monte_carlo_runs": 4000,
+  "simultaneous_prevalence_coverage_observed": 1.0,
+  "joint_minimum_effect_and_equivalence_power": 1.0,
+  "power_mc_lower_95": 0.9990782052505169,
+  "target": 0.9,
+  "conditional_effects": {
+    "shares": {
+      "pilot_rule_prevalence": 0.48046875,
+      "training_constant": 0.490234375,
+      "all_simulated_gates_passed": true
+    },
+    "local": {
+      "pilot_rule_prevalence": 0.5234375,
+      "training_constant": 0.484375,
+      "all_simulated_gates_passed": true
+    },
+    "public_probe": {
+      "pilot_rule_prevalence": 0.47265625,
+      "training_constant": 0.53125,
+      "all_simulated_gates_passed": true
+    },
+    "exchange_gate": {
+      "pilot_rule_prevalence": 0.46875,
+      "training_constant": 0.470703125,
+      "all_simulated_gates_passed": true
+    },
+    "unexcited": {
+      "pilot_rule_prevalence": 0.5546875,
+      "training_constant": 0.484375,
+      "all_simulated_gates_passed": true
+    }
+  },
+  "pilot_rows": 15,
+  "noise_model": "exact binary sensor, four odd forecast steps; Bernoulli mixing prevalence from independent pilot"
+}

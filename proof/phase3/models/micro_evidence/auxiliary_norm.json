@@ -1,0 +1,30 @@
+{
+  "domain": "four binary visible coordinates, one replaced bit, eight binary actions; other donor coordinates have no effect",
+  "pure_simulation": true,
+  "purpose": "Post-confirmation exhaustion of the B3 scalar norm as a smaller sufficient alternative",
+  "rows": {
+    "4101": {
+      "action_words": 256,
+      "capture_keys": [
+        "norm"
+      ],
+      "input_histories": 128,
+      "max_path_difference": 0.0,
+      "public_collisions_with_different_future": 12288,
+      "scalar_bytes_per_input": 8,
+      "trajectories": 32768
+    },
+    "4103": {
+      "action_words": 256,
+      "capture_keys": [
+        "norm"
+      ],
+      "input_histories": 128,
+      "max_path_difference": 0.0,
+      "public_collisions_with_different_future": 12288,
+      "scalar_bytes_per_input": 8,
+      "trajectories": 32768
+    }
+  },
+  "weights_sha256": "4349bd94c36ed12cade8141939640c07181eb9db840a42d39bfc8be2e8a30848"
+}

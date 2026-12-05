@@ -1,0 +1,22 @@
+{
+  "question": "Do the fixed learned checkpoints reproduce the five specific semantic witnesses on independent worlds?",
+  "checkpoints": "the ten fixed trained micro-world networks in models/spec.json; two seeds per family; conditional inference",
+  "views": "public semantic reset and actions for calibrated forecasts; same observer for both arms. Hidden trajectories are unnecessary if the public intervention suffices.",
+  "seeds": {"calibration": 901919, "pilot": 901921, "test": 901931, "power": 901943},
+  "worlds": {"calibration": 128, "pilot": 128, "test": 1536},
+  "assays": {"B1": "common-chart superposition at variable bases, affine base independence and noncommuting order",
+    "B2": "signed pulse at one independently chosen site, eight horizons, labelled support F1, rank-five bound, extrapolation to untouched size 20",
+    "B3": "two-by-two factorial at fixed bit zero side; test parity and copied coordinates under action zero",
+    "B4": "learn bracket on calibration grid, refine by public bisection, retest multiple widths at unseen points. L=0.5 and numerical/sensor halfwidth=0.0001.",
+    "B5": "clamp current scalar, perturb lag by signed nonzero dose at common initialization, predict signed lag and eight-step kernel"},
+  "metrics": {
+    "each": "eight-step normalized response loss upper <0.05 and nonzero predictive variance",
+    "B1": "superposition RMS upper <0.01, cross-base residual upper <0.01, mixed-order response RMS lower >0.02",
+    "B2": "normalised pulse error upper <0.05, support threshold .001 and F1 lower >=.95, fifth singular value minus a calibrated operator-norm measurement error bound lower >0",
+    "B3": "mixed difference magnitude lower >0.0004, nonwrite error probability upper <=.01 and eight-step exact match lower >=.95",
+    "B4": "cross-guard excess over 0.5 times width plus twice sensor error lower >0; calibration bracket width <0.001",
+    "B5": "minus signed first-step lag slope lower >0.05, response error upper <.05",
+    "familywise": "maximum 128 slots from the common 4096 (within fitted_models allocation); binary rates exact, continuous approximate fixed-weight world t bounds. Full/no-history equivalence supported only by algebra or finite exhaustion; no full-model structural uniqueness based on transfer alone."
+  },
+  "stop": "Run once on test after pilot and global design release. Domain based on visible task constraints. An external checkpoint only receives probes for which the public semantic resets are defined."
+}

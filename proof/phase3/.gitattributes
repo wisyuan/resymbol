@@ -1,0 +1,5 @@
+# Component seals hash exact bytes, including the line endings used at registration.
+*.py -text
+*.json -text
+*.npz binary
+*.png binary

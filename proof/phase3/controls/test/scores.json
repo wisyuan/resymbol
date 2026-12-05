@@ -1,0 +1,2990 @@
+{
+  "exchange_gate/I0": {
+    "verdict": "inconclusive_missing_excitation",
+    "worlds": 2048,
+    "minimum_verified_views": [],
+    "effects": {
+      "S": {
+        "response_nrmse": 0.3541193911845137,
+        "simultaneous_ci": [
+          0.3521098266846197,
+          0.35611813151955957
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "O": {
+        "response_nrmse": 0.3541193911845137,
+        "simultaneous_ci": [
+          0.3521098266846197,
+          0.35611813151955957
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_a": {
+        "response_nrmse": 0.3541193911845137,
+        "simultaneous_ci": [
+          0.3521098266846197,
+          0.35611813151955957
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_b": {
+        "response_nrmse": 0.3541193911845137,
+        "simultaneous_ci": [
+          0.3521098266846197,
+          0.35611813151955957
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_c": {
+        "response_nrmse": 0.3541193911845137,
+        "simultaneous_ci": [
+          0.3521098266846197,
+          0.35611813151955957
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_ab": {
+        "response_nrmse": 0.3541193911845137,
+        "simultaneous_ci": [
+          0.3521098266846197,
+          0.35611813151955957
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_ac": {
+        "response_nrmse": 0.3541193911845137,
+        "simultaneous_ci": [
+          0.3521098266846197,
+          0.35611813151955957
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_bc": {
+        "response_nrmse": 0.3541193911845137,
+        "simultaneous_ci": [
+          0.3521098266846197,
+          0.35611813151955957
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "F": {
+        "response_nrmse": 0.3541193911845137,
+        "simultaneous_ci": [
+          0.3521098266846197,
+          0.35611813151955957
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      }
+    },
+    "independent_fitted_models": 0,
+    "basis": "fixed synthetic measurement map and registered two-law family"
+  },
+  "exchange_gate/I1": {
+    "verdict": "inconclusive_missing_excitation",
+    "worlds": 2048,
+    "minimum_verified_views": [],
+    "effects": {
+      "S": {
+        "response_nrmse": 0.3541193911845137,
+        "simultaneous_ci": [
+          0.3521098266846197,
+          0.35611813151955957
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "O": {
+        "response_nrmse": 0.3541193911845137,
+        "simultaneous_ci": [
+          0.3521098266846197,
+          0.35611813151955957
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_a": {
+        "response_nrmse": 0.3541193911845137,
+        "simultaneous_ci": [
+          0.3521098266846197,
+          0.35611813151955957
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_b": {
+        "response_nrmse": 0.3541193911845137,
+        "simultaneous_ci": [
+          0.3521098266846197,
+          0.35611813151955957
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_c": {
+        "response_nrmse": 0.3541193911845137,
+        "simultaneous_ci": [
+          0.3521098266846197,
+          0.35611813151955957
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_ab": {
+        "response_nrmse": 0.3541193911845137,
+        "simultaneous_ci": [
+          0.3521098266846197,
+          0.35611813151955957
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_ac": {
+        "response_nrmse": 0.3541193911845137,
+        "simultaneous_ci": [
+          0.3521098266846197,
+          0.35611813151955957
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_bc": {
+        "response_nrmse": 0.3541193911845137,
+        "simultaneous_ci": [
+          0.3521098266846197,
+          0.35611813151955957
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "F": {
+        "response_nrmse": 0.3541193911845137,
+        "simultaneous_ci": [
+          0.3521098266846197,
+          0.35611813151955957
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      }
+    },
+    "independent_fitted_models": 0,
+    "basis": "fixed synthetic measurement map and registered two-law family"
+  },
+  "exchange_gate/I2": {
+    "verdict": "full_necessary_in_registered_partition",
+    "worlds": 2048,
+    "minimum_verified_views": [
+      "F"
+    ],
+    "effects": {
+      "S": {
+        "response_nrmse": 0.3541193911845137,
+        "simultaneous_ci": [
+          0.3521098266846197,
+          0.35611813151955957
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.3541193911845137,
+        "gain_ci": [
+          0.3521098266846197,
+          0.35611813151955957
+        ],
+        "paired_bootstrap_se": 0.0004618982693554654
+      },
+      "O": {
+        "response_nrmse": 0.3541193911845137,
+        "simultaneous_ci": [
+          0.3521098266846197,
+          0.35611813151955957
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.3541193911845137,
+        "gain_ci": [
+          0.3521098266846197,
+          0.35611813151955957
+        ],
+        "paired_bootstrap_se": 0.0004618982693554654
+      },
+      "V_a": {
+        "response_nrmse": 0.3541193911845137,
+        "simultaneous_ci": [
+          0.3521098266846197,
+          0.35611813151955957
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.3541193911845137,
+        "gain_ci": [
+          0.3521098266846197,
+          0.35611813151955957
+        ],
+        "paired_bootstrap_se": 0.0004618982693554654
+      },
+      "V_b": {
+        "response_nrmse": 0.3541193911845137,
+        "simultaneous_ci": [
+          0.3521098266846197,
+          0.35611813151955957
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.3541193911845137,
+        "gain_ci": [
+          0.3521098266846197,
+          0.35611813151955957
+        ],
+        "paired_bootstrap_se": 0.0004618982693554654
+      },
+      "V_c": {
+        "response_nrmse": 0.3541193911845137,
+        "simultaneous_ci": [
+          0.3521098266846197,
+          0.35611813151955957
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.3541193911845137,
+        "gain_ci": [
+          0.3521098266846197,
+          0.35611813151955957
+        ],
+        "paired_bootstrap_se": 0.0004618982693554654
+      },
+      "V_ab": {
+        "response_nrmse": 0.3541193911845137,
+        "simultaneous_ci": [
+          0.3521098266846197,
+          0.35611813151955957
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.3541193911845137,
+        "gain_ci": [
+          0.3521098266846197,
+          0.35611813151955957
+        ],
+        "paired_bootstrap_se": 0.0004618982693554654
+      },
+      "V_ac": {
+        "response_nrmse": 0.3541193911845137,
+        "simultaneous_ci": [
+          0.3521098266846197,
+          0.35611813151955957
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.3541193911845137,
+        "gain_ci": [
+          0.3521098266846197,
+          0.35611813151955957
+        ],
+        "paired_bootstrap_se": 0.0004618982693554654
+      },
+      "V_bc": {
+        "response_nrmse": 0.3541193911845137,
+        "simultaneous_ci": [
+          0.3521098266846197,
+          0.35611813151955957
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.3541193911845137,
+        "gain_ci": [
+          0.3521098266846197,
+          0.35611813151955957
+        ],
+        "paired_bootstrap_se": 0.0004618982693554654
+      },
+      "F": {
+        "response_nrmse": 0.0,
+        "simultaneous_ci": [
+          0.0,
+          0.0
+        ],
+        "exact_rollouts": 2048,
+        "whole_match_ci": [
+          0.9941545316900038,
+          1.0
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 1.0,
+        "passes": true,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      }
+    },
+    "independent_fitted_models": 0,
+    "basis": "fixed synthetic measurement map and registered two-law family"
+  },
+  "local/I0": {
+    "verdict": "partial_sufficient",
+    "worlds": 2048,
+    "minimum_verified_views": [
+      "V_a"
+    ],
+    "effects": {
+      "S": {
+        "response_nrmse": 0.35383380881115994,
+        "simultaneous_ci": [
+          0.3527618140058284,
+          0.35490118602759085
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.35383380881115994,
+        "gain_ci": [
+          0.3527618140058284,
+          0.35490118602759085
+        ],
+        "paired_bootstrap_se": 0.0002467699702223032
+      },
+      "O": {
+        "response_nrmse": 0.35383380881115994,
+        "simultaneous_ci": [
+          0.3527618140058284,
+          0.35490118602759085
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.35383380881115994,
+        "gain_ci": [
+          0.3527618140058284,
+          0.35490118602759085
+        ],
+        "paired_bootstrap_se": 0.0002467699702223032
+      },
+      "V_a": {
+        "response_nrmse": 0.0,
+        "simultaneous_ci": [
+          0.0,
+          0.0
+        ],
+        "exact_rollouts": 2048,
+        "whole_match_ci": [
+          0.9941545316900038,
+          1.0
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 1.0,
+        "passes": true,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_b": {
+        "response_nrmse": 0.35383380881115994,
+        "simultaneous_ci": [
+          0.3527618140058284,
+          0.35490118602759085
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.35383380881115994,
+        "gain_ci": [
+          0.3527618140058284,
+          0.35490118602759085
+        ],
+        "paired_bootstrap_se": 0.0002467699702223032
+      },
+      "V_c": {
+        "response_nrmse": 0.35383380881115994,
+        "simultaneous_ci": [
+          0.3527618140058284,
+          0.35490118602759085
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.35383380881115994,
+        "gain_ci": [
+          0.3527618140058284,
+          0.35490118602759085
+        ],
+        "paired_bootstrap_se": 0.0002467699702223032
+      },
+      "V_ab": {
+        "response_nrmse": 0.0,
+        "simultaneous_ci": [
+          0.0,
+          0.0
+        ],
+        "exact_rollouts": 2048,
+        "whole_match_ci": [
+          0.9941545316900038,
+          1.0
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 1.0,
+        "passes": true,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_ac": {
+        "response_nrmse": 0.0,
+        "simultaneous_ci": [
+          0.0,
+          0.0
+        ],
+        "exact_rollouts": 2048,
+        "whole_match_ci": [
+          0.9941545316900038,
+          1.0
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 1.0,
+        "passes": true,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_bc": {
+        "response_nrmse": 0.35383380881115994,
+        "simultaneous_ci": [
+          0.3527618140058284,
+          0.35490118602759085
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.35383380881115994,
+        "gain_ci": [
+          0.3527618140058284,
+          0.35490118602759085
+        ],
+        "paired_bootstrap_se": 0.0002467699702223032
+      },
+      "F": {
+        "response_nrmse": 0.0,
+        "simultaneous_ci": [
+          0.0,
+          0.0
+        ],
+        "exact_rollouts": 2048,
+        "whole_match_ci": [
+          0.9941545316900038,
+          1.0
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 1.0,
+        "passes": true,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      }
+    },
+    "independent_fitted_models": 0,
+    "basis": "fixed synthetic measurement map and registered two-law family"
+  },
+  "local/I1": {
+    "verdict": "partial_sufficient",
+    "worlds": 2048,
+    "minimum_verified_views": [
+      "V_a"
+    ],
+    "effects": {
+      "S": {
+        "response_nrmse": 0.35383380881115994,
+        "simultaneous_ci": [
+          0.3527618140058284,
+          0.35490118602759085
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.35383380881115994,
+        "gain_ci": [
+          0.3527618140058284,
+          0.35490118602759085
+        ],
+        "paired_bootstrap_se": 0.0002467699702223032
+      },
+      "O": {
+        "response_nrmse": 0.35383380881115994,
+        "simultaneous_ci": [
+          0.3527618140058284,
+          0.35490118602759085
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.35383380881115994,
+        "gain_ci": [
+          0.3527618140058284,
+          0.35490118602759085
+        ],
+        "paired_bootstrap_se": 0.0002467699702223032
+      },
+      "V_a": {
+        "response_nrmse": 0.0,
+        "simultaneous_ci": [
+          0.0,
+          0.0
+        ],
+        "exact_rollouts": 2048,
+        "whole_match_ci": [
+          0.9941545316900038,
+          1.0
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 1.0,
+        "passes": true,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_b": {
+        "response_nrmse": 0.35383380881115994,
+        "simultaneous_ci": [
+          0.3527618140058284,
+          0.35490118602759085
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.35383380881115994,
+        "gain_ci": [
+          0.3527618140058284,
+          0.35490118602759085
+        ],
+        "paired_bootstrap_se": 0.0002467699702223032
+      },
+      "V_c": {
+        "response_nrmse": 0.35383380881115994,
+        "simultaneous_ci": [
+          0.3527618140058284,
+          0.35490118602759085
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.35383380881115994,
+        "gain_ci": [
+          0.3527618140058284,
+          0.35490118602759085
+        ],
+        "paired_bootstrap_se": 0.0002467699702223032
+      },
+      "V_ab": {
+        "response_nrmse": 0.0,
+        "simultaneous_ci": [
+          0.0,
+          0.0
+        ],
+        "exact_rollouts": 2048,
+        "whole_match_ci": [
+          0.9941545316900038,
+          1.0
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 1.0,
+        "passes": true,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_ac": {
+        "response_nrmse": 0.0,
+        "simultaneous_ci": [
+          0.0,
+          0.0
+        ],
+        "exact_rollouts": 2048,
+        "whole_match_ci": [
+          0.9941545316900038,
+          1.0
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 1.0,
+        "passes": true,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_bc": {
+        "response_nrmse": 0.35383380881115994,
+        "simultaneous_ci": [
+          0.3527618140058284,
+          0.35490118602759085
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.35383380881115994,
+        "gain_ci": [
+          0.3527618140058284,
+          0.35490118602759085
+        ],
+        "paired_bootstrap_se": 0.0002467699702223032
+      },
+      "F": {
+        "response_nrmse": 0.0,
+        "simultaneous_ci": [
+          0.0,
+          0.0
+        ],
+        "exact_rollouts": 2048,
+        "whole_match_ci": [
+          0.9941545316900038,
+          1.0
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 1.0,
+        "passes": true,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      }
+    },
+    "independent_fitted_models": 0,
+    "basis": "fixed synthetic measurement map and registered two-law family"
+  },
+  "local/I2": {
+    "verdict": "partial_sufficient",
+    "worlds": 2048,
+    "minimum_verified_views": [
+      "V_a"
+    ],
+    "effects": {
+      "S": {
+        "response_nrmse": 0.35383380881115994,
+        "simultaneous_ci": [
+          0.3527618140058284,
+          0.35490118602759085
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.35383380881115994,
+        "gain_ci": [
+          0.3527618140058284,
+          0.35490118602759085
+        ],
+        "paired_bootstrap_se": 0.0002467699702223032
+      },
+      "O": {
+        "response_nrmse": 0.35383380881115994,
+        "simultaneous_ci": [
+          0.3527618140058284,
+          0.35490118602759085
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.35383380881115994,
+        "gain_ci": [
+          0.3527618140058284,
+          0.35490118602759085
+        ],
+        "paired_bootstrap_se": 0.0002467699702223032
+      },
+      "V_a": {
+        "response_nrmse": 0.0,
+        "simultaneous_ci": [
+          0.0,
+          0.0
+        ],
+        "exact_rollouts": 2048,
+        "whole_match_ci": [
+          0.9941545316900038,
+          1.0
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 1.0,
+        "passes": true,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_b": {
+        "response_nrmse": 0.35383380881115994,
+        "simultaneous_ci": [
+          0.3527618140058284,
+          0.35490118602759085
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.35383380881115994,
+        "gain_ci": [
+          0.3527618140058284,
+          0.35490118602759085
+        ],
+        "paired_bootstrap_se": 0.0002467699702223032
+      },
+      "V_c": {
+        "response_nrmse": 0.35383380881115994,
+        "simultaneous_ci": [
+          0.3527618140058284,
+          0.35490118602759085
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.35383380881115994,
+        "gain_ci": [
+          0.3527618140058284,
+          0.35490118602759085
+        ],
+        "paired_bootstrap_se": 0.0002467699702223032
+      },
+      "V_ab": {
+        "response_nrmse": 0.0,
+        "simultaneous_ci": [
+          0.0,
+          0.0
+        ],
+        "exact_rollouts": 2048,
+        "whole_match_ci": [
+          0.9941545316900038,
+          1.0
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 1.0,
+        "passes": true,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_ac": {
+        "response_nrmse": 0.0,
+        "simultaneous_ci": [
+          0.0,
+          0.0
+        ],
+        "exact_rollouts": 2048,
+        "whole_match_ci": [
+          0.9941545316900038,
+          1.0
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 1.0,
+        "passes": true,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_bc": {
+        "response_nrmse": 0.35383380881115994,
+        "simultaneous_ci": [
+          0.3527618140058284,
+          0.35490118602759085
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.35383380881115994,
+        "gain_ci": [
+          0.3527618140058284,
+          0.35490118602759085
+        ],
+        "paired_bootstrap_se": 0.0002467699702223032
+      },
+      "F": {
+        "response_nrmse": 0.0,
+        "simultaneous_ci": [
+          0.0,
+          0.0
+        ],
+        "exact_rollouts": 2048,
+        "whole_match_ci": [
+          0.9941545316900038,
+          1.0
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 1.0,
+        "passes": true,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      }
+    },
+    "independent_fitted_models": 0,
+    "basis": "fixed synthetic measurement map and registered two-law family"
+  },
+  "shares/I0": {
+    "verdict": "full_necessary_in_registered_partition",
+    "worlds": 2048,
+    "minimum_verified_views": [
+      "F"
+    ],
+    "effects": {
+      "S": {
+        "response_nrmse": 0.35373541812025955,
+        "simultaneous_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.35373541812025955,
+        "gain_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "paired_bootstrap_se": 0.00015430385143145513
+      },
+      "O": {
+        "response_nrmse": 0.35373541812025955,
+        "simultaneous_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.35373541812025955,
+        "gain_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "paired_bootstrap_se": 0.00015430385143145513
+      },
+      "V_a": {
+        "response_nrmse": 0.35373541812025955,
+        "simultaneous_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.35373541812025955,
+        "gain_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "paired_bootstrap_se": 0.00015430385143145513
+      },
+      "V_b": {
+        "response_nrmse": 0.35373541812025955,
+        "simultaneous_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.35373541812025955,
+        "gain_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "paired_bootstrap_se": 0.00015430385143145513
+      },
+      "V_c": {
+        "response_nrmse": 0.35373541812025955,
+        "simultaneous_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.35373541812025955,
+        "gain_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "paired_bootstrap_se": 0.00015430385143145513
+      },
+      "V_ab": {
+        "response_nrmse": 0.35373541812025955,
+        "simultaneous_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.35373541812025955,
+        "gain_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "paired_bootstrap_se": 0.00015430385143145513
+      },
+      "V_ac": {
+        "response_nrmse": 0.35373541812025955,
+        "simultaneous_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.35373541812025955,
+        "gain_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "paired_bootstrap_se": 0.00015430385143145513
+      },
+      "V_bc": {
+        "response_nrmse": 0.35373541812025955,
+        "simultaneous_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.35373541812025955,
+        "gain_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "paired_bootstrap_se": 0.00015430385143145513
+      },
+      "F": {
+        "response_nrmse": 0.0,
+        "simultaneous_ci": [
+          0.0,
+          0.0
+        ],
+        "exact_rollouts": 2048,
+        "whole_match_ci": [
+          0.9941545316900038,
+          1.0
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 1.0,
+        "passes": true,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      }
+    },
+    "independent_fitted_models": 0,
+    "basis": "fixed synthetic measurement map and registered two-law family"
+  },
+  "shares/I1": {
+    "verdict": "full_necessary_in_registered_partition",
+    "worlds": 2048,
+    "minimum_verified_views": [
+      "F"
+    ],
+    "effects": {
+      "S": {
+        "response_nrmse": 0.35373541812025955,
+        "simultaneous_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.35373541812025955,
+        "gain_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "paired_bootstrap_se": 0.00015430385143145513
+      },
+      "O": {
+        "response_nrmse": 0.35373541812025955,
+        "simultaneous_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.35373541812025955,
+        "gain_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "paired_bootstrap_se": 0.00015430385143145513
+      },
+      "V_a": {
+        "response_nrmse": 0.35373541812025955,
+        "simultaneous_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.35373541812025955,
+        "gain_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "paired_bootstrap_se": 0.00015430385143145513
+      },
+      "V_b": {
+        "response_nrmse": 0.35373541812025955,
+        "simultaneous_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.35373541812025955,
+        "gain_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "paired_bootstrap_se": 0.00015430385143145513
+      },
+      "V_c": {
+        "response_nrmse": 0.35373541812025955,
+        "simultaneous_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.35373541812025955,
+        "gain_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "paired_bootstrap_se": 0.00015430385143145513
+      },
+      "V_ab": {
+        "response_nrmse": 0.35373541812025955,
+        "simultaneous_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.35373541812025955,
+        "gain_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "paired_bootstrap_se": 0.00015430385143145513
+      },
+      "V_ac": {
+        "response_nrmse": 0.35373541812025955,
+        "simultaneous_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.35373541812025955,
+        "gain_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "paired_bootstrap_se": 0.00015430385143145513
+      },
+      "V_bc": {
+        "response_nrmse": 0.35373541812025955,
+        "simultaneous_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.35373541812025955,
+        "gain_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "paired_bootstrap_se": 0.00015430385143145513
+      },
+      "F": {
+        "response_nrmse": 0.0,
+        "simultaneous_ci": [
+          0.0,
+          0.0
+        ],
+        "exact_rollouts": 2048,
+        "whole_match_ci": [
+          0.9941545316900038,
+          1.0
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 1.0,
+        "passes": true,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      }
+    },
+    "independent_fitted_models": 0,
+    "basis": "fixed synthetic measurement map and registered two-law family"
+  },
+  "shares/I2": {
+    "verdict": "full_necessary_in_registered_partition",
+    "worlds": 2048,
+    "minimum_verified_views": [
+      "F"
+    ],
+    "effects": {
+      "S": {
+        "response_nrmse": 0.35373541812025955,
+        "simultaneous_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.35373541812025955,
+        "gain_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "paired_bootstrap_se": 0.00015430385143145513
+      },
+      "O": {
+        "response_nrmse": 0.35373541812025955,
+        "simultaneous_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.35373541812025955,
+        "gain_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "paired_bootstrap_se": 0.00015430385143145513
+      },
+      "V_a": {
+        "response_nrmse": 0.35373541812025955,
+        "simultaneous_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.35373541812025955,
+        "gain_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "paired_bootstrap_se": 0.00015430385143145513
+      },
+      "V_b": {
+        "response_nrmse": 0.35373541812025955,
+        "simultaneous_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.35373541812025955,
+        "gain_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "paired_bootstrap_se": 0.00015430385143145513
+      },
+      "V_c": {
+        "response_nrmse": 0.35373541812025955,
+        "simultaneous_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.35373541812025955,
+        "gain_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "paired_bootstrap_se": 0.00015430385143145513
+      },
+      "V_ab": {
+        "response_nrmse": 0.35373541812025955,
+        "simultaneous_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.35373541812025955,
+        "gain_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "paired_bootstrap_se": 0.00015430385143145513
+      },
+      "V_ac": {
+        "response_nrmse": 0.35373541812025955,
+        "simultaneous_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.35373541812025955,
+        "gain_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "paired_bootstrap_se": 0.00015430385143145513
+      },
+      "V_bc": {
+        "response_nrmse": 0.35373541812025955,
+        "simultaneous_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.35373541812025955,
+        "gain_ci": [
+          0.3530653726732634,
+          0.35440272886868324
+        ],
+        "paired_bootstrap_se": 0.00015430385143145513
+      },
+      "F": {
+        "response_nrmse": 0.0,
+        "simultaneous_ci": [
+          0.0,
+          0.0
+        ],
+        "exact_rollouts": 2048,
+        "whole_match_ci": [
+          0.9941545316900038,
+          1.0
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 1.0,
+        "passes": true,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      }
+    },
+    "independent_fitted_models": 0,
+    "basis": "fixed synthetic measurement map and registered two-law family"
+  },
+  "public_probe/I0": {
+    "verdict": "inconclusive_missing_excitation",
+    "worlds": 2048,
+    "minimum_verified_views": [],
+    "effects": {
+      "S": {
+        "response_nrmse": 0.35396315767631453,
+        "simultaneous_ci": [
+          0.35181996113069175,
+          0.35609703029919343
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "O": {
+        "response_nrmse": 0.35396315767631453,
+        "simultaneous_ci": [
+          0.35181996113069175,
+          0.35609703029919343
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_a": {
+        "response_nrmse": 0.35396315767631453,
+        "simultaneous_ci": [
+          0.35181996113069175,
+          0.35609703029919343
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_b": {
+        "response_nrmse": 0.35396315767631453,
+        "simultaneous_ci": [
+          0.35181996113069175,
+          0.35609703029919343
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_c": {
+        "response_nrmse": 0.35396315767631453,
+        "simultaneous_ci": [
+          0.35181996113069175,
+          0.35609703029919343
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_ab": {
+        "response_nrmse": 0.35396315767631453,
+        "simultaneous_ci": [
+          0.35181996113069175,
+          0.35609703029919343
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_ac": {
+        "response_nrmse": 0.35396315767631453,
+        "simultaneous_ci": [
+          0.35181996113069175,
+          0.35609703029919343
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_bc": {
+        "response_nrmse": 0.35396315767631453,
+        "simultaneous_ci": [
+          0.35181996113069175,
+          0.35609703029919343
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "F": {
+        "response_nrmse": 0.35396315767631453,
+        "simultaneous_ci": [
+          0.35181996113069175,
+          0.35609703029919343
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      }
+    },
+    "independent_fitted_models": 0,
+    "basis": "fixed synthetic measurement map and registered two-law family"
+  },
+  "public_probe/I1": {
+    "verdict": "public_sufficient",
+    "worlds": 2048,
+    "minimum_verified_views": [
+      "O"
+    ],
+    "effects": {
+      "S": {
+        "response_nrmse": 0.35396315767631453,
+        "simultaneous_ci": [
+          0.35181996113069175,
+          0.35609703029919343
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.35396315767631453,
+        "gain_ci": [
+          0.35181996113069175,
+          0.35609703029919343
+        ],
+        "paired_bootstrap_se": 0.0004934812366085242
+      },
+      "O": {
+        "response_nrmse": 0.0,
+        "simultaneous_ci": [
+          0.0,
+          0.0
+        ],
+        "exact_rollouts": 2048,
+        "whole_match_ci": [
+          0.9941545316900038,
+          1.0
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 1.0,
+        "passes": true,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_a": {
+        "response_nrmse": 0.0,
+        "simultaneous_ci": [
+          0.0,
+          0.0
+        ],
+        "exact_rollouts": 2048,
+        "whole_match_ci": [
+          0.9941545316900038,
+          1.0
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 1.0,
+        "passes": true,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_b": {
+        "response_nrmse": 0.0,
+        "simultaneous_ci": [
+          0.0,
+          0.0
+        ],
+        "exact_rollouts": 2048,
+        "whole_match_ci": [
+          0.9941545316900038,
+          1.0
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 1.0,
+        "passes": true,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_c": {
+        "response_nrmse": 0.0,
+        "simultaneous_ci": [
+          0.0,
+          0.0
+        ],
+        "exact_rollouts": 2048,
+        "whole_match_ci": [
+          0.9941545316900038,
+          1.0
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 1.0,
+        "passes": true,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_ab": {
+        "response_nrmse": 0.0,
+        "simultaneous_ci": [
+          0.0,
+          0.0
+        ],
+        "exact_rollouts": 2048,
+        "whole_match_ci": [
+          0.9941545316900038,
+          1.0
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 1.0,
+        "passes": true,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_ac": {
+        "response_nrmse": 0.0,
+        "simultaneous_ci": [
+          0.0,
+          0.0
+        ],
+        "exact_rollouts": 2048,
+        "whole_match_ci": [
+          0.9941545316900038,
+          1.0
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 1.0,
+        "passes": true,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_bc": {
+        "response_nrmse": 0.0,
+        "simultaneous_ci": [
+          0.0,
+          0.0
+        ],
+        "exact_rollouts": 2048,
+        "whole_match_ci": [
+          0.9941545316900038,
+          1.0
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 1.0,
+        "passes": true,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "F": {
+        "response_nrmse": 0.0,
+        "simultaneous_ci": [
+          0.0,
+          0.0
+        ],
+        "exact_rollouts": 2048,
+        "whole_match_ci": [
+          0.9941545316900038,
+          1.0
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 1.0,
+        "passes": true,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      }
+    },
+    "independent_fitted_models": 0,
+    "basis": "fixed synthetic measurement map and registered two-law family"
+  },
+  "public_probe/I2": {
+    "verdict": "public_sufficient",
+    "worlds": 2048,
+    "minimum_verified_views": [
+      "O"
+    ],
+    "effects": {
+      "S": {
+        "response_nrmse": 0.35396315767631453,
+        "simultaneous_ci": [
+          0.35181996113069175,
+          0.35609703029919343
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.35396315767631453,
+        "gain_ci": [
+          0.35181996113069175,
+          0.35609703029919343
+        ],
+        "paired_bootstrap_se": 0.0004934812366085242
+      },
+      "O": {
+        "response_nrmse": 0.0,
+        "simultaneous_ci": [
+          0.0,
+          0.0
+        ],
+        "exact_rollouts": 2048,
+        "whole_match_ci": [
+          0.9941545316900038,
+          1.0
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 1.0,
+        "passes": true,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_a": {
+        "response_nrmse": 0.0,
+        "simultaneous_ci": [
+          0.0,
+          0.0
+        ],
+        "exact_rollouts": 2048,
+        "whole_match_ci": [
+          0.9941545316900038,
+          1.0
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 1.0,
+        "passes": true,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_b": {
+        "response_nrmse": 0.0,
+        "simultaneous_ci": [
+          0.0,
+          0.0
+        ],
+        "exact_rollouts": 2048,
+        "whole_match_ci": [
+          0.9941545316900038,
+          1.0
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 1.0,
+        "passes": true,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_c": {
+        "response_nrmse": 0.0,
+        "simultaneous_ci": [
+          0.0,
+          0.0
+        ],
+        "exact_rollouts": 2048,
+        "whole_match_ci": [
+          0.9941545316900038,
+          1.0
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 1.0,
+        "passes": true,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_ab": {
+        "response_nrmse": 0.0,
+        "simultaneous_ci": [
+          0.0,
+          0.0
+        ],
+        "exact_rollouts": 2048,
+        "whole_match_ci": [
+          0.9941545316900038,
+          1.0
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 1.0,
+        "passes": true,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_ac": {
+        "response_nrmse": 0.0,
+        "simultaneous_ci": [
+          0.0,
+          0.0
+        ],
+        "exact_rollouts": 2048,
+        "whole_match_ci": [
+          0.9941545316900038,
+          1.0
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 1.0,
+        "passes": true,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_bc": {
+        "response_nrmse": 0.0,
+        "simultaneous_ci": [
+          0.0,
+          0.0
+        ],
+        "exact_rollouts": 2048,
+        "whole_match_ci": [
+          0.9941545316900038,
+          1.0
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 1.0,
+        "passes": true,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "F": {
+        "response_nrmse": 0.0,
+        "simultaneous_ci": [
+          0.0,
+          0.0
+        ],
+        "exact_rollouts": 2048,
+        "whole_match_ci": [
+          0.9941545316900038,
+          1.0
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 1.0,
+        "passes": true,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      }
+    },
+    "independent_fitted_models": 0,
+    "basis": "fixed synthetic measurement map and registered two-law family"
+  },
+  "unexcited/I0": {
+    "verdict": "inconclusive_missing_excitation",
+    "worlds": 2048,
+    "minimum_verified_views": [],
+    "effects": {
+      "S": {
+        "response_nrmse": 0.35385537023885194,
+        "simultaneous_ci": [
+          0.35278332451017314,
+          0.35492252244646444
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "O": {
+        "response_nrmse": 0.35385537023885194,
+        "simultaneous_ci": [
+          0.35278332451017314,
+          0.35492252244646444
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_a": {
+        "response_nrmse": 0.35385537023885194,
+        "simultaneous_ci": [
+          0.35278332451017314,
+          0.35492252244646444
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_b": {
+        "response_nrmse": 0.35385537023885194,
+        "simultaneous_ci": [
+          0.35278332451017314,
+          0.35492252244646444
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_c": {
+        "response_nrmse": 0.35385537023885194,
+        "simultaneous_ci": [
+          0.35278332451017314,
+          0.35492252244646444
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_ab": {
+        "response_nrmse": 0.35385537023885194,
+        "simultaneous_ci": [
+          0.35278332451017314,
+          0.35492252244646444
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_ac": {
+        "response_nrmse": 0.35385537023885194,
+        "simultaneous_ci": [
+          0.35278332451017314,
+          0.35492252244646444
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_bc": {
+        "response_nrmse": 0.35385537023885194,
+        "simultaneous_ci": [
+          0.35278332451017314,
+          0.35492252244646444
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "F": {
+        "response_nrmse": 0.35385537023885194,
+        "simultaneous_ci": [
+          0.35278332451017314,
+          0.35492252244646444
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      }
+    },
+    "independent_fitted_models": 0,
+    "basis": "fixed synthetic measurement map and registered two-law family"
+  },
+  "unexcited/I1": {
+    "verdict": "inconclusive_missing_excitation",
+    "worlds": 2048,
+    "minimum_verified_views": [],
+    "effects": {
+      "S": {
+        "response_nrmse": 0.35385537023885194,
+        "simultaneous_ci": [
+          0.35278332451017314,
+          0.35492252244646444
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "O": {
+        "response_nrmse": 0.35385537023885194,
+        "simultaneous_ci": [
+          0.35278332451017314,
+          0.35492252244646444
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_a": {
+        "response_nrmse": 0.35385537023885194,
+        "simultaneous_ci": [
+          0.35278332451017314,
+          0.35492252244646444
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_b": {
+        "response_nrmse": 0.35385537023885194,
+        "simultaneous_ci": [
+          0.35278332451017314,
+          0.35492252244646444
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_c": {
+        "response_nrmse": 0.35385537023885194,
+        "simultaneous_ci": [
+          0.35278332451017314,
+          0.35492252244646444
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_ab": {
+        "response_nrmse": 0.35385537023885194,
+        "simultaneous_ci": [
+          0.35278332451017314,
+          0.35492252244646444
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_ac": {
+        "response_nrmse": 0.35385537023885194,
+        "simultaneous_ci": [
+          0.35278332451017314,
+          0.35492252244646444
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_bc": {
+        "response_nrmse": 0.35385537023885194,
+        "simultaneous_ci": [
+          0.35278332451017314,
+          0.35492252244646444
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "F": {
+        "response_nrmse": 0.35385537023885194,
+        "simultaneous_ci": [
+          0.35278332451017314,
+          0.35492252244646444
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      }
+    },
+    "independent_fitted_models": 0,
+    "basis": "fixed synthetic measurement map and registered two-law family"
+  },
+  "unexcited/I2": {
+    "verdict": "inconclusive_missing_excitation",
+    "worlds": 2048,
+    "minimum_verified_views": [],
+    "effects": {
+      "S": {
+        "response_nrmse": 0.35385537023885194,
+        "simultaneous_ci": [
+          0.35278332451017314,
+          0.35492252244646444
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "O": {
+        "response_nrmse": 0.35385537023885194,
+        "simultaneous_ci": [
+          0.35278332451017314,
+          0.35492252244646444
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_a": {
+        "response_nrmse": 0.35385537023885194,
+        "simultaneous_ci": [
+          0.35278332451017314,
+          0.35492252244646444
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_b": {
+        "response_nrmse": 0.35385537023885194,
+        "simultaneous_ci": [
+          0.35278332451017314,
+          0.35492252244646444
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_c": {
+        "response_nrmse": 0.35385537023885194,
+        "simultaneous_ci": [
+          0.35278332451017314,
+          0.35492252244646444
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_ab": {
+        "response_nrmse": 0.35385537023885194,
+        "simultaneous_ci": [
+          0.35278332451017314,
+          0.35492252244646444
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_ac": {
+        "response_nrmse": 0.35385537023885194,
+        "simultaneous_ci": [
+          0.35278332451017314,
+          0.35492252244646444
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "V_bc": {
+        "response_nrmse": 0.35385537023885194,
+        "simultaneous_ci": [
+          0.35278332451017314,
+          0.35492252244646444
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      },
+      "F": {
+        "response_nrmse": 0.35385537023885194,
+        "simultaneous_ci": [
+          0.35278332451017314,
+          0.35492252244646444
+        ],
+        "exact_rollouts": 0,
+        "whole_match_ci": [
+          0.0,
+          0.005845468309996229
+        ],
+        "missing": 0,
+        "semantic_bit_TV": 0.0,
+        "passes": false,
+        "paired_gain_vs_F": 0.0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_se": 0.0
+      }
+    },
+    "independent_fitted_models": 0,
+    "basis": "fixed synthetic measurement map and registered two-law family"
+  }
+}

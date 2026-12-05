@@ -1,0 +1,83 @@
+{
+  "version": "p23.1",
+  "stage": "freeze_before_confirmation",
+  "inference": "Each named frozen weight checkpoint is its own population; independent paired worlds are the sampling units. No cross-model prevalence claim.",
+  "familywise": {
+    "alpha": 0.05,
+    "bonferroni_divisor": 4096
+  },
+  "splits": {
+    "weight_training": 261011,
+    "adapter_training": 261013,
+    "pilot": 261017,
+    "confirmation": 261019,
+    "compression_retest": 261031
+  },
+  "micro": {
+    "fitters": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5"
+    ],
+    "architecture": "least-squares trained nonlinear hidden-feature transition networks, fixed feature bank, public action-specific learned output weights, redundant held-out coordinate layout",
+    "seeds_per_fitter": [
+      4101,
+      4103
+    ],
+    "train_worlds": 512,
+    "adapter_worlds": 256,
+    "pilot_worlds": 96,
+    "confirm_worlds": 1024,
+    "retest_worlds": 1024,
+    "horizon": 8,
+    "training_sizes_B2": [
+      4,
+      8
+    ],
+    "confirmation_sizes_B2": [
+      12,
+      16
+    ],
+    "interventions": {
+      "I0": "second public action at first transition vs unmodified schedule",
+      "I1": "disclosed perturbation to one public initial coordinate",
+      "I2": "one causal coordinate replaced from a matched private checkpoint; donor values unavailable through public prefix; disclose coordinate index"
+    },
+    "views": {
+      "S": "fixed training diagnostic summary plus planned actions and intervention description",
+      "O": "S and public receiver checkpoint with two-past-coordinate history when required",
+      "V_state": "O plus measured invertible encoded checkpoint",
+      "V_aux": "O plus recorded checkpoint magnitude (sign-free)",
+      "F": "O plus all registered boundary blocks and preceding activation history",
+      "V_state_retest": "fresh worlds; physically subscribe to state only"
+    },
+    "gates": {
+      "response_nrmse_upper": 0.05,
+      "view_gain_lower": 0.02,
+      "practical_equivalence": 0.01,
+      "baseline_nrmse_upper": 0.05
+    },
+    "outputs": "Eight actual future public query values on both branches. Fit an independent prediction model and checkpoint decoder on training only. Archive per-world predictions, gold and scales for rescore.",
+    "controls": [
+      "sham self exchange",
+      "wrong donor",
+      "causal cutoff",
+      "common rotated coordinate layout",
+      "withheld sizes",
+      "nontrivial dynamics baseline vs teacher",
+      "physical closure of hooks",
+      "phase-II registered S feature invariance under secret donor"
+    ]
+  },
+  "intervals": "Clopper-Pearson simultaneous binomial limits for all-correct events; for bounded world MSE on achieved exact reconstruction report deterministic within-data losses and population bounds where estimable. Report positive empirical losses via fixed-weight paired world bootstrap or delta intervals with method named. Never use zero-width bootstrap on success proportions.",
+  "order": [
+    "train weights and calibration adapters",
+    "seal protocol and model parameters",
+    "predict both branches from pre-response views",
+    "seal predictions",
+    "execute future branches",
+    "score then lock verdicts"
+  ]
+}

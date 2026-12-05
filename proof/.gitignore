@@ -1,2 +1,12 @@
 /.lake
 __pycache__/
+# Large deterministic Phase III simulation archives (~201 MB).
+# On a fresh checkout, regenerate confirmation archives before running verify_gate_v3.py --all:
+#   python -B proof/phase3/rebuild_archives.py
+phase3/branch_results/confirmation/*.npz
+phase3/branch_results/pilot/*.npz
+phase3/controls/pilot/*.npz
+phase3/models/micro_evidence/*.npz
+phase3/models/micro_pilot/*.npz
+phase3/transfer/confirmation/*.npz
+phase3/transfer/pilot/*.npz

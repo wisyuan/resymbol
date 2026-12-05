@@ -1,0 +1,134 @@
+{
+  "scope": "simulation_only",
+  "protocol_sha256": "d2750319798867203c4fa5fa1718e72403c0a7b5a82dd366d9a78f8853e60257",
+  "checks": [
+    {
+      "task": "P17",
+      "command": "python -B proof/phase3/release.py",
+      "exit_code": 0
+    },
+    {
+      "task": "P18–P19",
+      "command": "python -B proof/phase3/test_phase3.py",
+      "exit_code": 0
+    },
+    {
+      "task": "P18 fault injection",
+      "command": "python -B proof/phase3/fault_replay.py",
+      "exit_code": 0
+    },
+    {
+      "task": "P19–P22",
+      "command": "python -B proof/phase3/formal_audit.py",
+      "exit_code": 0
+    },
+    {
+      "task": "P20–P22",
+      "command": "python -B proof/phase3/branches_tests.py",
+      "exit_code": 0
+    },
+    {
+      "task": "P23 toy tests",
+      "command": "python -B proof/phase3/models/micro_tests.py",
+      "exit_code": 0
+    },
+    {
+      "task": "P23 micro",
+      "command": "python -B proof/phase3/models/micro.py --stage rescore",
+      "exit_code": 0
+    },
+    {
+      "task": "P23 finite B3 compression",
+      "command": "python -B proof/phase3/models/auxiliary_norm.py",
+      "exit_code": 0
+    },
+    {
+      "task": "P23 transfer",
+      "command": "python -B proof/phase3/transfer_audit.py",
+      "exit_code": 0
+    },
+    {
+      "task": "P24 regression",
+      "command": "python -B proof/phase3/regression_v2.py",
+      "exit_code": 0
+    }
+  ],
+  "formal_declarations": [
+    "ReSymbol.Phase3.collision_error",
+    "ReSymbol.Phase3.proper_subview_no_decoder",
+    "ReSymbol.Phase3.equal_prior_optimal_error",
+    "ReSymbol.Phase3.xor_erased_transcript_counts",
+    "ReSymbol.Phase3.xor_full_recovers",
+    "ReSymbol.Phase3.xor_all_words_realizable",
+    "ReSymbol.Phase3.xor_proper_view_fails",
+    "ReSymbol.Phase3.affine_word_response",
+    "ReSymbol.Phase3.field_rank_obstruction",
+    "ReSymbol.Phase3.response_rank_with_noise",
+    "ReSymbol.Phase3.robust_field_bottleneck",
+    "ReSymbol.Phase3.noisy_four_corner",
+    "ReSymbol.Phase3.parity_excludes_affine",
+    "ReSymbol.Phase3.noisy_guard_margin",
+    "ReSymbol.Phase3.noisy_kink_margin",
+    "ReSymbol.Phase3.matched_history_response",
+    "ReSymbol.Phase3.conjugate_queries",
+    "ReSymbol.Phase3.companion_intervention_equivalence"
+  ],
+  "acquisition": {
+    "sealed_view_cells": 135,
+    "unique_confirmation_worlds": 10240,
+    "worlds_per_fixture": 2048,
+    "decision_lock": "8344d24d6abb4b157912d08111b26d66ab3c3030ba9bcc0b9f7df6e7539c9a65",
+    "collector_axes": "two diagnostic events; public sensor and three state shares"
+  },
+  "P17_to_P24": {
+    "P17": {
+      "phase3/protocol.json": "af416d5d554730706988522ceb84086617b3b9c7b15a3aea042692e16259c32c",
+      "phase3/release.json": "d2750319798867203c4fa5fa1718e72403c0a7b5a82dd366d9a78f8853e60257",
+      "phase3/registration/simulation_scope.json": "f7afba1051bd02f4d8479b8a9aa0a1130392da9ab7c793f03d6c523f662d4362",
+      "phase3/power.json": "84059ba4d53df2b76ba3cf8f24943f8a03e1109c3992556f4ef5dccc229eb551"
+    },
+    "P18": {
+      "phase3/controls/request_example.json": "17e29ecce00a6515b6ce14717c59376184039d5ea9542a5e01205863bbdbdec7",
+      "phase3/controls/test/manifest.json": "e04e18c6d96b3a1fbac9a9e713077926bca1c399fd287ccaf80d95d826970792",
+      "phase3/controls/test/diagnostic_traces.npz": "43584a2f9a4073b11cff074618809cf46f6c5d673aa41965076d195a8f25b01c",
+      "phase3/controls/fault_replay.json": "48b006f9ea76830703649a7dc3c37188a0046b5a51e4932f408028e2956af5f4"
+    },
+    "P19": {
+      "ReSymbol/Phase3.lean": "54d464785b3edea64d1c5f9b46cc7d116200190a08a7aebe774dad8a5aef6ff7",
+      "phase3/formal_results.json": "51b1b63f3c912d7b602b9f3809bbef2ae9d38338c1d63f1aeadeb68c78de745d",
+      "phase3/controls/test/decision_lock.json": "8344d24d6abb4b157912d08111b26d66ab3c3030ba9bcc0b9f7df6e7539c9a65",
+      "phase3/controls/negative_controls.json": "ec65f6f400f2fa7cdaf0de973ca0cab32d6c8d9b727e889ffba8aa160eb25873"
+    },
+    "P20": {
+      "phase3/branch_results/confirmation/results.json": "a5e8127936837cb911a47c92c6204433ef37e24884485a3003bbf23025681ed1",
+      "phase3/branch_results/confirmation/forecast_lock.json": "c7b4f45c304ee48898be2a4518d08816421f803bafa5053ddb9d8c8f97226145",
+      "phase3/branch_results/confirmation/answer_lock.json": "776b876b9d35c77db6ff4dc4cad31978d1f7939de0d12b5a5da55874f75dc893"
+    },
+    "P21": {
+      "phase3/branch_results/confirmation/calibration.json": "174df44221464cb147b7a0367b53075f3d69a1a2db7edae23a8ff47de213f475",
+      "phase3/branch_results/confirmation/decisions.json": "54671ec5a3829f18d5561e8307cf90c46cd28c080e550d7d75d52a2ced14d3ce"
+    },
+    "P22": {
+      "phase3/branch_results/summary.md": "c1fd048f5edc14ea3bc80af034f832c2ee5ba7bf6963e6af8f3129a60ed0bbea",
+      "phase3/formal_notes.md": "a674c58b3304b26f9b3a345eae5956263da8e71a16415b81cf5a4c90b994fbce"
+    },
+    "P23": {
+      "phase3/models/micro_release.json": "bc7005cea271e907f43ad7eb2e05652d357ccf617af847c973008915dfebbec4",
+      "phase3/models/micro_evidence/seals.json": "291c6bb388ecbb9afa670d26ed27f1b54f25519b16ded79b86f8d2c9358dffc5",
+      "phase3/models/micro_evidence/replay.json": "1a6f513fb42fbf35a731112ab9d399e39fb0ff0f54527f510c2ec4d9c3f545d7",
+      "phase3/models/micro_evidence/results.json": "2105132714cf82f231101fad91065f9243277f4e22a83371af8deeceb65a6749",
+      "phase3/models/micro_evidence/auxiliary_norm.json": "2cd1647f5e3bc3d26fce5f0b060673e9eb311a74cbd8e42e974af0b301943ae9",
+      "phase3/transfer/pilot/release.json": "01ed6155c0522645e8f43613561e480b73ad47c95d89c20267113c20f6ee7f46",
+      "phase3/transfer/confirmation/results.json": "2ce6d7171a534edec289d8361d21709428582ebb800f6b9c6d67c21ca0ed8a6a"
+    },
+    "P24": {
+      "phase3/phase2_regression.json": "5d1a743b59ef9978605b56616bdfce5d153f3ac2c33aea1f3d3164b429826d55",
+      "phase3/decisions.json": "7e3f4a6263af57ed3b4db2c00637f11f3d8c24e38a6ff50b6d29a401d9133660",
+      "phase3/figures/identification_evidence.png": "3a949e21f293d489a5d9bb024f682e5b480f5587acafa07a8b5e045f2f2557e6",
+      "phase3/RESEARCH_REPORT.md": "a8c90818216792367ad4ef62d1bee08b1e3fade3ecaa9c8f157ec4901699c82b"
+    }
+  },
+  "branch_cases": 9,
+  "toy_confirmation_and_compression_cells": 72,
+  "toy_transfer_checkpoints": 10
+}

@@ -17,3 +17,4 @@ import ReSymbol.Equations.B2OperatorField
 import ReSymbol.Branches.B5CausalPruning
 import ReSymbol.Equations.B3AttractorRewrite
 import ReSymbol.PhaseTwoExamples
+import ReSymbol.Phase3

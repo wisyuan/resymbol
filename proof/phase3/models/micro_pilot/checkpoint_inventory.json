@@ -1,0 +1,1370 @@
+{
+  "pilot/B1/4101/n0/I0/F": {
+    "actual_blocks": [
+      "state",
+      "norm",
+      "features"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 320,
+    "worlds": 96
+  },
+  "pilot/B1/4101/n0/I0/O": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B1/4101/n0/I0/S": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B1/4101/n0/I0/V_aux": {
+    "actual_blocks": [
+      "norm"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 8,
+    "worlds": 96
+  },
+  "pilot/B1/4101/n0/I0/V_state": {
+    "actual_blocks": [
+      "state"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 48,
+    "worlds": 96
+  },
+  "pilot/B1/4101/n0/I1/F": {
+    "actual_blocks": [
+      "state",
+      "norm",
+      "features"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 320,
+    "worlds": 96
+  },
+  "pilot/B1/4101/n0/I1/O": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B1/4101/n0/I1/S": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B1/4101/n0/I1/V_aux": {
+    "actual_blocks": [
+      "norm"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 8,
+    "worlds": 96
+  },
+  "pilot/B1/4101/n0/I1/V_state": {
+    "actual_blocks": [
+      "state"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 48,
+    "worlds": 96
+  },
+  "pilot/B1/4101/n0/I2/F": {
+    "actual_blocks": [
+      "state",
+      "norm",
+      "features"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 320,
+    "worlds": 96
+  },
+  "pilot/B1/4101/n0/I2/O": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B1/4101/n0/I2/S": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B1/4101/n0/I2/V_aux": {
+    "actual_blocks": [
+      "norm"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 8,
+    "worlds": 96
+  },
+  "pilot/B1/4101/n0/I2/V_state": {
+    "actual_blocks": [
+      "state"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 48,
+    "worlds": 96
+  },
+  "pilot/B1/4103/n0/I0/F": {
+    "actual_blocks": [
+      "state",
+      "norm",
+      "features"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 320,
+    "worlds": 96
+  },
+  "pilot/B1/4103/n0/I0/O": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B1/4103/n0/I0/S": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B1/4103/n0/I0/V_aux": {
+    "actual_blocks": [
+      "norm"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 8,
+    "worlds": 96
+  },
+  "pilot/B1/4103/n0/I0/V_state": {
+    "actual_blocks": [
+      "state"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 48,
+    "worlds": 96
+  },
+  "pilot/B1/4103/n0/I1/F": {
+    "actual_blocks": [
+      "state",
+      "norm",
+      "features"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 320,
+    "worlds": 96
+  },
+  "pilot/B1/4103/n0/I1/O": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B1/4103/n0/I1/S": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B1/4103/n0/I1/V_aux": {
+    "actual_blocks": [
+      "norm"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 8,
+    "worlds": 96
+  },
+  "pilot/B1/4103/n0/I1/V_state": {
+    "actual_blocks": [
+      "state"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 48,
+    "worlds": 96
+  },
+  "pilot/B1/4103/n0/I2/F": {
+    "actual_blocks": [
+      "state",
+      "norm",
+      "features"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 320,
+    "worlds": 96
+  },
+  "pilot/B1/4103/n0/I2/O": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B1/4103/n0/I2/S": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B1/4103/n0/I2/V_aux": {
+    "actual_blocks": [
+      "norm"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 8,
+    "worlds": 96
+  },
+  "pilot/B1/4103/n0/I2/V_state": {
+    "actual_blocks": [
+      "state"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 48,
+    "worlds": 96
+  },
+  "pilot/B2/4101/n12/I0/F": {
+    "actual_blocks": [
+      "state",
+      "norm",
+      "features"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 3560,
+    "worlds": 96
+  },
+  "pilot/B2/4101/n12/I0/O": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B2/4101/n12/I0/S": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B2/4101/n12/I0/V_aux": {
+    "actual_blocks": [
+      "norm"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 8,
+    "worlds": 96
+  },
+  "pilot/B2/4101/n12/I0/V_state": {
+    "actual_blocks": [
+      "state"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 288,
+    "worlds": 96
+  },
+  "pilot/B2/4101/n12/I1/F": {
+    "actual_blocks": [
+      "state",
+      "norm",
+      "features"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 3560,
+    "worlds": 96
+  },
+  "pilot/B2/4101/n12/I1/O": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B2/4101/n12/I1/S": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B2/4101/n12/I1/V_aux": {
+    "actual_blocks": [
+      "norm"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 8,
+    "worlds": 96
+  },
+  "pilot/B2/4101/n12/I1/V_state": {
+    "actual_blocks": [
+      "state"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 288,
+    "worlds": 96
+  },
+  "pilot/B2/4101/n12/I2/F": {
+    "actual_blocks": [
+      "state",
+      "norm",
+      "features"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 3560,
+    "worlds": 96
+  },
+  "pilot/B2/4101/n12/I2/O": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B2/4101/n12/I2/S": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B2/4101/n12/I2/V_aux": {
+    "actual_blocks": [
+      "norm"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 8,
+    "worlds": 96
+  },
+  "pilot/B2/4101/n12/I2/V_state": {
+    "actual_blocks": [
+      "state"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 288,
+    "worlds": 96
+  },
+  "pilot/B2/4101/n16/I0/F": {
+    "actual_blocks": [
+      "state",
+      "norm",
+      "features"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 4744,
+    "worlds": 96
+  },
+  "pilot/B2/4101/n16/I0/O": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B2/4101/n16/I0/S": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B2/4101/n16/I0/V_aux": {
+    "actual_blocks": [
+      "norm"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 8,
+    "worlds": 96
+  },
+  "pilot/B2/4101/n16/I0/V_state": {
+    "actual_blocks": [
+      "state"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 384,
+    "worlds": 96
+  },
+  "pilot/B2/4101/n16/I1/F": {
+    "actual_blocks": [
+      "state",
+      "norm",
+      "features"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 4744,
+    "worlds": 96
+  },
+  "pilot/B2/4101/n16/I1/O": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B2/4101/n16/I1/S": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B2/4101/n16/I1/V_aux": {
+    "actual_blocks": [
+      "norm"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 8,
+    "worlds": 96
+  },
+  "pilot/B2/4101/n16/I1/V_state": {
+    "actual_blocks": [
+      "state"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 384,
+    "worlds": 96
+  },
+  "pilot/B2/4101/n16/I2/F": {
+    "actual_blocks": [
+      "state",
+      "norm",
+      "features"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 4744,
+    "worlds": 96
+  },
+  "pilot/B2/4101/n16/I2/O": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B2/4101/n16/I2/S": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B2/4101/n16/I2/V_aux": {
+    "actual_blocks": [
+      "norm"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 8,
+    "worlds": 96
+  },
+  "pilot/B2/4101/n16/I2/V_state": {
+    "actual_blocks": [
+      "state"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 384,
+    "worlds": 96
+  },
+  "pilot/B2/4103/n12/I0/F": {
+    "actual_blocks": [
+      "state",
+      "norm",
+      "features"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 3560,
+    "worlds": 96
+  },
+  "pilot/B2/4103/n12/I0/O": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B2/4103/n12/I0/S": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B2/4103/n12/I0/V_aux": {
+    "actual_blocks": [
+      "norm"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 8,
+    "worlds": 96
+  },
+  "pilot/B2/4103/n12/I0/V_state": {
+    "actual_blocks": [
+      "state"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 288,
+    "worlds": 96
+  },
+  "pilot/B2/4103/n12/I1/F": {
+    "actual_blocks": [
+      "state",
+      "norm",
+      "features"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 3560,
+    "worlds": 96
+  },
+  "pilot/B2/4103/n12/I1/O": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B2/4103/n12/I1/S": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B2/4103/n12/I1/V_aux": {
+    "actual_blocks": [
+      "norm"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 8,
+    "worlds": 96
+  },
+  "pilot/B2/4103/n12/I1/V_state": {
+    "actual_blocks": [
+      "state"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 288,
+    "worlds": 96
+  },
+  "pilot/B2/4103/n12/I2/F": {
+    "actual_blocks": [
+      "state",
+      "norm",
+      "features"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 3560,
+    "worlds": 96
+  },
+  "pilot/B2/4103/n12/I2/O": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B2/4103/n12/I2/S": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B2/4103/n12/I2/V_aux": {
+    "actual_blocks": [
+      "norm"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 8,
+    "worlds": 96
+  },
+  "pilot/B2/4103/n12/I2/V_state": {
+    "actual_blocks": [
+      "state"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 288,
+    "worlds": 96
+  },
+  "pilot/B2/4103/n16/I0/F": {
+    "actual_blocks": [
+      "state",
+      "norm",
+      "features"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 4744,
+    "worlds": 96
+  },
+  "pilot/B2/4103/n16/I0/O": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B2/4103/n16/I0/S": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B2/4103/n16/I0/V_aux": {
+    "actual_blocks": [
+      "norm"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 8,
+    "worlds": 96
+  },
+  "pilot/B2/4103/n16/I0/V_state": {
+    "actual_blocks": [
+      "state"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 384,
+    "worlds": 96
+  },
+  "pilot/B2/4103/n16/I1/F": {
+    "actual_blocks": [
+      "state",
+      "norm",
+      "features"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 4744,
+    "worlds": 96
+  },
+  "pilot/B2/4103/n16/I1/O": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B2/4103/n16/I1/S": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B2/4103/n16/I1/V_aux": {
+    "actual_blocks": [
+      "norm"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 8,
+    "worlds": 96
+  },
+  "pilot/B2/4103/n16/I1/V_state": {
+    "actual_blocks": [
+      "state"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 384,
+    "worlds": 96
+  },
+  "pilot/B2/4103/n16/I2/F": {
+    "actual_blocks": [
+      "state",
+      "norm",
+      "features"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 4744,
+    "worlds": 96
+  },
+  "pilot/B2/4103/n16/I2/O": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B2/4103/n16/I2/S": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B2/4103/n16/I2/V_aux": {
+    "actual_blocks": [
+      "norm"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 8,
+    "worlds": 96
+  },
+  "pilot/B2/4103/n16/I2/V_state": {
+    "actual_blocks": [
+      "state"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 384,
+    "worlds": 96
+  },
+  "pilot/B3/4101/n0/I0/F": {
+    "actual_blocks": [
+      "state",
+      "norm",
+      "features"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 384,
+    "worlds": 96
+  },
+  "pilot/B3/4101/n0/I0/O": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B3/4101/n0/I0/S": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B3/4101/n0/I0/V_aux": {
+    "actual_blocks": [
+      "norm"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 8,
+    "worlds": 96
+  },
+  "pilot/B3/4101/n0/I0/V_state": {
+    "actual_blocks": [
+      "state"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 96,
+    "worlds": 96
+  },
+  "pilot/B3/4101/n0/I1/F": {
+    "actual_blocks": [
+      "state",
+      "norm",
+      "features"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 384,
+    "worlds": 96
+  },
+  "pilot/B3/4101/n0/I1/O": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B3/4101/n0/I1/S": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B3/4101/n0/I1/V_aux": {
+    "actual_blocks": [
+      "norm"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 8,
+    "worlds": 96
+  },
+  "pilot/B3/4101/n0/I1/V_state": {
+    "actual_blocks": [
+      "state"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 96,
+    "worlds": 96
+  },
+  "pilot/B3/4101/n0/I2/F": {
+    "actual_blocks": [
+      "state",
+      "norm",
+      "features"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 384,
+    "worlds": 96
+  },
+  "pilot/B3/4101/n0/I2/O": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B3/4101/n0/I2/S": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B3/4101/n0/I2/V_aux": {
+    "actual_blocks": [
+      "norm"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 8,
+    "worlds": 96
+  },
+  "pilot/B3/4101/n0/I2/V_state": {
+    "actual_blocks": [
+      "state"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 96,
+    "worlds": 96
+  },
+  "pilot/B3/4103/n0/I0/F": {
+    "actual_blocks": [
+      "state",
+      "norm",
+      "features"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 384,
+    "worlds": 96
+  },
+  "pilot/B3/4103/n0/I0/O": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B3/4103/n0/I0/S": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B3/4103/n0/I0/V_aux": {
+    "actual_blocks": [
+      "norm"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 8,
+    "worlds": 96
+  },
+  "pilot/B3/4103/n0/I0/V_state": {
+    "actual_blocks": [
+      "state"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 96,
+    "worlds": 96
+  },
+  "pilot/B3/4103/n0/I1/F": {
+    "actual_blocks": [
+      "state",
+      "norm",
+      "features"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 384,
+    "worlds": 96
+  },
+  "pilot/B3/4103/n0/I1/O": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B3/4103/n0/I1/S": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B3/4103/n0/I1/V_aux": {
+    "actual_blocks": [
+      "norm"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 8,
+    "worlds": 96
+  },
+  "pilot/B3/4103/n0/I1/V_state": {
+    "actual_blocks": [
+      "state"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 96,
+    "worlds": 96
+  },
+  "pilot/B3/4103/n0/I2/F": {
+    "actual_blocks": [
+      "state",
+      "norm",
+      "features"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 384,
+    "worlds": 96
+  },
+  "pilot/B3/4103/n0/I2/O": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B3/4103/n0/I2/S": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B3/4103/n0/I2/V_aux": {
+    "actual_blocks": [
+      "norm"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 8,
+    "worlds": 96
+  },
+  "pilot/B3/4103/n0/I2/V_state": {
+    "actual_blocks": [
+      "state"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 96,
+    "worlds": 96
+  },
+  "pilot/B4/4101/n0/I0/F": {
+    "actual_blocks": [
+      "state",
+      "norm",
+      "features"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 288,
+    "worlds": 96
+  },
+  "pilot/B4/4101/n0/I0/O": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B4/4101/n0/I0/S": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B4/4101/n0/I0/V_aux": {
+    "actual_blocks": [
+      "norm"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 8,
+    "worlds": 96
+  },
+  "pilot/B4/4101/n0/I0/V_state": {
+    "actual_blocks": [
+      "state"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 24,
+    "worlds": 96
+  },
+  "pilot/B4/4101/n0/I1/F": {
+    "actual_blocks": [
+      "state",
+      "norm",
+      "features"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 288,
+    "worlds": 96
+  },
+  "pilot/B4/4101/n0/I1/O": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B4/4101/n0/I1/S": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B4/4101/n0/I1/V_aux": {
+    "actual_blocks": [
+      "norm"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 8,
+    "worlds": 96
+  },
+  "pilot/B4/4101/n0/I1/V_state": {
+    "actual_blocks": [
+      "state"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 24,
+    "worlds": 96
+  },
+  "pilot/B4/4101/n0/I2/F": {
+    "actual_blocks": [
+      "state",
+      "norm",
+      "features"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 288,
+    "worlds": 96
+  },
+  "pilot/B4/4101/n0/I2/O": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B4/4101/n0/I2/S": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B4/4101/n0/I2/V_aux": {
+    "actual_blocks": [
+      "norm"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 8,
+    "worlds": 96
+  },
+  "pilot/B4/4101/n0/I2/V_state": {
+    "actual_blocks": [
+      "state"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 24,
+    "worlds": 96
+  },
+  "pilot/B4/4103/n0/I0/F": {
+    "actual_blocks": [
+      "state",
+      "norm",
+      "features"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 288,
+    "worlds": 96
+  },
+  "pilot/B4/4103/n0/I0/O": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B4/4103/n0/I0/S": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B4/4103/n0/I0/V_aux": {
+    "actual_blocks": [
+      "norm"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 8,
+    "worlds": 96
+  },
+  "pilot/B4/4103/n0/I0/V_state": {
+    "actual_blocks": [
+      "state"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 24,
+    "worlds": 96
+  },
+  "pilot/B4/4103/n0/I1/F": {
+    "actual_blocks": [
+      "state",
+      "norm",
+      "features"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 288,
+    "worlds": 96
+  },
+  "pilot/B4/4103/n0/I1/O": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B4/4103/n0/I1/S": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B4/4103/n0/I1/V_aux": {
+    "actual_blocks": [
+      "norm"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 8,
+    "worlds": 96
+  },
+  "pilot/B4/4103/n0/I1/V_state": {
+    "actual_blocks": [
+      "state"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 24,
+    "worlds": 96
+  },
+  "pilot/B4/4103/n0/I2/F": {
+    "actual_blocks": [
+      "state",
+      "norm",
+      "features"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 288,
+    "worlds": 96
+  },
+  "pilot/B4/4103/n0/I2/O": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B4/4103/n0/I2/S": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B4/4103/n0/I2/V_aux": {
+    "actual_blocks": [
+      "norm"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 8,
+    "worlds": 96
+  },
+  "pilot/B4/4103/n0/I2/V_state": {
+    "actual_blocks": [
+      "state"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 24,
+    "worlds": 96
+  },
+  "pilot/B5/4101/n0/I0/F": {
+    "actual_blocks": [
+      "state",
+      "norm",
+      "features"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 320,
+    "worlds": 96
+  },
+  "pilot/B5/4101/n0/I0/O": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B5/4101/n0/I0/S": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B5/4101/n0/I0/V_aux": {
+    "actual_blocks": [
+      "norm"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 8,
+    "worlds": 96
+  },
+  "pilot/B5/4101/n0/I0/V_state": {
+    "actual_blocks": [
+      "state"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 48,
+    "worlds": 96
+  },
+  "pilot/B5/4101/n0/I1/F": {
+    "actual_blocks": [
+      "state",
+      "norm",
+      "features"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 320,
+    "worlds": 96
+  },
+  "pilot/B5/4101/n0/I1/O": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B5/4101/n0/I1/S": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B5/4101/n0/I1/V_aux": {
+    "actual_blocks": [
+      "norm"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 8,
+    "worlds": 96
+  },
+  "pilot/B5/4101/n0/I1/V_state": {
+    "actual_blocks": [
+      "state"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 48,
+    "worlds": 96
+  },
+  "pilot/B5/4101/n0/I2/F": {
+    "actual_blocks": [
+      "state",
+      "norm",
+      "features"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 320,
+    "worlds": 96
+  },
+  "pilot/B5/4101/n0/I2/O": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B5/4101/n0/I2/S": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B5/4101/n0/I2/V_aux": {
+    "actual_blocks": [
+      "norm"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 8,
+    "worlds": 96
+  },
+  "pilot/B5/4101/n0/I2/V_state": {
+    "actual_blocks": [
+      "state"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 48,
+    "worlds": 96
+  },
+  "pilot/B5/4103/n0/I0/F": {
+    "actual_blocks": [
+      "state",
+      "norm",
+      "features"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 320,
+    "worlds": 96
+  },
+  "pilot/B5/4103/n0/I0/O": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B5/4103/n0/I0/S": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B5/4103/n0/I0/V_aux": {
+    "actual_blocks": [
+      "norm"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 8,
+    "worlds": 96
+  },
+  "pilot/B5/4103/n0/I0/V_state": {
+    "actual_blocks": [
+      "state"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 48,
+    "worlds": 96
+  },
+  "pilot/B5/4103/n0/I1/F": {
+    "actual_blocks": [
+      "state",
+      "norm",
+      "features"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 320,
+    "worlds": 96
+  },
+  "pilot/B5/4103/n0/I1/O": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B5/4103/n0/I1/S": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B5/4103/n0/I1/V_aux": {
+    "actual_blocks": [
+      "norm"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 8,
+    "worlds": 96
+  },
+  "pilot/B5/4103/n0/I1/V_state": {
+    "actual_blocks": [
+      "state"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 48,
+    "worlds": 96
+  },
+  "pilot/B5/4103/n0/I2/F": {
+    "actual_blocks": [
+      "state",
+      "norm",
+      "features"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 320,
+    "worlds": 96
+  },
+  "pilot/B5/4103/n0/I2/O": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B5/4103/n0/I2/S": {
+    "actual_blocks": [],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 0,
+    "worlds": 96
+  },
+  "pilot/B5/4103/n0/I2/V_aux": {
+    "actual_blocks": [
+      "norm"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 8,
+    "worlds": 96
+  },
+  "pilot/B5/4103/n0/I2/V_state": {
+    "actual_blocks": [
+      "state"
+    ],
+    "invalid": 0,
+    "per_arm_bytes_per_world": 48,
+    "worlds": 96
+  }
+}

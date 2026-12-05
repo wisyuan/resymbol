@@ -1,0 +1,10 @@
+{
+  "decision_lock": "8344d24d6abb4b157912d08111b26d66ab3c3030ba9bcc0b9f7df6e7539c9a65",
+  "cases": {
+    "case02": "shares",
+    "case01": "local",
+    "case03": "public_probe",
+    "case00": "exchange_gate",
+    "case04": "unexcited"
+  }
+}

@@ -1,0 +1,718 @@
+{
+  "split": "test",
+  "worlds_per_fixed_fit": 1536,
+  "independent_worlds": 15360,
+  "conditional_fixed_fits": 10,
+  "interval_count": 44,
+  "familywise_alpha": 0.05,
+  "global_divisor": 4096,
+  "forecast_seal_sha256": "bce3e120d685cd464bede965c5a8b257cd2fb68a6f4fd7a93be327959eb29f98",
+  "rows": {
+    "B1/4101": {
+      "worlds": 1536,
+      "nonfinite_or_uncovered": 0,
+      "coordinate_scale": [
+        0.5650495998020846,
+        0.566879905127536
+      ],
+      "public_witness": true,
+      "endpoints": {
+        "response_nrmse": {
+          "estimate": 4.699000493756568e-16,
+          "simultaneous_ci": [
+            4.368644004101639e-16,
+            5.007610292951693e-16
+          ],
+          "kind": "root",
+          "side": "upper",
+          "threshold": 0.05,
+          "passed": true
+        },
+        "nonconstant_forecast": {
+          "estimate": 0.005871478545935863,
+          "simultaneous_ci": [
+            0.00529274381865428,
+            0.006450213273217446
+          ],
+          "kind": "mean",
+          "side": "lower",
+          "threshold": 0.0,
+          "passed": true
+        },
+        "superposition_rms": {
+          "estimate": 5.005753381504403e-16,
+          "simultaneous_ci": [
+            4.638424461334008e-16,
+            5.34791102668919e-16
+          ],
+          "kind": "root",
+          "side": "upper",
+          "threshold": 0.01,
+          "passed": true
+        },
+        "base_dependence_rms": {
+          "estimate": 4.913182091113435e-16,
+          "simultaneous_ci": [
+            4.516924356387831e-16,
+            5.279783222779697e-16
+          ],
+          "kind": "root",
+          "side": "upper",
+          "threshold": 0.01,
+          "passed": true
+        },
+        "order_effect_rms": {
+          "estimate": 0.026152792068055253,
+          "simultaneous_ci": [
+            0.025167860079258798,
+            0.027101953526281437
+          ],
+          "kind": "root",
+          "side": "lower",
+          "threshold": 0.02,
+          "passed": true
+        }
+      }
+    },
+    "B1/4103": {
+      "worlds": 1536,
+      "nonfinite_or_uncovered": 0,
+      "coordinate_scale": [
+        0.5472689394032846,
+        0.570872044245348
+      ],
+      "public_witness": true,
+      "endpoints": {
+        "response_nrmse": {
+          "estimate": 4.2831705377853627e-16,
+          "simultaneous_ci": [
+            3.977568113243134e-16,
+            4.568375161478812e-16
+          ],
+          "kind": "root",
+          "side": "upper",
+          "threshold": 0.05,
+          "passed": true
+        },
+        "nonconstant_forecast": {
+          "estimate": 0.005769400721450127,
+          "simultaneous_ci": [
+            0.005207328742605035,
+            0.006331472700295219
+          ],
+          "kind": "mean",
+          "side": "lower",
+          "threshold": 0.0,
+          "passed": true
+        },
+        "superposition_rms": {
+          "estimate": 4.717352791170349e-16,
+          "simultaneous_ci": [
+            4.3955361916867195e-16,
+            5.018575126497317e-16
+          ],
+          "kind": "root",
+          "side": "upper",
+          "threshold": 0.01,
+          "passed": true
+        },
+        "base_dependence_rms": {
+          "estimate": 4.501087968645763e-16,
+          "simultaneous_ci": [
+            4.2121974246808724e-16,
+            4.772523300989438e-16
+          ],
+          "kind": "root",
+          "side": "upper",
+          "threshold": 0.01,
+          "passed": true
+        },
+        "order_effect_rms": {
+          "estimate": 0.026340753559555792,
+          "simultaneous_ci": [
+            0.025370314151535102,
+            0.0272766888757217
+          ],
+          "kind": "root",
+          "side": "lower",
+          "threshold": 0.02,
+          "passed": true
+        }
+      }
+    },
+    "B2/4101": {
+      "worlds": 1536,
+      "nonfinite_or_uncovered": 0,
+      "coordinate_scale": [
+        0.5938187791198939
+      ],
+      "size": 20,
+      "max_operator_noise": 0.008,
+      "worst_world_rank5_margin": 0.8627469322031693,
+      "site_counts": [
+        71,
+        88,
+        82,
+        73,
+        95,
+        70,
+        73,
+        69,
+        65,
+        80,
+        75,
+        86,
+        77,
+        70,
+        81,
+        90,
+        65,
+        71,
+        68,
+        87
+      ],
+      "public_witness": true,
+      "endpoints": {
+        "response_nrmse": {
+          "estimate": 1.5475083199115336e-16,
+          "simultaneous_ci": [
+            1.4687244978111135e-16,
+            1.6224710628915164e-16
+          ],
+          "kind": "root",
+          "side": "upper",
+          "threshold": 0.05,
+          "passed": true
+        },
+        "nonconstant_forecast": {
+          "estimate": 0.0009844470780914132,
+          "simultaneous_ci": [
+            0.0009523176255727066,
+            0.0010165765306101198
+          ],
+          "kind": "mean",
+          "side": "lower",
+          "threshold": 0.0,
+          "passed": true
+        },
+        "labelled_pulse_nrmse": {
+          "estimate": 3.095016639823067e-16,
+          "simultaneous_ci": [
+            2.937448995622227e-16,
+            3.2449421257830327e-16
+          ],
+          "kind": "root",
+          "side": "upper",
+          "threshold": 0.05,
+          "passed": true
+        },
+        "labelled_support_f1": {
+          "estimate": 1.0,
+          "simultaneous_ci": [
+            0.992213645363149,
+            1.0
+          ],
+          "kind": "f1",
+          "side": "lower",
+          "threshold": 0.95,
+          "passed": true
+        },
+        "rank5_minus_noise": {
+          "estimate": 0.8627469322031699,
+          "simultaneous_ci": [
+            0.8627469322031699,
+            0.8627469322031699
+          ],
+          "kind": "mean",
+          "side": "lower",
+          "threshold": 0.0,
+          "passed": true
+        }
+      }
+    },
+    "B2/4103": {
+      "worlds": 1536,
+      "nonfinite_or_uncovered": 0,
+      "coordinate_scale": [
+        0.570174147000251
+      ],
+      "size": 20,
+      "max_operator_noise": 0.008,
+      "worst_world_rank5_margin": 0.8627469322031691,
+      "site_counts": [
+        71,
+        58,
+        90,
+        76,
+        80,
+        80,
+        87,
+        64,
+        75,
+        92,
+        91,
+        62,
+        88,
+        66,
+        73,
+        74,
+        70,
+        79,
+        81,
+        79
+      ],
+      "public_witness": true,
+      "endpoints": {
+        "response_nrmse": {
+          "estimate": 1.841383313500592e-16,
+          "simultaneous_ci": [
+            1.7034407658919281e-16,
+            1.9696889530010465e-16
+          ],
+          "kind": "root",
+          "side": "upper",
+          "threshold": 0.05,
+          "passed": true
+        },
+        "nonconstant_forecast": {
+          "estimate": 0.0009889481000801747,
+          "simultaneous_ci": [
+            0.000956956344894706,
+            0.0010209398552656435
+          ],
+          "kind": "mean",
+          "side": "lower",
+          "threshold": 0.0,
+          "passed": true
+        },
+        "labelled_pulse_nrmse": {
+          "estimate": 3.682766627001184e-16,
+          "simultaneous_ci": [
+            3.4068815317838563e-16,
+            3.939377906002093e-16
+          ],
+          "kind": "root",
+          "side": "upper",
+          "threshold": 0.05,
+          "passed": true
+        },
+        "labelled_support_f1": {
+          "estimate": 1.0,
+          "simultaneous_ci": [
+            0.992213645363149,
+            1.0
+          ],
+          "kind": "f1",
+          "side": "lower",
+          "threshold": 0.95,
+          "passed": true
+        },
+        "rank5_minus_noise": {
+          "estimate": 0.8627469322031699,
+          "simultaneous_ci": [
+            0.8627469322031699,
+            0.8627469322031699
+          ],
+          "kind": "mean",
+          "side": "lower",
+          "threshold": 0.0,
+          "passed": true
+        }
+      }
+    },
+    "B3/4101": {
+      "worlds": 1536,
+      "nonfinite_or_uncovered": 0,
+      "coordinate_scale": [
+        0.49945038151326904,
+        0.4990224819584785,
+        0.49961838464315694,
+        0.4987625066962607
+      ],
+      "factorial_cells": 4,
+      "fixed_guard_coordinate": 0,
+      "proposed_write": 2,
+      "public_witness": true,
+      "endpoints": {
+        "response_nrmse": {
+          "estimate": 0.0,
+          "simultaneous_ci": [
+            0.0,
+            0.0
+          ],
+          "kind": "root",
+          "side": "upper",
+          "threshold": 0.05,
+          "passed": true
+        },
+        "nonconstant_forecast": {
+          "estimate": 0.25,
+          "simultaneous_ci": [
+            0.25,
+            0.25
+          ],
+          "kind": "mean",
+          "side": "lower",
+          "threshold": 0.0,
+          "passed": true
+        },
+        "interaction_abs": {
+          "estimate": 2.0,
+          "simultaneous_ci": [
+            2.0,
+            2.0
+          ],
+          "kind": "mean",
+          "side": "lower",
+          "threshold": 0.0004,
+          "passed": true
+        },
+        "eight_step_exact": {
+          "estimate": 1.0,
+          "simultaneous_ci": [
+            0.992213645363149,
+            1.0
+          ],
+          "kind": "rate",
+          "side": "lower",
+          "threshold": 0.95,
+          "passed": true
+        },
+        "nonwrite_changed": {
+          "estimate": 0.0,
+          "simultaneous_ci": [
+            0.0,
+            0.007786354636850994
+          ],
+          "kind": "rate",
+          "side": "upper",
+          "threshold": 0.01,
+          "passed": true
+        }
+      }
+    },
+    "B3/4103": {
+      "worlds": 1536,
+      "nonfinite_or_uncovered": 0,
+      "coordinate_scale": [
+        0.49607837082461076,
+        0.49975579974123363,
+        0.4992517594720498,
+        0.4987625066962607
+      ],
+      "factorial_cells": 4,
+      "fixed_guard_coordinate": 0,
+      "proposed_write": 2,
+      "public_witness": true,
+      "endpoints": {
+        "response_nrmse": {
+          "estimate": 0.0,
+          "simultaneous_ci": [
+            0.0,
+            0.0
+          ],
+          "kind": "root",
+          "side": "upper",
+          "threshold": 0.05,
+          "passed": true
+        },
+        "nonconstant_forecast": {
+          "estimate": 0.25,
+          "simultaneous_ci": [
+            0.25,
+            0.25
+          ],
+          "kind": "mean",
+          "side": "lower",
+          "threshold": 0.0,
+          "passed": true
+        },
+        "interaction_abs": {
+          "estimate": 2.0,
+          "simultaneous_ci": [
+            2.0,
+            2.0
+          ],
+          "kind": "mean",
+          "side": "lower",
+          "threshold": 0.0004,
+          "passed": true
+        },
+        "eight_step_exact": {
+          "estimate": 1.0,
+          "simultaneous_ci": [
+            0.992213645363149,
+            1.0
+          ],
+          "kind": "rate",
+          "side": "lower",
+          "threshold": 0.95,
+          "passed": true
+        },
+        "nonwrite_changed": {
+          "estimate": 0.0,
+          "simultaneous_ci": [
+            0.0,
+            0.007786354636850994
+          ],
+          "kind": "rate",
+          "side": "upper",
+          "threshold": 0.01,
+          "passed": true
+        }
+      }
+    },
+    "B4/4101": {
+      "worlds": 1536,
+      "nonfinite_or_uncovered": 0,
+      "coordinate_scale": [
+        0.5617755545903775
+      ],
+      "widths_and_min_margins": [
+        [
+          0.04,
+          0.7837508296199438
+        ],
+        [
+          0.01,
+          0.8042256792636434
+        ],
+        [
+          0.002,
+          0.8096854251659179
+        ]
+      ],
+      "calibration_bracket": [
+        0.125,
+        0.1250002384185791
+      ],
+      "bracket_width": 2.384185791015625e-07,
+      "public_witness": true,
+      "endpoints": {
+        "response_nrmse": {
+          "estimate": 3.045202096484091e-11,
+          "simultaneous_ci": [
+            2.990385461601646e-11,
+            3.0990492748428036e-11
+          ],
+          "kind": "root",
+          "side": "upper",
+          "threshold": 0.05,
+          "passed": true
+        },
+        "nonconstant_forecast": {
+          "estimate": 0.0006334346778666239,
+          "simultaneous_ci": [
+            0.0006193680530236611,
+            0.0006475013027095868
+          ],
+          "kind": "mean",
+          "side": "lower",
+          "threshold": 0.0,
+          "passed": true
+        },
+        "finest_guard_excess": {
+          "estimate": 0.8099623587523004,
+          "simultaneous_ci": [
+            0.8099447195802505,
+            0.8099799979243503
+          ],
+          "kind": "mean",
+          "side": "lower",
+          "threshold": 0.0,
+          "passed": true
+        }
+      }
+    },
+    "B4/4103": {
+      "worlds": 1536,
+      "nonfinite_or_uncovered": 0,
+      "coordinate_scale": [
+        0.5625859705342073
+      ],
+      "widths_and_min_margins": [
+        [
+          0.04,
+          0.7837518711439337
+        ],
+        [
+          0.01,
+          0.8042251169267546
+        ],
+        [
+          0.002,
+          0.8096849805359393
+        ]
+      ],
+      "calibration_bracket": [
+        0.125,
+        0.1250002384185791
+      ],
+      "bracket_width": 2.384185791015625e-07,
+      "public_witness": true,
+      "endpoints": {
+        "response_nrmse": {
+          "estimate": 2.6831540024856234e-12,
+          "simultaneous_ci": [
+            2.642690773303075e-12,
+            2.723016026175394e-12
+          ],
+          "kind": "root",
+          "side": "upper",
+          "threshold": 0.05,
+          "passed": true
+        },
+        "nonconstant_forecast": {
+          "estimate": 0.0006384599882466002,
+          "simultaneous_ci": [
+            0.0006246584378644391,
+            0.0006522615386287613
+          ],
+          "kind": "mean",
+          "side": "lower",
+          "threshold": 0.0,
+          "passed": true
+        },
+        "finest_guard_excess": {
+          "estimate": 0.8099635230925495,
+          "simultaneous_ci": [
+            0.8099457134329289,
+            0.8099813327521701
+          ],
+          "kind": "mean",
+          "side": "lower",
+          "threshold": 0.0,
+          "passed": true
+        }
+      }
+    },
+    "B5/4101": {
+      "worlds": 1536,
+      "nonfinite_or_uncovered": 0,
+      "coordinate_scale": [
+        0.5650495998020846
+      ],
+      "mean_signed_kernel": [
+        -0.1500000000000038,
+        -0.11202148437500047,
+        -0.06148242187499974,
+        -0.029248535156250286,
+        -0.012683740234375207,
+        -0.005146574218750115,
+        -0.0019561524414063013,
+        -0.0006947809863281167
+      ],
+      "public_witness": true,
+      "endpoints": {
+        "response_nrmse": {
+          "estimate": 2.7035856072532815e-16,
+          "simultaneous_ci": [
+            2.3783694749860884e-16,
+            2.9936781577097745e-16
+          ],
+          "kind": "root",
+          "side": "upper",
+          "threshold": 0.05,
+          "passed": true
+        },
+        "nonconstant_forecast": {
+          "estimate": 0.00019711333930595387,
+          "simultaneous_ci": [
+            0.0001874915970096943,
+            0.00020673508160221342
+          ],
+          "kind": "mean",
+          "side": "lower",
+          "threshold": 0.0,
+          "passed": true
+        },
+        "negative_lag_gain": {
+          "estimate": 0.14999999999999994,
+          "simultaneous_ci": [
+            0.14999999999999988,
+            0.15
+          ],
+          "kind": "mean",
+          "side": "lower",
+          "threshold": 0.05,
+          "passed": true
+        },
+        "kernel_nrmse": {
+          "estimate": 1.0610586812132122e-15,
+          "simultaneous_ci": [
+            9.249246693228177e-16,
+            1.1816113599800564e-15
+          ],
+          "kind": "root",
+          "side": "upper",
+          "threshold": 0.05,
+          "passed": true
+        }
+      }
+    },
+    "B5/4103": {
+      "worlds": 1536,
+      "nonfinite_or_uncovered": 0,
+      "coordinate_scale": [
+        0.5472689394032846
+      ],
+      "mean_signed_kernel": [
+        -0.1500000000000036,
+        -0.11259765625000039,
+        -0.062114257812499574,
+        -0.029779296874999982,
+        -0.012980566406250156,
+        -0.005269433593750104,
+        -0.0020156155273438766,
+        -0.00071826083007825
+      ],
+      "public_witness": true,
+      "endpoints": {
+        "response_nrmse": {
+          "estimate": 2.183079219254367e-16,
+          "simultaneous_ci": [
+            2.0224133758688456e-16,
+            2.332705273322649e-16
+          ],
+          "kind": "root",
+          "side": "upper",
+          "threshold": 0.05,
+          "passed": true
+        },
+        "nonconstant_forecast": {
+          "estimate": 0.0001969956579672232,
+          "simultaneous_ci": [
+            0.00018743806932983642,
+            0.00020655324660461
+          ],
+          "kind": "mean",
+          "side": "lower",
+          "threshold": 0.0,
+          "passed": true
+        },
+        "negative_lag_gain": {
+          "estimate": 0.14999999999999955,
+          "simultaneous_ci": [
+            0.1499999999999995,
+            0.1499999999999996
+          ],
+          "kind": "mean",
+          "side": "lower",
+          "threshold": 0.05,
+          "passed": true
+        },
+        "kernel_nrmse": {
+          "estimate": 8.745501376336943e-16,
+          "simultaneous_ci": [
+            7.988977408881036e-16,
+            9.441600955738978e-16
+          ],
+          "kind": "root",
+          "side": "upper",
+          "threshold": 0.05,
+          "passed": true
+        }
+      }
+    }
+  }
+}

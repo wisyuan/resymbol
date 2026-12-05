@@ -6,6 +6,9 @@
 
 - 一期（`P0`–`P6`，已完成并合入 `main`）：[EXECUTION_PLAN.md](./EXECUTION_PLAN.md)
 - 二期（`P7`–`P16`）先冻结盲测接口与判分规则，再验证接口解耦、因果裁剪和方程反演。可分实例与观测等价实例分别验收。[二期执行计划](./EXECUTION_PLAN_V2.md)
+- 三期（`P17`–`P24`）通过形式化证明和合成微世界模拟比较公开观测、部分中间量和全量轨迹。首次检出或缺失大体积 `.npz` 归档时先运行 `python -B proof/phase3/rebuild_archives.py` 按封存哈希重建，再运行 `python -B proof/phase3/verify_gate_v3.py --all` 复核封存预测、误差区间和 Lean 定理。[三期执行计划](./EXECUTION_PLAN_V3.md) · [研究报告](phase3/RESEARCH_REPORT.md) · [验收记录](acceptance_v3.json)
+
+对一个待判的模拟系统，可按[二、三期联合判定流程](phase3/DECISION_GUIDE.md)选择公开干预、确定需要读取的中间量，并区分性质支持、唯一识别、观测等价和证据不足。
 
 二期全量复验从仓库根目录运行 `python proof/core/verify_gate_v2.py --all`。公共候选的拟合与预测分别在单独进程中运行。[冻结协议](core/blind_protocol.json)给出候选库、样本预算及判词，[输入输出样例](core/blind_example.json)给出预热前缀与首个预测动作的对齐方式。复验会重新训练候选、封存逐轨迹预测并生成总账。
 

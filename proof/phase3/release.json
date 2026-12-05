@@ -1,0 +1,31 @@
+{
+  "stage": "global design fixed before first confirmation",
+  "locked": {
+    "proof/phase3/protocol.json": "af416d5d554730706988522ceb84086617b3b9c7b15a3aea042692e16259c32c",
+    "proof/phase3/branches_spec.json": "962decb96f24c087789d214976be68e319b03066f9b2fbfca0c3cbff4a2850fe",
+    "proof/phase3/transfer_spec.json": "412e5771e8747993ed581dfa059808cb918f35082cd8310f8c8b1854610ca640",
+    "proof/phase3/models/spec.json": "a020f3881de43340fe5ea0130524c03fb22269d835f2d6a7c2d1b21d41ee9df6",
+    "proof/phase3/control_model.py": "ecb476bc49c5a95747da10236bcd982e90df298ce9df82f01e968641ec60434b",
+    "proof/phase3/control_worker.py": "eff2f1ac2bbf39b2669c9a1b0c2b860f84cf5d372520a3dd7239a6118b96371d",
+    "proof/phase3/control_score.py": "0d6f00f1929059b3b71105114f8eebb27aed7442ac2c3f52b7748f799e697413",
+    "proof/phase3/controls.py": "723a346f6d95061e34f8df497bc2a5054e3b3e0d872f0294392d9c0fa8382d58",
+    "proof/phase3/reference_panel.py": "d877fbc475025f65a33206c5290dc82b71f0c5024c871eba0df9ebf39713f311",
+    "proof/phase3/public_panel.json": "fe2a42850cdc64d2c403848d31362a8cff72662a478f1dd10474a8cff4a17ddd",
+    "proof/phase3/public_panel_forecasts.npz": "008bfc3db0c58850a0f43b6c9c730333a2284aa284466514043a934cab229696",
+    "proof/phase3/controls/negative_controls.json": "ec65f6f400f2fa7cdaf0de973ca0cab32d6c8d9b727e889ffba8aa160eb25873",
+    "proof/phase3/controls/power.json": "13acb33cc8b0b1c0524c48e86ea3d40da020d813dc724c1bfdf86e5b786027ef",
+    "proof/phase3/controls/pilot/forecast_lock.json": "0d8b4d06a935ad4203ce83fa634f303c7dcae7bce296ded7e196406478a5ac20",
+    "proof/phase3/controls/pilot/decision_lock.json": "5908766c6a624f460cd80731bc4630fc4a70fe935c65915aa275840d721d4136",
+    "proof/phase3/branches_candidates.py": "a53d75463bda93e2ee5d98b64134ccce8fc3cf1694f4cbaaa4e97e547450f617",
+    "proof/phase3/branches_worlds.py": "676be609fbd3f441c0d6a96aaa9d6d675ca7a5a8cd4838d2e2a59d93b05560df",
+    "proof/phase3/branches_score.py": "50af90ad05c568862b813899bd61a59adeceea23e508c3ac0f9d814c8a9429e7",
+    "proof/phase3/branches_run.py": "55ef317d1f0af410f531fa11619a943590db471ec450b47137af6d53fd84570b",
+    "proof/phase3/branch_results/pilot/forecast_lock.json": "a023931ff1f1645357cbd0ded47395acd3d2fb56a5cb31059ddce1ac1c9d1452",
+    "proof/phase3/branch_results/pilot/power.json": "113250fc8053f7af55a544b55459811b73ad9cb4a502153ee0f45763f9ba7c61",
+    "proof/core/blind_protocol.json": "ab1f006b2e354eceb52d727836a05594d628c47ceb03c64ff90681210c9b73b3",
+    "proof/equations/mismatch_metrics.json": "36f0f6851dd655132d58020e7c446bdffeefaefff16604104705a306e211db66",
+    "proof/equations/mismatch_predictions.zip": "b5fd4d89dfc2f13b4f7ee705d415f2131f24d761175dcd3ed340af99b92c5346"
+  },
+  "independent_component_pilots": "transfer and model calibration may finish independently under the locked specifications; each uses a separate prospective release before its own confirmation",
+  "world_population": "fixed checkpoints or map, with random worlds; no learned-weight population inference"
+}

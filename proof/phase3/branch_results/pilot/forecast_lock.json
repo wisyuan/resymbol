@@ -1,0 +1,18 @@
+{
+  "spec_sha256": "962decb96f24c087789d214976be68e319b03066f9b2fbfca0c3cbff4a2850fe",
+  "summary_input_sha256": "acbd8b7bb22ecbbbd62bd83cc3defaaa0608b55907623d249397f48b8b5ed6e4",
+  "calibration_sha256": "1d74e049294b2a7d15a2fb7e490c91a693df792a5a74f01e2dcfb6f66885bbcd",
+  "candidate_sha256": "a53d75463bda93e2ee5d98b64134ccce8fc3cf1694f4cbaaa4e97e547450f617",
+  "files": {
+    "0_B1_2_forecast.npz": "c86a104e6e3da7d5e1f51314aac1237e6ead5e851f6e76508a05b6f6a422ec74",
+    "1_B2_4_forecast.npz": "f2074200fc834c179a01ac3e279df1fe2f54e31c983c4cf128eb47b2cb3110f3",
+    "2_B2_8_forecast.npz": "0135e6fbe3f268508d7f812a925ba4763299c984124bd667f9c69d22f2873b0c",
+    "3_B2_12_forecast.npz": "4f66ab9cccb3e8edb5333f563b21f9c0506e75c175d83897cda2766cad0d184a",
+    "4_B2_16_forecast.npz": "a88cd1008aab2675d79c0463f85055c40c11a0ef24d96712452476eb89cd2336",
+    "5_B3_5_forecast.npz": "305400f44287b1740f332633119cbfea3e6291375e94c81aa6c71afdc367a28e",
+    "6_B4_1_forecast.npz": "32274899dd677f204f05cc3026f6aa84801f9aae34b92f839e7967f3a45971b7",
+    "7_B5_2_forecast.npz": "f78345290339224779b3a4b4f2aedd5e559a8a76bc87b8dbb09d458d02345e14"
+  },
+  "split": "pilot",
+  "stage": "sealed public forecasts before future execution"
+}

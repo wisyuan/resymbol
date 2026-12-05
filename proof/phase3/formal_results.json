@@ -1,0 +1,183 @@
+{
+  "module": "ReSymbol.Phase3",
+  "source_sha256_lf": "54d464785b3edea64d1c5f9b46cc7d116200190a08a7aebe774dad8a5aef6ff7",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "commands": [
+    "lake build ReSymbol.Phase3",
+    "lake build ReSymbol",
+    "lake env lean --stdin"
+  ],
+  "kernel": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "groups": {
+    "necessity": [
+      "collision_error",
+      "proper_subview_no_decoder",
+      "equal_prior_optimal_error",
+      "xor_erased_transcript_counts",
+      "xor_full_recovers",
+      "xor_all_words_realizable",
+      "xor_proper_view_fails"
+    ],
+    "B1": [
+      "affine_word_response"
+    ],
+    "B2": [
+      "field_rank_obstruction",
+      "response_rank_with_noise",
+      "robust_field_bottleneck"
+    ],
+    "B3": [
+      "noisy_four_corner",
+      "parity_excludes_affine"
+    ],
+    "B4": [
+      "noisy_guard_margin",
+      "noisy_kink_margin"
+    ],
+    "B5": [
+      "matched_history_response",
+      "conjugate_queries",
+      "companion_intervention_equivalence"
+    ]
+  },
+  "declarations": {
+    "ReSymbol.Phase3.collision_error": {
+      "statement": "ReSymbol.Phase3.collision_error.{u_1, u_2, u_3} {W : Type u_1} {V : Type u_2} {Y : Type u_3} [PseudoMetricSpace Y] (view : W → V) (target : W → Y) (predict : V → Y) {a b : W} (same : view a = view b) : dist (target a) (target b) / 2 ≤ max (dist (target a) (predict (view a))) (dist (target b) (predict (view b)))",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ReSymbol.Phase3.proper_subview_no_decoder": {
+      "statement": "ReSymbol.Phase3.proper_subview_no_decoder.{u_1, u_2, u_3, u_4} {W : Type u_1} {V : Type u_2} {Z : Type u_3} {Y : Type u_4} (large : W → V) (forget : V → Z) (target : W → Y) (a b : W) (collision : large a = large b) (different : target a ≠ target b) : ¬∃ decode, ∀ (w : W), decode (forget (large w)) = target w",
+      "axioms": []
+    },
+    "ReSymbol.Phase3.equal_prior_optimal_error": {
+      "statement": "ReSymbol.Phase3.equal_prior_optimal_error.{u_1} {V : Type u_1} [Fintype V] (p q : V → ℝ) (hp : ∑ v, p v = 1) (hq : ∑ v, q v = 1) : IsLeast (Set.range (ReSymbol.Phase3.errorMass p q)) ((1 - (∑ v, |p v - q v|) / 2) / 2)",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ReSymbol.Phase3.xor_erased_transcript_counts": {
+      "statement": "ReSymbol.Phase3.xor_erased_transcript_counts {T M : ℕ} (missing : Fin M) (a b : Fin T → ZMod 2) (event : ReSymbol.Phase3.Shares T M → Prop) : Nat.card { x // ReSymbol.Phase3.compatible a x ∧ event (ReSymbol.Phase3.erase missing x) } = Nat.card { x // ReSymbol.Phase3.compatible b x ∧ event (ReSymbol.Phase3.erase missing x) }",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ReSymbol.Phase3.xor_full_recovers": {
+      "statement": "ReSymbol.Phase3.xor_full_recovers {T M : ℕ} (s : Fin T → ZMod 2) (x : ReSymbol.Phase3.Shares T M) (h : ReSymbol.Phase3.compatible s x) (t : Fin T) : ∑ j, x t j = s t",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ReSymbol.Phase3.xor_all_words_realizable": {
+      "statement": "ReSymbol.Phase3.xor_all_words_realizable {T M : ℕ} (i : Fin M) (s : Fin T → ZMod 2) : ∃ x, ReSymbol.Phase3.compatible s x",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ReSymbol.Phase3.xor_proper_view_fails": {
+      "statement": "ReSymbol.Phase3.xor_proper_view_fails.{u_1} {T M : ℕ} {V : Type u_1} (i : Fin M) (t : Fin T) (coarsen : ReSymbol.Phase3.Shares T M → V) : ¬∃ f, ∀ (x : ReSymbol.Phase3.Shares T M), f (coarsen (ReSymbol.Phase3.erase i x)) = ReSymbol.Phase3.parity x t",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ReSymbol.Phase3.affine_word_response": {
+      "statement": "ReSymbol.Phase3.affine_word_response.{u_1, u_2} {E : Type u_1} {U : Type u_2} [AddCommGroup E] [Module ℝ E] (A : U → E →ₗ[ℝ] E) (offset : U → E) (word : List U) (x v : E) : List.foldl (fun y u => (A u) y + offset u) (x + v) word = List.foldl (fun y u => (A u) y + offset u) x word + List.foldl (fun d u => (A u) d) v word",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ReSymbol.Phase3.field_rank_obstruction": {
+      "statement": "ReSymbol.Phase3.field_rank_obstruction.{u_1} {n d : ℕ} {Y : Type u_1} (small : d < n) (encode : (Fin n → ℝ) →ₗ[ℝ] Fin d → ℝ) (readout : (Fin d → ℝ) → Y) (field : (Fin n → ℝ) → Y) (independent : Function.Injective field) : ¬∀ (v : Fin n → ℝ), readout (encode v) = field v",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ReSymbol.Phase3.response_rank_with_noise": {
+      "statement": "ReSymbol.Phase3.response_rank_with_noise.{u_1, u_2} {E : Type u_1} {Y : Type u_2} [NormedAddCommGroup E] [NormedAddCommGroup Y] [NormedSpace ℝ E] [NormedSpace ℝ Y] (sample candidate : E →L[ℝ] Y) (v : E) (invisible : candidate v = 0) (unit : ‖v‖ ≤ 1) : ‖sample v‖ ≤ ‖sample - candidate‖",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ReSymbol.Phase3.robust_field_bottleneck": {
+      "statement": "ReSymbol.Phase3.robust_field_bottleneck.{u_1, u_2} {d : ℕ} {E : Type u_1} {Y : Type u_2} [NormedAddCommGroup E] [NormedSpace ℝ E] [FiniteDimensional ℝ E] [NormedAddCommGroup Y] [NormedSpace ℝ Y] (small : d < Module.finrank ℝ E) (sample : E →L[ℝ] Y) (encode : E →L[ℝ] Fin d → ℝ) (decode : (Fin d → ℝ) →L[ℝ] Y) (floor ε : ℝ) (gain : ∀ (v : E), floor * ‖v‖ ≤ ‖sample v‖) (gap : ε < floor) : ε < ‖sample - decode ∘SL encode‖",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ReSymbol.Phase3.noisy_four_corner": {
+      "statement": "ReSymbol.Phase3.noisy_four_corner (a b c d x y z w σ : ℝ) (affine : a - b - c + d = 0) (ha : |x - a| ≤ σ) (hb : |y - b| ≤ σ) (hc : |z - c| ≤ σ) (hd : |w - d| ≤ σ) : |x - y - z + w| ≤ 4 * σ",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ReSymbol.Phase3.parity_excludes_affine": {
+      "statement": "ReSymbol.Phase3.parity_excludes_affine (offset gain₁ gain₂ σ : ℝ) (noise : σ < 1 / 2) : ¬(|0 - (offset + gain₁ + gain₂)| ≤ σ ∧ |1 - (offset + gain₁)| ≤ σ ∧ |1 - (offset + gain₂)| ≤ σ ∧ |0 - offset| ≤ σ)",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ReSymbol.Phase3.noisy_guard_margin": {
+      "statement": "ReSymbol.Phase3.noisy_guard_margin (f : ℝ → ℝ) (l r yl yr L σ : ℝ) (variation : |f r - f l| ≤ L * (r - l)) (left : |yl - f l| ≤ σ) (right : |yr - f r| ≤ σ) : |yr - yl| ≤ L * (r - l) + 2 * σ",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ReSymbol.Phase3.noisy_kink_margin": {
+      "statement": "ReSymbol.Phase3.noisy_kink_margin (a b c x y z C h σ : ℝ) (curvature : |a - 2 * b + c| ≤ C * h ^ 2) (left : |x - a| ≤ σ) (center : |y - b| ≤ σ) (right : |z - c| ≤ σ) : |x - 2 * y + z| ≤ C * h ^ 2 + 4 * σ",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ReSymbol.Phase3.matched_history_response": {
+      "statement": "ReSymbol.Phase3.matched_history_response (a b offset current previous δ : ℝ) : a * current + b * (previous + δ) + offset - (a * current + b * previous + offset) = b * δ",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ReSymbol.Phase3.conjugate_queries": {
+      "statement": "ReSymbol.Phase3.conjugate_queries.{u_1, u_2, u_3, u_4} {X : Type u_1} {Z : Type u_2} {U : Type u_3} {Y : Type u_4} (e : X ≃ Z) (f : X → U → X) (g : Z → U → Z) (q : X → Y) (r : Z → Y) (step : ∀ (x : X) (u : U), e (f x u) = g (e x) u) (read : ∀ (x : X), r (e x) = q x) (x : X) (word : List U) : r (List.foldl g (e x) word) = q (List.foldl f x word)",
+      "axioms": [
+        "Quot.sound"
+      ]
+    },
+    "ReSymbol.Phase3.companion_intervention_equivalence": {
+      "statement": "ReSymbol.Phase3.companion_intervention_equivalence (ab init : ℝ × ℝ) (word : List ReSymbol.Phase3.LagAction) : (List.foldl (ReSymbol.Phase3.companionStep ab) init.swap word).1 = (List.foldl (ReSymbol.Phase3.lagStep ab) init word).2",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  }
+}

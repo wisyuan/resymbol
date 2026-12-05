@@ -1,0 +1,318 @@
+{
+  "pilot/B1/4101/n0": {
+    "features": {
+      "bytes": 25344,
+      "dtype": "float64",
+      "shape": [
+        96,
+        33
+      ]
+    },
+    "norm": {
+      "bytes": 768,
+      "dtype": "float64",
+      "shape": [
+        96
+      ]
+    },
+    "state": {
+      "bytes": 4608,
+      "dtype": "float64",
+      "shape": [
+        96,
+        2,
+        3
+      ]
+    }
+  },
+  "pilot/B1/4103/n0": {
+    "features": {
+      "bytes": 25344,
+      "dtype": "float64",
+      "shape": [
+        96,
+        33
+      ]
+    },
+    "norm": {
+      "bytes": 768,
+      "dtype": "float64",
+      "shape": [
+        96
+      ]
+    },
+    "state": {
+      "bytes": 4608,
+      "dtype": "float64",
+      "shape": [
+        96,
+        2,
+        3
+      ]
+    }
+  },
+  "pilot/B2/4101/n12": {
+    "features": {
+      "bytes": 313344,
+      "dtype": "float64",
+      "shape": [
+        96,
+        12,
+        34
+      ]
+    },
+    "norm": {
+      "bytes": 768,
+      "dtype": "float64",
+      "shape": [
+        96
+      ]
+    },
+    "state": {
+      "bytes": 27648,
+      "dtype": "float64",
+      "shape": [
+        96,
+        12,
+        3
+      ]
+    }
+  },
+  "pilot/B2/4101/n16": {
+    "features": {
+      "bytes": 417792,
+      "dtype": "float64",
+      "shape": [
+        96,
+        16,
+        34
+      ]
+    },
+    "norm": {
+      "bytes": 768,
+      "dtype": "float64",
+      "shape": [
+        96
+      ]
+    },
+    "state": {
+      "bytes": 36864,
+      "dtype": "float64",
+      "shape": [
+        96,
+        16,
+        3
+      ]
+    }
+  },
+  "pilot/B2/4103/n12": {
+    "features": {
+      "bytes": 313344,
+      "dtype": "float64",
+      "shape": [
+        96,
+        12,
+        34
+      ]
+    },
+    "norm": {
+      "bytes": 768,
+      "dtype": "float64",
+      "shape": [
+        96
+      ]
+    },
+    "state": {
+      "bytes": 27648,
+      "dtype": "float64",
+      "shape": [
+        96,
+        12,
+        3
+      ]
+    }
+  },
+  "pilot/B2/4103/n16": {
+    "features": {
+      "bytes": 417792,
+      "dtype": "float64",
+      "shape": [
+        96,
+        16,
+        34
+      ]
+    },
+    "norm": {
+      "bytes": 768,
+      "dtype": "float64",
+      "shape": [
+        96
+      ]
+    },
+    "state": {
+      "bytes": 36864,
+      "dtype": "float64",
+      "shape": [
+        96,
+        16,
+        3
+      ]
+    }
+  },
+  "pilot/B3/4101/n0": {
+    "features": {
+      "bytes": 26880,
+      "dtype": "float64",
+      "shape": [
+        96,
+        35
+      ]
+    },
+    "norm": {
+      "bytes": 768,
+      "dtype": "float64",
+      "shape": [
+        96
+      ]
+    },
+    "state": {
+      "bytes": 9216,
+      "dtype": "float64",
+      "shape": [
+        96,
+        4,
+        3
+      ]
+    }
+  },
+  "pilot/B3/4103/n0": {
+    "features": {
+      "bytes": 26880,
+      "dtype": "float64",
+      "shape": [
+        96,
+        35
+      ]
+    },
+    "norm": {
+      "bytes": 768,
+      "dtype": "float64",
+      "shape": [
+        96
+      ]
+    },
+    "state": {
+      "bytes": 9216,
+      "dtype": "float64",
+      "shape": [
+        96,
+        4,
+        3
+      ]
+    }
+  },
+  "pilot/B4/4101/n0": {
+    "features": {
+      "bytes": 24576,
+      "dtype": "float64",
+      "shape": [
+        96,
+        32
+      ]
+    },
+    "norm": {
+      "bytes": 768,
+      "dtype": "float64",
+      "shape": [
+        96
+      ]
+    },
+    "state": {
+      "bytes": 2304,
+      "dtype": "float64",
+      "shape": [
+        96,
+        1,
+        3
+      ]
+    }
+  },
+  "pilot/B4/4103/n0": {
+    "features": {
+      "bytes": 24576,
+      "dtype": "float64",
+      "shape": [
+        96,
+        32
+      ]
+    },
+    "norm": {
+      "bytes": 768,
+      "dtype": "float64",
+      "shape": [
+        96
+      ]
+    },
+    "state": {
+      "bytes": 2304,
+      "dtype": "float64",
+      "shape": [
+        96,
+        1,
+        3
+      ]
+    }
+  },
+  "pilot/B5/4101/n0": {
+    "features": {
+      "bytes": 25344,
+      "dtype": "float64",
+      "shape": [
+        96,
+        33
+      ]
+    },
+    "norm": {
+      "bytes": 768,
+      "dtype": "float64",
+      "shape": [
+        96
+      ]
+    },
+    "state": {
+      "bytes": 4608,
+      "dtype": "float64",
+      "shape": [
+        96,
+        2,
+        3
+      ]
+    }
+  },
+  "pilot/B5/4103/n0": {
+    "features": {
+      "bytes": 25344,
+      "dtype": "float64",
+      "shape": [
+        96,
+        33
+      ]
+    },
+    "norm": {
+      "bytes": 768,
+      "dtype": "float64",
+      "shape": [
+        96
+      ]
+    },
+    "state": {
+      "bytes": 4608,
+      "dtype": "float64",
+      "shape": [
+        96,
+        2,
+        3
+      ]
+    }
+  }
+}
